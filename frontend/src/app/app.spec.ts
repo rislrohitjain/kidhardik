@@ -1,12 +1,14 @@
 import { provideHttpClient } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { App } from './app';
+import { routes } from './app.routes';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
-      providers: [provideHttpClient()],
+      providers: [provideHttpClient(), provideRouter(routes)],
     }).compileComponents();
   });
 
@@ -16,12 +18,14 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
-  it('should render welcome gate when no kid is signed in', async () => {
+  it('should render welcome gate with KidHardik logo and root link', async () => {
     localStorage.removeItem('kidhardik_active_profile');
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Hello Little Star');
+    const logoLink = compiled.querySelector('a.welcome-logo-link') as HTMLAnchorElement | null;
+    expect(logoLink?.getAttribute('href')).toBe('/');
   });
 });

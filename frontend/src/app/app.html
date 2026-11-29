@@ -3,6 +3,14 @@
 } @else {
   <div class="app-shell" [class.tv-shell]="tvMode()">
     <header class="top-bar">
+      <a href="/" class="site-brand" (click)="goHome($event)" title="Go to KidHardik Home">
+        <img src="/logo.png" alt="KidHardik Logo" class="site-logo" />
+        <div class="site-title-wrap">
+          <span class="site-title">KidHardik</span>
+          <small class="site-sub">Care &amp; Growth World</small>
+        </div>
+      </a>
+
       <button type="button" class="brand-pill" (click)="goHome()">
         <span class="kid-av" [style.background]="api.profile()!.favorite_color">
           {{ getAvatarEmoji(api.profile()!.avatar) }}
@@ -167,3 +175,4 @@
     </div>
   </div>
 </footer>
+<router-outlet />

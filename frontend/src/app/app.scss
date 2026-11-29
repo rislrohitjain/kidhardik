@@ -28,6 +28,48 @@
   box-shadow: 0 12px 26px rgba(49, 46, 129, 0.1);
 }
 
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  padding: 4px 12px 4px 4px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fff1f2 0%, #fefce8 100%);
+  border: 2px solid #fecdd3;
+  transition: transform 0.16s ease;
+}
+
+.site-brand:hover {
+  transform: scale(1.03);
+}
+
+.site-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(255, 94, 126, 0.25);
+}
+
+.site-title-wrap {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.site-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #be123c;
+}
+
+.site-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
 .brand-pill {
   display: flex;
   align-items: center;

@@ -12,7 +12,10 @@ import { SpeechService } from '../services/speech.service';
   template: `
     <div class="welcome-backdrop animate-pop">
       <div class="welcome-card">
-        <div class="hero-badge animate-float">🌈✨🎨</div>
+        <a href="/" class="welcome-logo-link" title="KidHardik Home">
+          <img src="/logo.png" alt="KidHardik Logo" class="welcome-logo animate-float" />
+          <span class="welcome-brand-title">KidHardik &bull; Care &amp; Growth</span>
+        </a>
         <h1>Hello Little Star!</h1>
         <p class="lead">Enter your name to start coloring, 3D drawing &amp; smiling games!</p>
 
@@ -121,9 +124,28 @@ import { SpeechService } from '../services/speech.service';
       box-shadow: 0 24px 60px rgba(49, 46, 129, 0.18), 0 10px 0 rgba(255, 94, 126, 0.18);
       text-align: center;
     }
-    .hero-badge {
-      font-size: clamp(2.4rem, 5vw, 3.6rem);
-      margin-bottom: 6px;
+    .welcome-logo-link {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      margin-bottom: 10px;
+    }
+    .welcome-logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      box-shadow: 0 10px 24px rgba(255, 94, 126, 0.28);
+    }
+    .welcome-brand-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #be123c;
+      background: #fff1f2;
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 2px solid #fecdd3;
     }
     h1 {
       margin: 0;

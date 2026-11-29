@@ -1,4 +1,5 @@
 import { Component, HostListener, OnInit, inject, signal } from '@angular/core';
+import { Router, RouterOutlet } from '@angular/router';
 import { AVATAR_OPTIONS, KidProfile, SubjectDetail, SubjectSummary } from './models/learning.models';
 import { ApiService } from './services/api.service';
 import { CelebrationService } from './services/celebration.service';
@@ -13,6 +14,7 @@ import { WelcomeGateComponent } from './components/welcome-gate.component';
   selector: 'app-root',
   standalone: true,
   imports: [
+    RouterOutlet,
     WelcomeGateComponent,
     MascotBuddyComponent,
     SubjectPlaygroundComponent,
@@ -23,6 +25,7 @@ import { WelcomeGateComponent } from './components/welcome-gate.component';
   styleUrl: './app.scss',
 })
 export class App implements OnInit {
+  private readonly router = inject(Router);
   readonly api = inject(ApiService);
   readonly speech = inject(SpeechService);
   readonly celebration = inject(CelebrationService);
@@ -84,10 +87,12 @@ export class App implements OnInit {
     }
   }
 
-  goHome(): void {
+  goHome(event?: Event): void {
+    event?.preventDefault();
     this.activeSubject.set(null);
     this.presetGuide.set(null);
     this.presetTab.set(null);
+    this.router.navigateByUrl('/');
     this.speech.playPop();
   }
 
