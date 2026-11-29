@@ -95,7 +95,7 @@ def tv_parent_showcase() -> str:
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="refresh" content="20" />
-  <title>KidHardik TV Wall &amp; Parent Gallery (Port 5008)</title>
+  <title>KidHardik TV Wall &amp; Parent Gallery</title>
   <style>
     :root {{
       --bg: linear-gradient(135deg, #1b1464 0%, #3a1c71 50%, #2b5876 100%);
@@ -259,7 +259,7 @@ def tv_parent_showcase() -> str:
       <h1>📺 KidHardik TV Showcase &amp; Parent Hub</h1>
       <p class="subtitle">Live Stars, Smilies &amp; Kids Art Wall &bull; Engine: {escape(str(db_info['engine']))} ({escape(str(db_info['db_name']))})</p>
     </div>
-    <a class="cta" href="{escape(app_url)}">🎨 Open Kids Play Studio (5006)</a>
+    <a class="cta" href="{escape(app_url)}">🎨 Open Kids Play Studio</a>
   </header>
 
   <section>
@@ -273,7 +273,7 @@ def tv_parent_showcase() -> str:
   </section>
 
   <footer>
-    <div>Parent Support: <strong>{escape(support_phone)}</strong> &bull; KidHardik Activity Suite (Ports 5006 / 5007 / 5008)</div>
+    <div>Parent Support: <strong>{escape(support_phone)}</strong> &bull; KidHardik Activity Suite</div>
     <div style="margin-top: 8px;">
       Built by <strong>Rohit Jain</strong> &mdash; Senior Full-Stack Developer | AI Automation Architect &bull; Jaipur, Rajasthan, India &bull;
       <a href="https://rohitjain-resume.vercel.app/" target="_blank" rel="noopener" style="color: #ffd166; font-weight: 700;">rohitjain-resume.vercel.app</a>

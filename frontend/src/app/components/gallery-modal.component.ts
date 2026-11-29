@@ -14,19 +14,8 @@ import { ApiService } from '../services/api.service';
         </div>
 
         <div class="parent-strip">
-          @if (api.isLocal()) {
-            <div>
-              <strong>📺 Big Screen TV Showcase:</strong>
-              <a href="http://localhost:5008" target="_blank" rel="noopener">Open Port 5008 TV Wall ↗</a>
-            </div>
-            <div>
-              <strong>🗄️ Database:</strong> {{ api.dbEngine() }} (kidhardik) &bull;
-              <strong>📞 Support:</strong> {{ api.supportPhone() }}
-            </div>
-          } @else {
-            <div><strong>🎨 KidHardik Magic Art Gallery</strong></div>
-            <div><strong>📞 Support:</strong> {{ api.supportPhone() }}</div>
-          }
+          <div><strong>🎨 KidHardik Magic Art Gallery</strong></div>
+          <div><strong>📞 Support:</strong> {{ api.supportPhone() }}</div>
         </div>
 
         @if (api.artworks().length === 0) {
