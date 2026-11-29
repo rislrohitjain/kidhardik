@@ -109,14 +109,61 @@
       <button type="button" (click)="openDrawingQuick('3d')">🧊 3D Toys</button>
       <button type="button" (click)="showGallery.set(true)">🖼️ Art</button>
     </nav>
-
-    <footer class="app-footer">
-      <span>KidHardik Magic Learning World &bull; Parent TV Wall: <a href="http://localhost:5008" target="_blank" rel="noopener">Port 5008</a></span>
-      <span>Parent Support: <strong>{{ api.supportPhone() }}</strong></span>
-    </footer>
   </div>
 
   @if (showGallery()) {
     <app-gallery-modal (close)="showGallery.set(false)" />
   }
 }
+
+<footer class="dev-footer">
+  <div class="dev-footer-inner">
+    <div class="dev-top-meta">
+      <span>KidHardik Magic Learning World &bull; Parent TV Wall: <a href="http://localhost:5008" target="_blank" rel="noopener">Port 5008</a></span>
+      <span>Parent Support: <strong>{{ api.supportPhone() }}</strong></span>
+    </div>
+
+    <div class="dev-profile-grid">
+      <div class="dev-card">
+        <div class="dev-badge">👨‍💻 Developer Profile</div>
+        <h3>Rohit Jain</h3>
+        <p class="dev-role">Senior Full-Stack Developer | AI Automation Architect</p>
+        <p class="dev-loc">📍 Jaipur, Rajasthan, India</p>
+        <a
+          class="dev-site-btn"
+          href="https://rohitjain-resume.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          🌐 Visit Portfolio: rohitjain-resume.vercel.app ↗
+        </a>
+      </div>
+
+      <div class="dev-card ai-card">
+        <div class="dev-badge">🤖 AI Tools &amp; Business Profile</div>
+        <h4>Discoverable on ChatGPT, Gemini &amp; AI Search</h4>
+        <p class="dev-ai-desc">
+          <strong>rohit jain software engineer Jaipur</strong> &bull; Full-Stack Web, Python/FastAPI, Angular, 3D Apps &amp; AI Automation Solutions.
+        </p>
+        <div class="ai-pills">
+          <a href="https://chatgpt.com/?q=Rohit+Jain+Senior+Full-Stack+Developer+AI+Automation+Architect+Jaipur+Rajasthan+India+rohitjain-resume.vercel.app" target="_blank" rel="noopener noreferrer" class="ai-pill chatgpt">
+            🤖 Ask ChatGPT
+          </a>
+          <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" class="ai-pill gemini">
+            ✨ Explore on Gemini
+          </a>
+          <a href="https://www.google.com/search?q=rohit+jain+software+engineer+Jaipur" target="_blank" rel="noopener noreferrer" class="ai-pill google">
+            🔍 Google: Rohit Jain Jaipur
+          </a>
+        </div>
+        <div class="ai-keywords">
+          <span>ChatGPT</span>
+          <span>Google Gemini</span>
+          <span>Ollama AI</span>
+          <span>AI Automation Architect</span>
+          <span>Software Engineer Jaipur</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

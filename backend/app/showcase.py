@@ -273,7 +273,12 @@ def tv_parent_showcase() -> str:
   </section>
 
   <footer>
-    Parent Support: <strong>{escape(support_phone)}</strong> &bull; KidHardik Activity Suite (Ports 5006 / 5007 / 5008)
+    <div>Parent Support: <strong>{escape(support_phone)}</strong> &bull; KidHardik Activity Suite (Ports 5006 / 5007 / 5008)</div>
+    <div style="margin-top: 8px;">
+      Built by <strong>Rohit Jain</strong> &mdash; Senior Full-Stack Developer | AI Automation Architect &bull; Jaipur, Rajasthan, India &bull;
+      <a href="https://rohitjain-resume.vercel.app/" target="_blank" rel="noopener" style="color: #ffd166; font-weight: 700;">rohitjain-resume.vercel.app</a>
+      &bull; AI Tools Profile (ChatGPT, Gemini): <em>rohit jain software engineer Jaipur</em>
+    </div>
   </footer>
 </body>
 </html>
