@@ -66,6 +66,7 @@ import { SpeechService } from '../services/speech.service';
             {{ thinking() ? '✨ Thinking...' : '✨ Ask Buddy AI' }}
           </button>
           <button type="button" class="mini-pill speak" (click)="speakBubble()">🔊 Hear</button>
+          <span class="ai-note">Buddy uses AI and can make mistakes.</span>
         </div>
       </div>
     </div>
@@ -135,6 +136,12 @@ import { SpeechService } from '../services/speech.service';
     .mini-pill.speak {
       background: #dbeafe;
       color: #1d4ed8;
+    }
+    .ai-note {
+      align-self: center;
+      font-size: 0.76rem;
+      color: #64748b;
+      font-weight: 600;
     }
   `],
 })
