@@ -16,7 +16,12 @@ import { SpeechService } from '../services/speech.service';
 import { ThreeWorldComponent } from './three-world.component';
 
 type StudioTab = 'fill' | 'draw' | '3d';
-type BrushMode = 'crayon' | 'rainbow' | 'eraser';
+type BrushMode = 'crayon' | 'brush' | 'rainbow' | 'glitter' | 'eraser';
+
+interface PointerPos {
+  x: number;
+  y: number;
+}
 
 interface SvgPart {
   id: string;
@@ -161,7 +166,12 @@ const TEMPLATES: ColoringTemplate[] = [
           </div>
 
           <div class="canvas-card">
-            <svg #fillSvg viewBox="0 0 400 320" class="fill-svg">
+            <div
+              class="fill-stage-wrap"
+              (pointermove)="updateFillPointer($event)"
+              (pointerleave)="fillPointer.set(null)"
+            >
+              <svg #fillSvg viewBox="0 0 400 320" class="fill-svg">
               @for (p of activeTpl().parts; track p.id) {
                 @switch (p.type) {
                   @case ('rect') {
@@ -257,7 +267,19 @@ const TEMPLATES: ColoringTemplate[] = [
                   <line x1="280" y1="164" x2="246" y2="162" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" />
                 </g>
               }
-            </svg>
+              </svg>
+              @if (fillPointer()) {
+                <div
+                  class="tool-pointer bucket-pointer"
+                  [style.left.px]="fillPointer()!.x"
+                  [style.top.px]="fillPointer()!.y"
+                  aria-hidden="true"
+                >
+                  <span class="pointer-dot" [style.background]="activeColor()"></span>
+                  <span class="pointer-icon">🪣</span>
+                </div>
+              }
+            </div>
 
             <div class="palette-bar">
               @for (c of palette; track c.hex) {
@@ -299,7 +321,11 @@ const TEMPLATES: ColoringTemplate[] = [
             }
           </div>
 
-          <div class="draw-board-wrap">
+          <div
+            class="draw-board-wrap"
+            (pointermove)="updateDrawPointer($event)"
+            (pointerleave)="endStroke(); drawPointer.set(null)"
+          >
             <canvas
               #drawCanvas
               width="720"
@@ -313,17 +339,39 @@ const TEMPLATES: ColoringTemplate[] = [
             @if (traceGuide() !== 'none') {
               <div class="trace-ghost" aria-hidden="true">{{ traceGuide() }}</div>
             }
+            @if (drawPointer()) {
+              <div
+                class="tool-pointer brush-pointer"
+                [class.eraser]="brushMode() === 'eraser'"
+                [class.rainbow]="brushMode() === 'rainbow'"
+                [style.left.px]="drawPointer()!.x"
+                [style.top.px]="drawPointer()!.y"
+                [style.width.px]="pointerDisplaySize()"
+                [style.height.px]="pointerDisplaySize()"
+                [style.borderColor]="brushMode() === 'eraser' ? '#1E1B4B' : activeColor()"
+                [style.background]="pointerBg()"
+                aria-hidden="true"
+              >
+                <span class="brush-badge">{{ pointerEmoji() }}</span>
+              </div>
+            }
           </div>
 
           <div class="draw-controls">
             <div class="tool-group">
-              <button type="button" class="tool-pill" [class.active]="brushMode() === 'crayon'" (click)="brushMode.set('crayon')">
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'crayon'" (click)="selectBrush('crayon')">
                 🖍️ Crayon
               </button>
-              <button type="button" class="tool-pill" [class.active]="brushMode() === 'rainbow'" (click)="brushMode.set('rainbow')">
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'brush'" (click)="selectBrush('brush')">
+                🖌️ Paint Brush
+              </button>
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'rainbow'" (click)="selectBrush('rainbow')">
                 🌈 Rainbow
               </button>
-              <button type="button" class="tool-pill" [class.active]="brushMode() === 'eraser'" (click)="brushMode.set('eraser')">
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'glitter'" (click)="selectBrush('glitter')">
+                ✨ Glitter
+              </button>
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'eraser'" (click)="selectBrush('eraser')">
                 🧽 Eraser
               </button>
               <button type="button" class="tool-pill" (click)="cycleSize()">
@@ -338,7 +386,7 @@ const TEMPLATES: ColoringTemplate[] = [
                   class="crayon-dot"
                   [style.background]="c.hex"
                   [class.active]="activeColor() === c.hex && brushMode() !== 'eraser'"
-                  (click)="brushMode.set('crayon'); pickColor(c.hex, c.name)"
+                  (click)="onPalettePick(c.hex, c.name)"
                 ></button>
               }
             </div>
@@ -440,15 +488,21 @@ const TEMPLATES: ColoringTemplate[] = [
       gap: 14px;
       align-items: center;
     }
-    .fill-svg {
+    .fill-stage-wrap {
+      position: relative;
       width: min(100%, 560px);
+      cursor: none;
+    }
+    .fill-svg {
+      display: block;
+      width: 100%;
       height: auto;
       border-radius: 24px;
       background: #fff;
       box-shadow: inset 0 0 0 3px #e2e8f0;
     }
     .paint-part {
-      cursor: pointer;
+      cursor: none;
       transition: opacity 0.15s;
     }
     .paint-part:hover {
@@ -525,7 +579,52 @@ const TEMPLATES: ColoringTemplate[] = [
       width: 100%;
       height: auto;
       touch-action: none;
-      cursor: crosshair;
+      cursor: none;
+    }
+    .tool-pointer {
+      position: absolute;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      z-index: 15;
+    }
+    .bucket-pointer {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      transform: translate(-25%, -75%);
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25));
+    }
+    .bucket-pointer .pointer-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid #1e1b4b;
+    }
+    .bucket-pointer .pointer-icon {
+      font-size: 1.7rem;
+      line-height: 1;
+    }
+    .brush-pointer {
+      border-radius: 50%;
+      border: 3px solid #1e1b4b;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brush-pointer.eraser {
+      border-style: dashed;
+      background: rgba(255, 255, 255, 0.85) !important;
+    }
+    .brush-pointer.rainbow {
+      background: conic-gradient(#ff3b5c, #ffd166, #06d6a0, #3a86ff, #9b5de5, #ff3b5c) !important;
+    }
+    .brush-badge {
+      position: absolute;
+      top: -22px;
+      right: -18px;
+      font-size: 1.25rem;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.22));
     }
     .trace-ghost {
       position: absolute;
@@ -587,6 +686,8 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
   readonly brushSize = signal(18);
   readonly traceGuide = signal('A');
   readonly saving = signal(false);
+  readonly fillPointer = signal<PointerPos | null>(null);
+  readonly drawPointer = signal<PointerPos | null>(null);
 
   private drawing = false;
   private lastX = 0;
@@ -689,6 +790,78 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
     }
   }
 
+  selectBrush(mode: BrushMode): void {
+    this.brushMode.set(mode);
+    this.speech.playPop();
+    const names: Record<BrushMode, string> = {
+      crayon: 'Crayon',
+      brush: 'Paint Brush',
+      rainbow: 'Rainbow Brush',
+      glitter: 'Glitter Sparkle Brush',
+      eraser: 'Eraser',
+    };
+    this.celebration.say(`Selected ${names[mode]}! 🎨`, 'happy');
+  }
+
+  onPalettePick(hex: string, name: string): void {
+    if (this.brushMode() === 'eraser' || this.brushMode() === 'rainbow') {
+      this.brushMode.set('brush');
+    }
+    this.pickColor(hex, name);
+  }
+
+  updateFillPointer(e: PointerEvent): void {
+    if (e.pointerType === 'touch') {
+      this.fillPointer.set(null);
+      return;
+    }
+    const target = e.currentTarget as HTMLElement;
+    const rect = target.getBoundingClientRect();
+    this.fillPointer.set({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+    });
+  }
+
+  updateDrawPointer(e: PointerEvent): void {
+    if (e.pointerType === 'touch') {
+      this.drawPointer.set(null);
+      return;
+    }
+    const target = e.currentTarget as HTMLElement;
+    const rect = target.getBoundingClientRect();
+    this.drawPointer.set({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+    });
+  }
+
+  pointerDisplaySize(): number {
+    const canvas = this.drawCanvas?.nativeElement;
+    const scale = canvas && canvas.width ? canvas.getBoundingClientRect().width / canvas.width : 1;
+    return Math.max(14, Math.round(this.brushSize() * scale));
+  }
+
+  pointerBg(): string {
+    if (this.brushMode() === 'eraser') return 'rgba(255,255,255,0.8)';
+    return `${this.activeColor()}55`;
+  }
+
+  pointerEmoji(): string {
+    switch (this.brushMode()) {
+      case 'brush':
+        return '🖌️';
+      case 'rainbow':
+        return '🌈';
+      case 'glitter':
+        return '✨';
+      case 'eraser':
+        return '🧽';
+      default:
+        return '🖍️';
+    }
+  }
+
   setTraceGuide(g: string): void {
     this.traceGuide.set(g);
     this.speech.playPop();
@@ -731,23 +904,64 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
     const ctx = this.drawCanvas.nativeElement.getContext('2d');
     if (!ctx) return;
     const [x, y] = this.canvasCoords(e);
+    const size = this.brushSize();
+
+    ctx.save();
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
-    ctx.lineWidth = this.brushSize();
+    ctx.lineWidth = size;
 
     if (this.brushMode() === 'eraser') {
       ctx.strokeStyle = '#FFFFFF';
+      ctx.beginPath();
+      ctx.moveTo(this.lastX, this.lastY);
+      ctx.lineTo(x, y);
+      ctx.stroke();
     } else if (this.brushMode() === 'rainbow') {
       this.hue = (this.hue + 8) % 360;
       ctx.strokeStyle = `hsl(${this.hue}, 92%, 56%)`;
-    } else {
+      ctx.beginPath();
+      ctx.moveTo(this.lastX, this.lastY);
+      ctx.lineTo(x, y);
+      ctx.stroke();
+    } else if (this.brushMode() === 'brush') {
+      ctx.globalAlpha = 0.72;
+      ctx.shadowColor = this.activeColor();
+      ctx.shadowBlur = Math.max(6, size * 0.45);
       ctx.strokeStyle = this.activeColor();
+      ctx.beginPath();
+      ctx.moveTo(this.lastX, this.lastY);
+      ctx.lineTo(x, y);
+      ctx.stroke();
+    } else if (this.brushMode() === 'glitter') {
+      ctx.globalAlpha = 0.65;
+      ctx.strokeStyle = this.activeColor();
+      ctx.lineWidth = Math.max(4, size * 0.5);
+      ctx.beginPath();
+      ctx.moveTo(this.lastX, this.lastY);
+      ctx.lineTo(x, y);
+      ctx.stroke();
+      const sparkleColors = [this.activeColor(), '#FFD166', '#FF5E7E', '#4CC9F0', '#9B5DE5'];
+      for (let i = 0; i < 4; i++) {
+        const ox = x + (Math.random() - 0.5) * size * 1.9;
+        const oy = y + (Math.random() - 0.5) * size * 1.9;
+        const r = 2 + Math.random() * (size * 0.22);
+        ctx.globalAlpha = 0.95;
+        ctx.fillStyle = sparkleColors[Math.floor(Math.random() * sparkleColors.length)];
+        ctx.beginPath();
+        ctx.arc(ox, oy, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    } else {
+      // Crayon texture
+      ctx.strokeStyle = this.activeColor();
+      ctx.beginPath();
+      ctx.moveTo(this.lastX, this.lastY);
+      ctx.lineTo(x, y);
+      ctx.stroke();
     }
 
-    ctx.beginPath();
-    ctx.moveTo(this.lastX, this.lastY);
-    ctx.lineTo(x, y);
-    ctx.stroke();
+    ctx.restore();
     this.lastX = x;
     this.lastY = y;
   }

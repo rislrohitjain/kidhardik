@@ -46,8 +46,23 @@ type ToyModelId = 'apple' | 'rocket' | 'robot' | 'house' | 'shapes';
         </div>
       </div>
 
-      <div class="three-stage-wrap">
+      <div
+        class="three-stage-wrap"
+        (pointermove)="updateStagePointer($event)"
+        (pointerleave)="stagePointer.set(null)"
+      >
         <div #stageHost class="three-stage"></div>
+        @if (stagePointer()) {
+          <div
+            class="three-pointer"
+            [style.left.px]="stagePointer()!.x"
+            [style.top.px]="stagePointer()!.y"
+            aria-hidden="true"
+          >
+            <span class="three-dot" [style.background]="activeColor()"></span>
+            <span>🖌️</span>
+          </div>
+        }
         <div class="stage-hint">👆 Tap any 3D part to fill color! Drag to spin 360°!</div>
       </div>
 
@@ -137,6 +152,24 @@ type ToyModelId = 'apple' | 'rocket' | 'robot' | 'house' | 'shapes';
       width: 100%;
       height: 100%;
       touch-action: none;
+      cursor: none;
+    }
+    .three-pointer {
+      position: absolute;
+      pointer-events: none;
+      transform: translate(-25%, -75%);
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 1.6rem;
+      z-index: 12;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25));
+    }
+    .three-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid #1e1b4b;
     }
     .stage-hint {
       position: absolute;
@@ -188,6 +221,20 @@ export class ThreeWorldComponent implements AfterViewInit, OnDestroy {
   readonly activeModel = signal<ToyModelId>('rocket');
   readonly autoSpin = signal(true);
   readonly saving = signal(false);
+  readonly stagePointer = signal<{ x: number; y: number } | null>(null);
+
+  updateStagePointer(e: PointerEvent): void {
+    if (e.pointerType === 'touch') {
+      this.stagePointer.set(null);
+      return;
+    }
+    const target = e.currentTarget as HTMLElement;
+    const rect = target.getBoundingClientRect();
+    this.stagePointer.set({
+      x: e.clientX - rect.left,
+      y: e.clientY - rect.top,
+    });
+  }
 
   readonly models: { id: ToyModelId; label: string; emoji: string }[] = [
     { id: 'rocket', label: '3D Rocket', emoji: '🚀' },
