@@ -24,6 +24,10 @@ export class ApiService {
   readonly artworks = signal<Artwork[]>([]);
   readonly supportPhone = signal<string>('8998946919241');
   readonly dbEngine = signal<string>('postgres');
+  readonly isLocal = signal<boolean>(
+    typeof window !== 'undefined' &&
+      (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'),
+  );
 
   constructor() {
     this.restoreLocalProfile();

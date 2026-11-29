@@ -30,9 +30,11 @@
         <button type="button" class="icon-pill" (click)="speech.toggleMute()">
           {{ speech.muted() ? '🔇 Sound Off' : '🔊 Sound On' }}
         </button>
-        <button type="button" class="icon-pill" [class.on]="tvMode()" (click)="toggleTvMode()">
-          📺 {{ tvMode() ? 'TV On' : 'TV Mode' }}
-        </button>
+        @if (api.isLocal()) {
+          <button type="button" class="icon-pill" [class.on]="tvMode()" (click)="toggleTvMode()">
+            📺 {{ tvMode() ? 'TV On' : 'TV Mode' }}
+          </button>
+        }
         <button type="button" class="icon-pill gallery" (click)="showGallery.set(true)">
           🖼️ Gallery
         </button>
@@ -62,12 +64,14 @@
               </button>
             </div>
           </div>
-          <div class="hero-badges">
-            <span class="badge-chip">📱 Mobile</span>
-            <span class="badge-chip">📲 Tablet</span>
-            <span class="badge-chip">💻 Desktop</span>
-            <span class="badge-chip">📺 TV Ready</span>
-          </div>
+          @if (api.isLocal()) {
+            <div class="hero-badges">
+              <span class="badge-chip">📱 Mobile</span>
+              <span class="badge-chip">📲 Tablet</span>
+              <span class="badge-chip">💻 Desktop</span>
+              <span class="badge-chip">📺 TV Ready</span>
+            </div>
+          }
         </section>
 
         @if (show3DShowcase()) {
@@ -79,7 +83,7 @@
         <section class="subjects-section">
           <div class="section-head">
             <h2>📚 Choose Your Subject</h2>
-            <span>Tap any big card or use TV Remote arrows!</span>
+            <span>Tap any big card to start playing &amp; learning!</span>
           </div>
           <div class="subjects-grid">
             @for (s of api.subjects(); track s.id) {
@@ -127,7 +131,12 @@
 <footer class="dev-footer">
   <div class="dev-footer-inner">
     <div class="dev-top-meta">
-      <span>KidHardik Magic Learning World &bull; Parent TV Wall: <a href="http://localhost:5008" target="_blank" rel="noopener">Port 5008</a></span>
+      <span>
+        KidHardik Magic Learning World
+        @if (api.isLocal()) {
+          &bull; Parent TV Wall: <a href="http://localhost:5008" target="_blank" rel="noopener">Port 5008</a>
+        }
+      </span>
       <span>Parent Support: <strong>{{ api.supportPhone() }}</strong></span>
     </div>
 
