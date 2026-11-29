@@ -1,0 +1,1 @@
+"""KidHardik Activity Backend Package."""

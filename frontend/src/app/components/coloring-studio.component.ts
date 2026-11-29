@@ -1,0 +1,781 @@
+import {
+  AfterViewInit,
+  Component,
+  ElementRef,
+  Input,
+  OnChanges,
+  SimpleChanges,
+  ViewChild,
+  inject,
+  signal,
+} from '@angular/core';
+import { CRAYON_COLORS } from '../models/learning.models';
+import { ApiService } from '../services/api.service';
+import { CelebrationService } from '../services/celebration.service';
+import { SpeechService } from '../services/speech.service';
+import { ThreeWorldComponent } from './three-world.component';
+
+type StudioTab = 'fill' | 'draw' | '3d';
+type BrushMode = 'crayon' | 'rainbow' | 'eraser';
+
+interface SvgPart {
+  id: string;
+  label: string;
+  type: 'circle' | 'rect' | 'path' | 'ellipse' | 'polygon';
+  attrs: Record<string, string | number>;
+}
+
+interface ColoringTemplate {
+  id: string;
+  title: string;
+  emoji: string;
+  parts: SvgPart[];
+  faceOverlay?: string;
+}
+
+const TEMPLATES: ColoringTemplate[] = [
+  {
+    id: 'sun',
+    title: 'Smiling Sun',
+    emoji: '🌞',
+    parts: [
+      { id: 'sky', label: 'Sky', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 320, rx: 24 } },
+      { id: 'ray1', label: 'Top Ray', type: 'polygon', attrs: { points: '200,14 182,58 218,58' } },
+      { id: 'ray2', label: 'Bottom Ray', type: 'polygon', attrs: { points: '200,306 182,262 218,262' } },
+      { id: 'ray3', label: 'Left Ray', type: 'polygon', attrs: { points: '54,160 98,142 98,178' } },
+      { id: 'ray4', label: 'Right Ray', type: 'polygon', attrs: { points: '346,160 302,142 302,178' } },
+      { id: 'ray5', label: 'Sunbeam', type: 'polygon', attrs: { points: '96,56 138,76 116,98' } },
+      { id: 'ray6', label: 'Sunbeam', type: 'polygon', attrs: { points: '304,56 262,76 284,98' } },
+      { id: 'ray7', label: 'Sunbeam', type: 'polygon', attrs: { points: '96,264 138,244 116,222' } },
+      { id: 'ray8', label: 'Sunbeam', type: 'polygon', attrs: { points: '304,264 262,244 284,222' } },
+      { id: 'face', label: 'Sun Face', type: 'circle', attrs: { cx: 200, cy: 160, r: 84 } },
+    ],
+    faceOverlay: 'sun',
+  },
+  {
+    id: 'apple-art',
+    title: 'Juicy Apple',
+    emoji: '🍎',
+    parts: [
+      { id: 'bg', label: 'Background', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 320, rx: 24 } },
+      { id: 'stem', label: 'Stem', type: 'rect', attrs: { x: 192, y: 34, width: 16, height: 54, rx: 8 } },
+      { id: 'leaf', label: 'Leaf', type: 'path', attrs: { d: 'M208,58 C240,22 285,38 268,75 C252,92 218,80 208,58 Z' } },
+      { id: 'body', label: 'Apple Body', type: 'path', attrs: { d: 'M200,90 C140,68 88,118 96,192 C104,268 158,292 200,276 C242,292 296,268 304,192 C312,118 260,68 200,90 Z' } },
+    ],
+    faceOverlay: 'cute',
+  },
+  {
+    id: 'rocket',
+    title: 'Space Rocket',
+    emoji: '🚀',
+    parts: [
+      { id: 'space', label: 'Space Sky', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 320, rx: 24 } },
+      { id: 'finL', label: 'Left Fin', type: 'polygon', attrs: { points: '146,178 96,246 148,236' } },
+      { id: 'finR', label: 'Right Fin', type: 'polygon', attrs: { points: '254,178 304,246 252,236' } },
+      { id: 'flame', label: 'Fire Flame', type: 'polygon', attrs: { points: '170,242 230,242 200,304' } },
+      { id: 'body', label: 'Rocket Body', type: 'path', attrs: { d: 'M152,102 L248,102 L254,242 L146,242 Z' } },
+      { id: 'nose', label: 'Rocket Cone', type: 'polygon', attrs: { points: '200,22 152,102 248,102' } },
+      { id: 'window', label: 'Window', type: 'circle', attrs: { cx: 200, cy: 158, r: 30 } },
+    ],
+  },
+  {
+    id: 'house',
+    title: 'Sweet Home',
+    emoji: '🏠',
+    parts: [
+      { id: 'sky', label: 'Sky', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 240 } },
+      { id: 'grass', label: 'Garden Grass', type: 'rect', attrs: { x: 0, y: 240, width: 400, height: 80 } },
+      { id: 'chimney', label: 'Chimney', type: 'rect', attrs: { x: 256, y: 52, width: 34, height: 64, rx: 6 } },
+      { id: 'walls', label: 'House Walls', type: 'rect', attrs: { x: 102, y: 140, width: 196, height: 126, rx: 10 } },
+      { id: 'roof', label: 'Roof', type: 'polygon', attrs: { points: '200,42 78,144 322,144' } },
+      { id: 'door', label: 'Door', type: 'rect', attrs: { x: 174, y: 184, width: 52, height: 82, rx: 12 } },
+      { id: 'winL', label: 'Window', type: 'rect', attrs: { x: 120, y: 168, width: 38, height: 38, rx: 8 } },
+      { id: 'winR', label: 'Window', type: 'rect', attrs: { x: 242, y: 168, width: 38, height: 38, rx: 8 } },
+    ],
+  },
+  {
+    id: 'butterfly',
+    title: 'Happy Butterfly',
+    emoji: '🦋',
+    parts: [
+      { id: 'bg', label: 'Sky', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 320, rx: 24 } },
+      { id: 'wl1', label: 'Top Left Wing', type: 'ellipse', attrs: { cx: 126, cy: 112, rx: 74, ry: 58 } },
+      { id: 'wr1', label: 'Top Right Wing', type: 'ellipse', attrs: { cx: 274, cy: 112, rx: 74, ry: 58 } },
+      { id: 'wl2', label: 'Bottom Left Wing', type: 'ellipse', attrs: { cx: 138, cy: 214, rx: 56, ry: 48 } },
+      { id: 'wr2', label: 'Bottom Right Wing', type: 'ellipse', attrs: { cx: 262, cy: 214, rx: 56, ry: 48 } },
+      { id: 'spotL', label: 'Wing Spot', type: 'circle', attrs: { cx: 120, cy: 110, r: 24 } },
+      { id: 'spotR', label: 'Wing Spot', type: 'circle', attrs: { cx: 280, cy: 110, r: 24 } },
+      { id: 'body', label: 'Butterfly Body', type: 'rect', attrs: { x: 186, y: 84, width: 28, height: 158, rx: 14 } },
+      { id: 'head', label: 'Head', type: 'circle', attrs: { cx: 200, cy: 74, r: 24 } },
+    ],
+    faceOverlay: 'mini',
+  },
+  {
+    id: 'cat-art',
+    title: 'Cute Kitty',
+    emoji: '🐱',
+    parts: [
+      { id: 'bg', label: 'Background', type: 'rect', attrs: { x: 0, y: 0, width: 400, height: 320, rx: 24 } },
+      { id: 'earL', label: 'Left Ear', type: 'polygon', attrs: { points: '112,130 104,48 168,94' } },
+      { id: 'earR', label: 'Right Ear', type: 'polygon', attrs: { points: '288,130 296,48 232,94' } },
+      { id: 'body', label: 'Kitty Body', type: 'ellipse', attrs: { cx: 200, cy: 245, rx: 76, ry: 60 } },
+      { id: 'head', label: 'Kitty Face', type: 'circle', attrs: { cx: 200, cy: 148, r: 78 } },
+      { id: 'belly', label: 'Belly Patch', type: 'ellipse', attrs: { cx: 200, cy: 252, rx: 42, ry: 36 } },
+    ],
+    faceOverlay: 'kitty',
+  },
+];
+
+@Component({
+  selector: 'app-coloring-studio',
+  standalone: true,
+  imports: [ThreeWorldComponent],
+  template: `
+    <div class="studio-wrap animate-pop">
+      <div class="studio-tabs">
+        <button type="button" class="tab-pill" [class.active]="tab() === 'fill'" (click)="setTab('fill')">
+          🪣 Tap-to-Fill Book
+        </button>
+        <button type="button" class="tab-pill" [class.active]="tab() === 'draw'" (click)="setTab('draw')">
+          ✏️ Draw &amp; Trace
+        </button>
+        <button type="button" class="tab-pill" [class.active]="tab() === '3d'" (click)="setTab('3d')">
+          🧊 3D Color Toys
+        </button>
+      </div>
+
+      @if (tab() === 'fill') {
+        <div class="fill-layout">
+          <div class="template-strip">
+            @for (t of templates; track t.id) {
+              <button
+                type="button"
+                class="tpl-btn"
+                [class.active]="activeTpl().id === t.id"
+                (click)="selectTemplate(t)"
+              >
+                <span class="tpl-emoji">{{ t.emoji }}</span>
+                <span>{{ t.title }}</span>
+              </button>
+            }
+          </div>
+
+          <div class="canvas-card">
+            <svg #fillSvg viewBox="0 0 400 320" class="fill-svg">
+              @for (p of activeTpl().parts; track p.id) {
+                @switch (p.type) {
+                  @case ('rect') {
+                    <rect
+                      [attr.x]="p.attrs['x']"
+                      [attr.y]="p.attrs['y']"
+                      [attr.width]="p.attrs['width']"
+                      [attr.height]="p.attrs['height']"
+                      [attr.rx]="p.attrs['rx'] || 0"
+                      [attr.fill]="getFill(p.id)"
+                      stroke="#1E1B4B"
+                      stroke-width="4"
+                      class="paint-part"
+                      (click)="paintPart(p)"
+                    />
+                  }
+                  @case ('circle') {
+                    <circle
+                      [attr.cx]="p.attrs['cx']"
+                      [attr.cy]="p.attrs['cy']"
+                      [attr.r]="p.attrs['r']"
+                      [attr.fill]="getFill(p.id)"
+                      stroke="#1E1B4B"
+                      stroke-width="4"
+                      class="paint-part"
+                      (click)="paintPart(p)"
+                    />
+                  }
+                  @case ('ellipse') {
+                    <ellipse
+                      [attr.cx]="p.attrs['cx']"
+                      [attr.cy]="p.attrs['cy']"
+                      [attr.rx]="p.attrs['rx']"
+                      [attr.ry]="p.attrs['ry']"
+                      [attr.fill]="getFill(p.id)"
+                      stroke="#1E1B4B"
+                      stroke-width="4"
+                      class="paint-part"
+                      (click)="paintPart(p)"
+                    />
+                  }
+                  @case ('polygon') {
+                    <polygon
+                      [attr.points]="p.attrs['points']"
+                      [attr.fill]="getFill(p.id)"
+                      stroke="#1E1B4B"
+                      stroke-width="4"
+                      stroke-linejoin="round"
+                      class="paint-part"
+                      (click)="paintPart(p)"
+                    />
+                  }
+                  @case ('path') {
+                    <path
+                      [attr.d]="p.attrs['d']"
+                      [attr.fill]="getFill(p.id)"
+                      stroke="#1E1B4B"
+                      stroke-width="4"
+                      stroke-linejoin="round"
+                      class="paint-part"
+                      (click)="paintPart(p)"
+                    />
+                  }
+                }
+              }
+
+              <!-- Smiling face overlays so pictures smile back at the child! -->
+              @if (activeTpl().faceOverlay === 'sun') {
+                <g pointer-events="none">
+                  <circle cx="172" cy="148" r="7" fill="#1E1B4B" />
+                  <circle cx="228" cy="148" r="7" fill="#1E1B4B" />
+                  <circle cx="158" cy="166" r="9" fill="#FF85A1" opacity="0.6" />
+                  <circle cx="242" cy="166" r="9" fill="#FF85A1" opacity="0.6" />
+                  <path d="M174 176 Q200 202 226 176" stroke="#1E1B4B" stroke-width="5" fill="none" stroke-linecap="round" />
+                </g>
+              }
+              @if (activeTpl().faceOverlay === 'cute') {
+                <g pointer-events="none">
+                  <circle cx="172" cy="176" r="7" fill="#1E1B4B" />
+                  <circle cx="228" cy="176" r="7" fill="#1E1B4B" />
+                  <path d="M176 202 Q200 226 224 202" stroke="#1E1B4B" stroke-width="5" fill="none" stroke-linecap="round" />
+                </g>
+              }
+              @if (activeTpl().faceOverlay === 'kitty') {
+                <g pointer-events="none">
+                  <circle cx="170" cy="136" r="7" fill="#1E1B4B" />
+                  <circle cx="230" cy="136" r="7" fill="#1E1B4B" />
+                  <polygon points="200,152 191,163 209,163" fill="#FF5E7E" />
+                  <path d="M180 172 Q200 190 220 172" stroke="#1E1B4B" stroke-width="4.5" fill="none" stroke-linecap="round" />
+                  <line x1="120" y1="146" x2="154" y2="152" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" />
+                  <line x1="120" y1="164" x2="154" y2="162" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" />
+                  <line x1="280" y1="146" x2="246" y2="152" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" />
+                  <line x1="280" y1="164" x2="246" y2="162" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" />
+                </g>
+              }
+            </svg>
+
+            <div class="palette-bar">
+              @for (c of palette; track c.hex) {
+                <button
+                  type="button"
+                  class="crayon-dot"
+                  [style.background]="c.hex"
+                  [class.active]="activeColor() === c.hex"
+                  [attr.aria-label]="c.name"
+                  (click)="pickColor(c.hex, c.name)"
+                ></button>
+              }
+            </div>
+
+            <div class="canvas-actions">
+              <button type="button" class="toy-btn gold" (click)="magicAutoFill()">✨ Magic Rainbow</button>
+              <button type="button" class="toy-btn blue" (click)="resetFill()">🧹 Reset</button>
+              <button type="button" class="toy-btn green" (click)="saveFillArt()" [disabled]="saving()">
+                {{ saving() ? 'Saving...' : '💾 Save My Art!' }}
+              </button>
+            </div>
+          </div>
+        </div>
+      }
+
+      @if (tab() === 'draw') {
+        <div class="draw-layout">
+          <div class="trace-strip">
+            <span class="strip-title">Trace Guide:</span>
+            @for (g of traceGuides; track g) {
+              <button
+                type="button"
+                class="trace-pill"
+                [class.active]="traceGuide() === g"
+                (click)="setTraceGuide(g)"
+              >
+                {{ g === 'none' ? 'Blank' : g }}
+              </button>
+            }
+          </div>
+
+          <div class="draw-board-wrap">
+            <canvas
+              #drawCanvas
+              width="720"
+              height="440"
+              class="draw-canvas"
+              (pointerdown)="startStroke($event)"
+              (pointermove)="moveStroke($event)"
+              (pointerup)="endStroke()"
+              (pointerleave)="endStroke()"
+            ></canvas>
+            @if (traceGuide() !== 'none') {
+              <div class="trace-ghost" aria-hidden="true">{{ traceGuide() }}</div>
+            }
+          </div>
+
+          <div class="draw-controls">
+            <div class="tool-group">
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'crayon'" (click)="brushMode.set('crayon')">
+                🖍️ Crayon
+              </button>
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'rainbow'" (click)="brushMode.set('rainbow')">
+                🌈 Rainbow
+              </button>
+              <button type="button" class="tool-pill" [class.active]="brushMode() === 'eraser'" (click)="brushMode.set('eraser')">
+                🧽 Eraser
+              </button>
+              <button type="button" class="tool-pill" (click)="cycleSize()">
+                ⚫ Size: {{ brushSize() }}px
+              </button>
+            </div>
+
+            <div class="palette-bar">
+              @for (c of palette; track c.hex) {
+                <button
+                  type="button"
+                  class="crayon-dot"
+                  [style.background]="c.hex"
+                  [class.active]="activeColor() === c.hex && brushMode() !== 'eraser'"
+                  (click)="brushMode.set('crayon'); pickColor(c.hex, c.name)"
+                ></button>
+              }
+            </div>
+
+            <div class="canvas-actions">
+              <button type="button" class="toy-btn blue" (click)="clearCanvas()">🗑️ Clear</button>
+              <button type="button" class="toy-btn green" (click)="saveFreehandArt()" [disabled]="saving()">
+                {{ saving() ? 'Saving...' : '💾 Save Drawing!' }}
+              </button>
+            </div>
+          </div>
+        </div>
+      }
+
+      @if (tab() === '3d') {
+        <app-three-world />
+      }
+    </div>
+  `,
+  styles: [`
+    .studio-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .studio-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .tab-pill {
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 3px solid #fff;
+      background: rgba(255, 255, 255, 0.85);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #1e1b4b;
+      box-shadow: 0 6px 14px rgba(30, 27, 75, 0.1);
+    }
+    .tab-pill.active {
+      background: linear-gradient(135deg, #ff5e7e, #ff9966);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+    .fill-layout {
+      display: grid;
+      grid-template-columns: minmax(170px, 220px) 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 820px) {
+      .fill-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    .template-strip {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    @media (max-width: 820px) {
+      .template-strip {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 6px;
+      }
+    }
+    .tpl-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 20px;
+      border: 3px solid #fff;
+      background: rgba(255, 255, 255, 0.88);
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #1e1b4b;
+      white-space: nowrap;
+    }
+    .tpl-btn.active {
+      background: #4361ee;
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(67, 97, 238, 0.28);
+    }
+    .tpl-emoji {
+      font-size: 1.5rem;
+    }
+    .canvas-card {
+      background: rgba(255, 255, 255, 0.94);
+      border-radius: 30px;
+      padding: 18px;
+      border: 4px solid #fff;
+      box-shadow: 0 18px 36px rgba(30, 27, 75, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+    .fill-svg {
+      width: min(100%, 560px);
+      height: auto;
+      border-radius: 24px;
+      background: #fff;
+      box-shadow: inset 0 0 0 3px #e2e8f0;
+    }
+    .paint-part {
+      cursor: pointer;
+      transition: opacity 0.15s;
+    }
+    .paint-part:hover {
+      opacity: 0.9;
+    }
+    .palette-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .crayon-dot {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.16);
+      transition: transform 0.15s;
+    }
+    .crayon-dot.active {
+      transform: scale(1.24) translateY(-4px);
+      outline: 4px solid #1e1b4b;
+    }
+    .canvas-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .draw-layout {
+      background: rgba(255, 255, 255, 0.94);
+      border-radius: 30px;
+      padding: 18px;
+      border: 4px solid #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+    .trace-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+    }
+    .strip-title {
+      font-weight: 700;
+      color: #4338ca;
+    }
+    .trace-pill {
+      padding: 8px 14px;
+      border-radius: 14px;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .trace-pill.active {
+      background: #8338ec;
+      border-color: #8338ec;
+      color: #fff;
+    }
+    .draw-board-wrap {
+      position: relative;
+      width: min(100%, 720px);
+      border-radius: 24px;
+      overflow: hidden;
+      border: 4px dashed #a5b4fc;
+      background: #ffffff;
+    }
+    .draw-canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      touch-action: none;
+      cursor: crosshair;
+    }
+    .trace-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(8rem, 22vw, 15rem);
+      font-weight: 700;
+      color: rgba(99, 102, 241, 0.18);
+      pointer-events: none;
+    }
+    .draw-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+    .tool-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+    .tool-pill {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      font-weight: 700;
+    }
+    .tool-pill.active {
+      background: #1e1b4b;
+      border-color: #1e1b4b;
+      color: #fff;
+    }
+  `],
+})
+export class ColoringStudioComponent implements AfterViewInit, OnChanges {
+  @Input() presetGuide: string | null = null;
+  @Input() presetTab: StudioTab | null = null;
+
+  @ViewChild('fillSvg') fillSvg?: ElementRef<SVGSVGElement>;
+  @ViewChild('drawCanvas') drawCanvas?: ElementRef<HTMLCanvasElement>;
+
+  private readonly speech = inject(SpeechService);
+  private readonly celebration = inject(CelebrationService);
+  private readonly api = inject(ApiService);
+
+  readonly templates = TEMPLATES;
+  readonly palette = CRAYON_COLORS;
+  readonly traceGuides = ['none', 'A', 'B', 'C', 'अ', 'आ', '1', '2', '3', '⭐', '❤️'];
+
+  readonly tab = signal<StudioTab>('fill');
+  readonly activeTpl = signal<ColoringTemplate>(TEMPLATES[0]);
+  readonly fills = signal<Record<string, string>>({});
+  readonly activeColor = signal('#FF3B5C');
+  readonly brushMode = signal<BrushMode>('crayon');
+  readonly brushSize = signal(18);
+  readonly traceGuide = signal('A');
+  readonly saving = signal(false);
+
+  private drawing = false;
+  private lastX = 0;
+  private lastY = 0;
+  private hue = 0;
+
+  ngOnChanges(changes: SimpleChanges): void {
+    if (changes['presetGuide'] && this.presetGuide) {
+      this.traceGuide.set(this.presetGuide);
+    }
+    if (changes['presetTab'] && this.presetTab) {
+      this.setTab(this.presetTab);
+    }
+  }
+
+  ngAfterViewInit(): void {
+    if (this.tab() === 'draw') {
+      this.initCanvasBg();
+    }
+  }
+
+  setTab(t: StudioTab): void {
+    this.tab.set(t);
+    this.speech.playPop();
+    if (t === 'draw') {
+      setTimeout(() => this.initCanvasBg(), 0);
+    }
+  }
+
+  selectTemplate(t: ColoringTemplate): void {
+    this.activeTpl.set(t);
+    this.fills.set({});
+    this.speech.playPop();
+    this.speech.speak(`Let's color the ${t.title}!`);
+  }
+
+  pickColor(hex: string, name: string): void {
+    this.activeColor.set(hex);
+    this.speech.playPop();
+    this.celebration.say(`Picked ${name}! Tap to fill color! 🎨`, 'happy');
+  }
+
+  getFill(partId: string): string {
+    return this.fills()[partId] || '#FFFFFF';
+  }
+
+  paintPart(part: SvgPart): void {
+    const color = this.activeColor();
+    this.fills.update((curr) => ({ ...curr, [part.id]: color }));
+    this.speech.playColorFill();
+    this.celebration.cheer(`Yay! Colored the ${part.label}! +1 Star! 🌟`, 'super-smile', false);
+    this.api.awardStars('drawing', `${this.activeTpl().id}-${part.id}`, 'color-fill', 1);
+  }
+
+  magicAutoFill(): void {
+    const colors = ['#4CC9F0', '#FFD166', '#FF3B5C', '#06D6A0', '#FB5607', '#9B5DE5', '#FF85A1'];
+    const next: Record<string, string> = {};
+    this.activeTpl().parts.forEach((p, i) => {
+      next[p.id] = i === 0 ? '#E0F2FE' : colors[i % colors.length];
+    });
+    this.fills.set(next);
+    this.speech.playSmileWin();
+    this.celebration.cheer('Woohoo! Rainbow Magic Coloring! 🌈😄', 'super-smile', true);
+  }
+
+  resetFill(): void {
+    this.fills.set({});
+    this.speech.playPop();
+  }
+
+  async saveFillArt(): Promise<void> {
+    const svg = this.fillSvg?.nativeElement;
+    if (!svg || this.saving()) return;
+    this.saving.set(true);
+    try {
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      await new Promise<void>((resolve, reject) => {
+        img.onload = () => resolve();
+        img.onerror = () => reject();
+        img.src = url;
+      });
+      const canvas = document.createElement('canvas');
+      canvas.width = 600;
+      canvas.height = 480;
+      const ctx = canvas.getContext('2d')!;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, 600, 480);
+      ctx.drawImage(img, 0, 0, 600, 480);
+      URL.revokeObjectURL(url);
+      const png = canvas.toDataURL('image/png');
+      await this.api.saveArtwork(this.activeTpl().title, 'drawing', '2d-fill', png);
+      this.speech.playSmileWin();
+      this.celebration.cheer(`Saved ${this.activeTpl().title} to Gallery! +3 Stars! 🌟`, 'super-smile', true);
+      this.speech.speak(`Awesome job! Your ${this.activeTpl().title} is saved!`);
+    } finally {
+      this.saving.set(false);
+    }
+  }
+
+  setTraceGuide(g: string): void {
+    this.traceGuide.set(g);
+    this.speech.playPop();
+    if (g !== 'none') {
+      this.speech.speak(`Let's trace ${g}!`);
+    }
+  }
+
+  cycleSize(): void {
+    const sizes = [10, 18, 28, 40];
+    const idx = sizes.indexOf(this.brushSize());
+    this.brushSize.set(sizes[(idx + 1) % sizes.length]);
+  }
+
+  private initCanvasBg(): void {
+    const canvas = this.drawCanvas?.nativeElement;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+  }
+
+  private canvasCoords(e: PointerEvent): [number, number] {
+    const canvas = this.drawCanvas!.nativeElement;
+    const rect = canvas.getBoundingClientRect();
+    return [
+      ((e.clientX - rect.left) / rect.width) * canvas.width,
+      ((e.clientY - rect.top) / rect.height) * canvas.height,
+    ];
+  }
+
+  startStroke(e: PointerEvent): void {
+    this.drawing = true;
+    [this.lastX, this.lastY] = this.canvasCoords(e);
+  }
+
+  moveStroke(e: PointerEvent): void {
+    if (!this.drawing || !this.drawCanvas) return;
+    const ctx = this.drawCanvas.nativeElement.getContext('2d');
+    if (!ctx) return;
+    const [x, y] = this.canvasCoords(e);
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = this.brushSize();
+
+    if (this.brushMode() === 'eraser') {
+      ctx.strokeStyle = '#FFFFFF';
+    } else if (this.brushMode() === 'rainbow') {
+      this.hue = (this.hue + 8) % 360;
+      ctx.strokeStyle = `hsl(${this.hue}, 92%, 56%)`;
+    } else {
+      ctx.strokeStyle = this.activeColor();
+    }
+
+    ctx.beginPath();
+    ctx.moveTo(this.lastX, this.lastY);
+    ctx.lineTo(x, y);
+    ctx.stroke();
+    this.lastX = x;
+    this.lastY = y;
+  }
+
+  endStroke(): void {
+    if (this.drawing) {
+      this.drawing = false;
+    }
+  }
+
+  clearCanvas(): void {
+    this.initCanvasBg();
+    this.speech.playPop();
+  }
+
+  async saveFreehandArt(): Promise<void> {
+    const canvas = this.drawCanvas?.nativeElement;
+    if (!canvas || this.saving()) return;
+    this.saving.set(true);
+    try {
+      const png = canvas.toDataURL('image/png');
+      const title = this.traceGuide() !== 'none' ? `Tracing ${this.traceGuide()}` : 'My Magic Drawing';
+      await this.api.saveArtwork(title, 'drawing', 'freehand', png);
+      this.speech.playSmileWin();
+      this.celebration.cheer('Saved your beautiful drawing! +3 Stars! 🌟🎨', 'super-smile', true);
+      this.speech.speak('Woohoo! Your drawing is saved in the gallery!');
+    } finally {
+      this.saving.set(false);
+    }
+  }
+}

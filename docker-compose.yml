@@ -1,0 +1,81 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: kidhardik-postgres
+    environment:
+      POSTGRES_DB: ${DB_NAME:-kidhardik}
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-Admin@123}
+    volumes:
+      - kidhardik_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres} -d ${DB_NAME:-kidhardik}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: kidhardik-backend
+    ports:
+      - "5007:5007"
+    environment:
+      DB_TYPE: postgres
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-Admin@123}
+      DB_NAME: ${DB_NAME:-kidhardik}
+      ENABLE_POSTGRES: "true"
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      DEFAULT_OLLAMA_MODEL: ${DEFAULT_OLLAMA_MODEL:-llama3.2:3b}
+      SUPPORT_PHONE: ${SUPPORT_PHONE:-8998946919241}
+      KIDHARDIK_DB_PATH: /app/data/kidhardik.db
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - kidhardik_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  showcase:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: kidhardik-showcase
+    command: ["uv", "run", "--no-sync", "uvicorn", "app.showcase:app", "--host", "0.0.0.0", "--port", "5008"]
+    ports:
+      - "5008:5008"
+    environment:
+      DB_TYPE: postgres
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-Admin@123}
+      DB_NAME: ${DB_NAME:-kidhardik}
+      ENABLE_POSTGRES: "true"
+      SUPPORT_PHONE: ${SUPPORT_PHONE:-8998946919241}
+      KIDS_APP_URL: http://localhost:5006
+      KIDHARDIK_DB_PATH: /app/data/kidhardik.db
+    volumes:
+      - kidhardik_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: kidhardik-frontend
+    ports:
+      - "5006:80"
+    depends_on:
+      - backend
+
+volumes:
+  kidhardik_pgdata:
+  kidhardik_data:

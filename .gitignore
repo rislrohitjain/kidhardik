@@ -1,0 +1,24 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/
+*.db
+
+# Environment secrets
+.env
+backend/.env
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Vercel
+.vercel/
+frontend/.vercel/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
