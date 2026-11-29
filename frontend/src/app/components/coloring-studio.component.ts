@@ -6,9 +6,11 @@ import {
   OnChanges,
   SimpleChanges,
   ViewChild,
+  computed,
   inject,
   signal,
 } from '@angular/core';
+import { Router } from '@angular/router';
 import { CRAYON_COLORS } from '../models/learning.models';
 import { ApiService } from '../services/api.service';
 import { CelebrationService } from '../services/celebration.service';
@@ -146,6 +148,24 @@ const TEMPLATES: ColoringTemplate[] = [
         </button>
         <button type="button" class="tab-pill" [class.active]="tab() === '3d'" (click)="setTab('3d')">
           🧊 3D Color Toys
+        </button>
+      </div>
+
+      <div class="share-bar">
+        <span class="share-label">🔗 Drawing Link:</span>
+        <input
+          type="text"
+          class="share-url-input"
+          [value]="shareUrl()"
+          readonly
+          aria-label="Shareable Drawing URL"
+          (click)="copyDrawingLink()"
+        />
+        <button type="button" class="share-btn copy" (click)="copyDrawingLink()">
+          {{ copied() ? '✅ Copied!' : '📋 Copy Link' }}
+        </button>
+        <button type="button" class="share-btn send" (click)="shareDrawingLink()">
+          📤 Share
         </button>
       </div>
 
@@ -453,6 +473,49 @@ const TEMPLATES: ColoringTemplate[] = [
       color: #fff;
       transform: translateY(-2px);
     }
+    .share-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 3px solid #fff;
+      border-radius: 22px;
+      padding: 8px 14px;
+      box-shadow: 0 8px 20px rgba(49, 46, 129, 0.08);
+    }
+    .share-label {
+      font-weight: 700;
+      color: #4338ca;
+      white-space: nowrap;
+    }
+    .share-url-input {
+      flex: 1;
+      min-width: 180px;
+      padding: 8px 12px;
+      border-radius: 14px;
+      border: 2px solid #e0e7ff;
+      background: #f8fafc;
+      color: #1e1b4b;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .share-btn {
+      border: none;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .share-btn.copy {
+      background: #4361ee;
+    }
+    .share-btn.send {
+      background: linear-gradient(135deg, #10b981, #06d6a0);
+      color: #064e3b;
+    }
     .fill-layout {
       display: grid;
       grid-template-columns: minmax(170px, 220px) 1fr;
@@ -708,10 +771,12 @@ const TEMPLATES: ColoringTemplate[] = [
 export class ColoringStudioComponent implements AfterViewInit, OnChanges {
   @Input() presetGuide: string | null = null;
   @Input() presetTab: StudioTab | null = null;
+  @Input() presetTpl: string | null = null;
 
   @ViewChild('fillSvg') fillSvg?: ElementRef<SVGSVGElement>;
   @ViewChild('drawCanvas') drawCanvas?: ElementRef<HTMLCanvasElement>;
 
+  private readonly router = inject(Router);
   private readonly speech = inject(SpeechService);
   private readonly celebration = inject(CelebrationService);
   private readonly api = inject(ApiService);
@@ -728,8 +793,21 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
   readonly brushSize = signal(18);
   readonly traceGuide = signal('A');
   readonly saving = signal(false);
+  readonly copied = signal(false);
   readonly fillPointer = signal<PointerPos | null>(null);
   readonly drawPointer = signal<PointerPos | null>(null);
+
+  readonly shareUrl = computed(() => {
+    const origin = typeof window !== 'undefined' ? window.location.origin : 'https://kidhardik.vercel.app';
+    const params = new URLSearchParams();
+    params.set('mode', this.tab());
+    if (this.tab() === 'fill') {
+      params.set('tpl', this.activeTpl().id);
+    } else if (this.tab() === 'draw' && this.traceGuide() !== 'none') {
+      params.set('guide', this.traceGuide());
+    }
+    return `${origin}/drawing?${params.toString()}`;
+  });
 
   private drawing = false;
   private lastX = 0;
@@ -737,11 +815,15 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
   private hue = 0;
 
   ngOnChanges(changes: SimpleChanges): void {
+    if (changes['presetTpl'] && this.presetTpl) {
+      const match = this.templates.find((t) => t.id === this.presetTpl);
+      if (match) this.activeTpl.set(match);
+    }
     if (changes['presetGuide'] && this.presetGuide) {
       this.traceGuide.set(this.presetGuide);
     }
     if (changes['presetTab'] && this.presetTab) {
-      this.setTab(this.presetTab);
+      this.setTab(this.presetTab, false);
     }
   }
 
@@ -751,19 +833,66 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
     }
   }
 
-  setTab(t: StudioTab): void {
+  setTab(t: StudioTab, syncUrl = true): void {
     this.tab.set(t);
     this.speech.playPop();
     if (t === 'draw') {
       setTimeout(() => this.initCanvasBg(), 0);
+    }
+    if (syncUrl) {
+      this.syncDrawingRoute();
     }
   }
 
   selectTemplate(t: ColoringTemplate): void {
     this.activeTpl.set(t);
     this.fills.set({});
+    this.syncDrawingRoute();
     this.speech.playPop();
     this.speech.speak(`Let's color the ${t.title}!`);
+  }
+
+  private syncDrawingRoute(): void {
+    const queryParams: Record<string, string> = { mode: this.tab() };
+    if (this.tab() === 'fill') {
+      queryParams['tpl'] = this.activeTpl().id;
+    } else if (this.tab() === 'draw' && this.traceGuide() !== 'none') {
+      queryParams['guide'] = this.traceGuide();
+    }
+    this.router.navigate(['/drawing'], { queryParams, replaceUrl: true });
+  }
+
+  async copyDrawingLink(): Promise<void> {
+    const url = this.shareUrl();
+    try {
+      if (typeof navigator !== 'undefined' && navigator.clipboard) {
+        await navigator.clipboard.writeText(url);
+      }
+      this.copied.set(true);
+      this.speech.playColorFill();
+      this.celebration.say('Drawing link copied! Share it with friends & family! 🔗🎨', 'super-smile');
+      this.speech.speak('Drawing link copied! Now you can share it!');
+      setTimeout(() => this.copied.set(false), 2500);
+    } catch {
+      this.copied.set(false);
+    }
+  }
+
+  async shareDrawingLink(): Promise<void> {
+    const url = this.shareUrl();
+    if (typeof navigator !== 'undefined' && 'share' in navigator) {
+      try {
+        await navigator.share({
+          title: 'KidHardik Magic Drawing Studio',
+          text: 'Come color, draw & play in 3D on KidHardik!',
+          url,
+        });
+        return;
+      } catch {
+        // User cancelled or unsupported; fallback to copy
+      }
+    }
+    await this.copyDrawingLink();
   }
 
   pickColor(hex: string, name: string): void {
@@ -916,6 +1045,7 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
 
   setTraceGuide(g: string): void {
     this.traceGuide.set(g);
+    this.syncDrawingRoute();
     this.speech.playPop();
     if (g !== 'none') {
       this.speech.speak(`Let's trace ${g}!`);

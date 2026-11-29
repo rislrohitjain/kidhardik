@@ -111,6 +111,9 @@
         <app-subject-playground
           [subject]="activeSubject()!"
           [days]="api.days()"
+          [presetGuide]="presetGuide()"
+          [presetTab]="presetTab()"
+          [presetTpl]="presetTpl()"
           (goHome)="goHome()"
           (launchDraw)="openDrawingQuick('draw', $event)"
         />

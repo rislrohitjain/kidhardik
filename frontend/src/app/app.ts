@@ -36,15 +36,33 @@ export class App implements OnInit {
   readonly tvMode = signal(false);
   readonly presetGuide = signal<string | null>(null);
   readonly presetTab = signal<'fill' | 'draw' | '3d' | null>(null);
+  readonly presetTpl = signal<string | null>(null);
 
   async ngOnInit(): Promise<void> {
     await this.api.loadInitialData();
-    const prof = this.api.profile();
-    if (prof) {
-      this.celebration.say(`Hi ${prof.name}! Pick a fun subject or color in 3D! 🌟`, 'happy');
+
+    if (typeof window !== 'undefined') {
+      const path = window.location.pathname.toLowerCase();
+      if (path === '/drawing' || path === '/draw') {
+        if (!this.api.profile()) {
+          await this.api.loginOrCreateProfile('Little Artist', 'unicorn', '#FF3B5C', 4);
+        }
+        const params = new URLSearchParams(window.location.search);
+        const modeParam = params.get('mode');
+        const mode: 'fill' | 'draw' | '3d' =
+          modeParam === 'draw' || modeParam === '3d' || modeParam === 'fill' ? modeParam : 'fill';
+        const guide = params.get('guide');
+        const tpl = params.get('tpl');
+        await this.openDrawingQuick(mode, guide, tpl, false);
+      }
+      if (window.innerWidth >= 1800) {
+        this.setTvMode(true);
+      }
     }
-    if (typeof window !== 'undefined' && window.innerWidth >= 1800) {
-      this.setTvMode(true);
+
+    const prof = this.api.profile();
+    if (prof && !this.activeSubject()) {
+      this.celebration.say(`Hi ${prof.name}! Pick a fun subject or color in 3D! 🌟`, 'happy');
     }
   }
 
@@ -68,22 +86,40 @@ export class App implements OnInit {
     this.celebration.cheer(`Yay ${prof.name}! Let's learn, color & smile! 🎨🌟`, 'super-smile', true);
   }
 
-  async openSubject(s: SubjectSummary, guide: string | null = null, tab: 'fill' | 'draw' | '3d' | null = null): Promise<void> {
+  async openSubject(
+    s: SubjectSummary,
+    guide: string | null = null,
+    tab: 'fill' | 'draw' | '3d' | null = null,
+    tpl: string | null = null,
+    updateUrl = true,
+  ): Promise<void> {
     this.speech.playPop();
     this.presetGuide.set(guide);
     this.presetTab.set(tab);
+    this.presetTpl.set(tpl);
     const detail = await this.api.getSubjectDetail(s.id);
     if (detail) {
       this.activeSubject.set(detail);
       this.show3DShowcase.set(false);
+      if (updateUrl && s.id === 'drawing') {
+        const queryParams: Record<string, string> = { mode: tab || 'fill' };
+        if (guide) queryParams['guide'] = guide;
+        if (tpl) queryParams['tpl'] = tpl;
+        this.router.navigate(['/drawing'], { queryParams });
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   }
 
-  async openDrawingQuick(tab: 'fill' | 'draw' | '3d' = 'fill', guide: string | null = null): Promise<void> {
+  async openDrawingQuick(
+    tab: 'fill' | 'draw' | '3d' = 'fill',
+    guide: string | null = null,
+    tpl: string | null = null,
+    updateUrl = true,
+  ): Promise<void> {
     const drawing = this.api.subjects().find((s) => s.id === 'drawing');
     if (drawing) {
-      await this.openSubject(drawing, guide, tab);
+      await this.openSubject(drawing, guide, tab, tpl, updateUrl);
     }
   }
 
@@ -92,6 +128,7 @@ export class App implements OnInit {
     this.activeSubject.set(null);
     this.presetGuide.set(null);
     this.presetTab.set(null);
+    this.presetTpl.set(null);
     this.router.navigateByUrl('/');
     this.speech.playPop();
   }

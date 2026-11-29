@@ -33,7 +33,7 @@ import { ColoringStudioComponent } from './coloring-studio.component';
       </div>
 
       @if (subject.id === 'drawing') {
-        <app-coloring-studio [presetGuide]="presetGuide" [presetTab]="presetTab" />
+        <app-coloring-studio [presetGuide]="presetGuide" [presetTab]="presetTab" [presetTpl]="presetTpl" />
       } @else if (mode() === 'quiz' && quizTarget()) {
         <div class="quiz-box animate-pop">
           <div class="quiz-prompt">
@@ -421,6 +421,9 @@ import { ColoringStudioComponent } from './coloring-studio.component';
 export class SubjectPlaygroundComponent implements OnChanges {
   @Input({ required: true }) subject!: SubjectDetail;
   @Input() days: DayItem[] = [];
+  @Input() presetGuide: string | null = null;
+  @Input() presetTab: 'fill' | 'draw' | '3d' | null = null;
+  @Input() presetTpl: string | null = null;
   @Output() goHome = new EventEmitter<void>();
   @Output() launchDraw = new EventEmitter<string>();
 
@@ -433,9 +436,6 @@ export class SubjectPlaygroundComponent implements OnChanges {
   readonly activeBodyAction = signal('Tap any body part to wiggle and learn!');
   readonly quizTarget = signal<LearningItem | null>(null);
   readonly quizOptions = signal<LearningItem[]>([]);
-
-  presetGuide: string | null = null;
-  presetTab: 'fill' | 'draw' | '3d' | null = null;
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['subject']) {
