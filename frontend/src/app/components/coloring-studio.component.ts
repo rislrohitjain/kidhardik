@@ -289,9 +289,19 @@ const TEMPLATES: ColoringTemplate[] = [
                   [style.background]="c.hex"
                   [class.active]="activeColor() === c.hex"
                   [attr.aria-label]="c.name"
+                  [title]="c.name"
                   (click)="pickColor(c.hex, c.name)"
                 ></button>
               }
+              <label class="custom-color-btn" title="Pick Any Color!">
+                <span>🎨</span>
+                <input
+                  type="color"
+                  [value]="activeColor()"
+                  (input)="pickCustomColor($event)"
+                  aria-label="Pick any custom color"
+                />
+              </label>
             </div>
 
             <div class="canvas-actions">
@@ -386,9 +396,19 @@ const TEMPLATES: ColoringTemplate[] = [
                   class="crayon-dot"
                   [style.background]="c.hex"
                   [class.active]="activeColor() === c.hex && brushMode() !== 'eraser'"
+                  [title]="c.name"
                   (click)="onPalettePick(c.hex, c.name)"
                 ></button>
               }
+              <label class="custom-color-btn" title="Pick Any Color!">
+                <span>🎨</span>
+                <input
+                  type="color"
+                  [value]="activeColor()"
+                  (input)="pickCustomColor($event, true)"
+                  aria-label="Pick any custom color"
+                />
+              </label>
             </div>
 
             <div class="canvas-actions">
@@ -525,6 +545,28 @@ const TEMPLATES: ColoringTemplate[] = [
     .crayon-dot.active {
       transform: scale(1.24) translateY(-4px);
       outline: 4px solid #1e1b4b;
+    }
+    .custom-color-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      background: conic-gradient(#ff3b5c, #ffd166, #06d6a0, #3a86ff, #9b5de5, #ff3b5c);
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      font-size: 1.1rem;
+    }
+    .custom-color-btn input[type='color'] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
     }
     .canvas-actions {
       display: flex;
@@ -728,6 +770,16 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
     this.activeColor.set(hex);
     this.speech.playPop();
     this.celebration.say(`Picked ${name}! Tap to fill color! 🎨`, 'happy');
+  }
+
+  pickCustomColor(event: Event, switchToBrush = false): void {
+    const hex = (event.target as HTMLInputElement).value;
+    if (!hex) return;
+    if (switchToBrush && (this.brushMode() === 'eraser' || this.brushMode() === 'rainbow')) {
+      this.brushMode.set('brush');
+    }
+    this.activeColor.set(hex);
+    this.celebration.say('Picked a magical custom color! 🎨✨', 'happy');
   }
 
   getFill(partId: string): string {

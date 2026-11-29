@@ -74,6 +74,7 @@ type ToyModelId = 'apple' | 'rocket' | 'robot' | 'house' | 'shapes';
             [style.background]="c.hex"
             [class.active]="activeColor() === c.hex"
             [attr.aria-label]="c.name"
+            [title]="c.name"
             (click)="pickColor(c.hex, c.name)"
           ></button>
         }
