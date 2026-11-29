@@ -62,6 +62,9 @@
               <button type="button" class="toy-btn purple" (click)="openDrawingQuick('3d')">
                 🧊 Play in 3D Studio
               </button>
+              <button type="button" class="toy-btn green" (click)="openPoemsQuick('all', 'twinkle')">
+                🎵 Top 10 Poems
+              </button>
               <button type="button" class="toy-btn gold" (click)="show3DShowcase.set(!show3DShowcase())">
                 {{ show3DShowcase() ? '🔽 Hide 3D Toybox' : '🚀 Quick 3D Toybox' }}
               </button>
@@ -114,6 +117,8 @@
           [presetGuide]="presetGuide()"
           [presetTab]="presetTab()"
           [presetTpl]="presetTpl()"
+          [presetPoemLang]="presetPoemLang()"
+          [presetPoemId]="presetPoemId()"
           (goHome)="goHome()"
           (launchDraw)="openDrawingQuick('draw', $event)"
         />
@@ -124,7 +129,7 @@
     <nav class="mobile-dock" aria-label="Quick navigation">
       <button type="button" [class.active]="!activeSubject()" (click)="goHome()">🏠 Home</button>
       <button type="button" (click)="openDrawingQuick('fill')">🎨 Color</button>
-      <button type="button" (click)="openDrawingQuick('3d')">🧊 3D Toys</button>
+      <button type="button" (click)="openPoemsQuick('all', 'twinkle')">🎵 Poems</button>
       <button type="button" (click)="showGallery.set(true)">🖼️ Art</button>
     </nav>
   </div>

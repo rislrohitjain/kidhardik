@@ -4,11 +4,12 @@ import { ApiService } from '../services/api.service';
 import { CelebrationService } from '../services/celebration.service';
 import { SpeechService } from '../services/speech.service';
 import { ColoringStudioComponent } from './coloring-studio.component';
+import { PoemsStudioComponent } from './poems-studio.component';
 
 @Component({
   selector: 'app-subject-playground',
   standalone: true,
-  imports: [ColoringStudioComponent],
+  imports: [ColoringStudioComponent, PoemsStudioComponent],
   template: `
     <div class="playground animate-pop">
       <div class="subject-banner" [style.background]="subject.gradient">
@@ -20,7 +21,7 @@ import { ColoringStudioComponent } from './coloring-studio.component';
             <p>{{ subject.subtitle }}</p>
           </div>
         </div>
-        @if (subject.id !== 'drawing') {
+        @if (subject.id !== 'drawing' && subject.id !== 'poems') {
           <div class="mode-switch">
             <button type="button" class="mode-btn" [class.active]="mode() === 'learn'" (click)="setMode('learn')">
               📖 Learn
@@ -34,6 +35,8 @@ import { ColoringStudioComponent } from './coloring-studio.component';
 
       @if (subject.id === 'drawing') {
         <app-coloring-studio [presetGuide]="presetGuide" [presetTab]="presetTab" [presetTpl]="presetTpl" />
+      } @else if (subject.id === 'poems') {
+        <app-poems-studio [presetLang]="presetPoemLang" [presetPoemId]="presetPoemId" />
       } @else if (mode() === 'quiz' && quizTarget()) {
         <div class="quiz-box animate-pop">
           <div class="quiz-prompt">
@@ -424,6 +427,8 @@ export class SubjectPlaygroundComponent implements OnChanges {
   @Input() presetGuide: string | null = null;
   @Input() presetTab: 'fill' | 'draw' | '3d' | null = null;
   @Input() presetTpl: string | null = null;
+  @Input() presetPoemLang: 'all' | 'en' | 'hi' | null = null;
+  @Input() presetPoemId: string | null = null;
   @Output() goHome = new EventEmitter<void>();
   @Output() launchDraw = new EventEmitter<string>();
 

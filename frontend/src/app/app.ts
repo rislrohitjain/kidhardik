@@ -37,6 +37,8 @@ export class App implements OnInit {
   readonly presetGuide = signal<string | null>(null);
   readonly presetTab = signal<'fill' | 'draw' | '3d' | null>(null);
   readonly presetTpl = signal<string | null>(null);
+  readonly presetPoemLang = signal<'all' | 'en' | 'hi' | null>(null);
+  readonly presetPoemId = signal<string | null>(null);
 
   async ngOnInit(): Promise<void> {
     await this.api.loadInitialData();
@@ -54,6 +56,16 @@ export class App implements OnInit {
         const guide = params.get('guide');
         const tpl = params.get('tpl');
         await this.openDrawingQuick(mode, guide, tpl, false);
+      } else if (path === '/poems' || path === '/rhymes') {
+        if (!this.api.profile()) {
+          await this.api.loginOrCreateProfile('Little Singer', 'bunny', '#7C3AED', 4);
+        }
+        const params = new URLSearchParams(window.location.search);
+        const langParam = params.get('lang');
+        const lang: 'all' | 'en' | 'hi' =
+          langParam === 'en' || langParam === 'hi' || langParam === 'all' ? langParam : 'all';
+        const poemId = params.get('poem');
+        await this.openPoemsQuick(lang, poemId, false);
       }
       if (window.innerWidth >= 1800) {
         this.setTvMode(true);
@@ -106,6 +118,12 @@ export class App implements OnInit {
         if (guide) queryParams['guide'] = guide;
         if (tpl) queryParams['tpl'] = tpl;
         this.router.navigate(['/drawing'], { queryParams });
+      } else if (updateUrl && s.id === 'poems') {
+        const queryParams: Record<string, string> = {
+          lang: this.presetPoemLang() || 'all',
+          poem: this.presetPoemId() || 'twinkle',
+        };
+        this.router.navigate(['/poems'], { queryParams });
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -123,12 +141,27 @@ export class App implements OnInit {
     }
   }
 
+  async openPoemsQuick(
+    lang: 'all' | 'en' | 'hi' = 'all',
+    poemId: string | null = 'twinkle',
+    updateUrl = true,
+  ): Promise<void> {
+    this.presetPoemLang.set(lang);
+    this.presetPoemId.set(poemId);
+    const poems = this.api.subjects().find((s) => s.id === 'poems');
+    if (poems) {
+      await this.openSubject(poems, null, null, null, updateUrl);
+    }
+  }
+
   goHome(event?: Event): void {
     event?.preventDefault();
     this.activeSubject.set(null);
     this.presetGuide.set(null);
     this.presetTab.set(null);
     this.presetTpl.set(null);
+    this.presetPoemLang.set(null);
+    this.presetPoemId.set(null);
     this.router.navigateByUrl('/');
     this.speech.playPop();
   }

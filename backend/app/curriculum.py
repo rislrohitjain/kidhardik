@@ -245,6 +245,28 @@ SUBJECTS: list[dict[str, Any]] = [
             {"id": "brown", "label": "Brown", "hindi": "भूरा (Bhoora)", "emoji": "🧸", "color": "#A98467", "speak": "Brown! Like a cuddly teddy bear and chocolate!"},
         ],
     },
+    {
+        "id": "poems",
+        "title": "Top 10 Poems",
+        "hindi_title": "बाल कविताएँ (English & Hindi)",
+        "subtitle": "Sing Johny Johny, Twinkle, Machhli Jal Ki Rani & more!",
+        "icon": "🎵",
+        "color": "#7C3AED",
+        "gradient": "linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)",
+        "badge": "Top 10 Rhymes",
+        "items": [
+            {"id": "twinkle", "label": "Twinkle, Twinkle, Little Star", "hindi": "ट्विंकल ट्विंकल लिटिल स्टार", "emoji": "⭐", "color": "#FFB703", "speak": "Twinkle, twinkle, little star, How I wonder what you are! Up above the world so high, Like a diamond in the sky!"},
+            {"id": "johny", "label": "Johny, Johny, Yes Papa!", "hindi": "जॉनी जॉनी यस पापा", "emoji": "🍬", "color": "#FF5E7E", "speak": "Johny, Johny! Yes, Papa? Eating sugar? No, Papa! Telling lies? No, Papa! Open your mouth! Ha, ha, ha!"},
+            {"id": "baa", "label": "Baa, Baa, Black Sheep", "hindi": "बा बा ब्लैक शीप", "emoji": "🐑", "color": "#4361EE", "speak": "Baa, baa, black sheep, have you any wool? Yes sir, yes sir, three bags full!"},
+            {"id": "humpty", "label": "Humpty Dumpty", "hindi": "हम्प्टी डम्प्टी", "emoji": "🥚", "color": "#FB5607", "speak": "Humpty Dumpty sat on a wall, Humpty Dumpty had a great fall!"},
+            {"id": "rain", "label": "Rain, Rain, Go Away", "hindi": "रेन रेन गो अवे", "emoji": "🌧️", "color": "#00BBF9", "speak": "Rain, rain, go away, Come again another day! Little Hardik wants to play!"},
+            {"id": "machhli", "label": "मछली जल की रानी है", "hindi": "Machhli Jal Ki Rani Hai", "emoji": "🐟", "color": "#06D6A0", "speak": "मछली जल की रानी है, जीवन उसका पानी है! हाथ लगाओ तो डर जाएगी, बाहर निकालो तो मर जाएगी!"},
+            {"id": "chanda", "label": "चंदा मामा दूर के", "hindi": "Chanda Mama Door Ke", "emoji": "🌙", "color": "#8338EC", "speak": "चंदा मामा दूर के, पुए पकाएं बूर के! आप खाएं थाली में, मुन्ने को दें प्याली में!"},
+            {"id": "titli", "label": "तितली उड़ी बस में चढ़ी", "hindi": "Titli Udi Bus Mein Chadhi", "emoji": "🦋", "color": "#EC4899", "speak": "तितली उड़ी उड़ ना सकी, बस में चढ़ी सीट ना मिली! सीट ना मिली तो रोने लगी, ड्राइवर ने बोला आजा मेरे पास!"},
+            {"id": "lalaji", "label": "लाला जी ने केला खाया", "hindi": "Lala Ji Ne Kela Khaya", "emoji": "🍌", "color": "#F59E0B", "speak": "लाला जी ने केला खाया, केला खाकर मुँह पिचकाया! मुँह पिचका कर तोंद फुलाई, छिलका देख के आँख चुराई!"},
+            {"id": "morni", "label": "नानी तेरी मोरनी को मोर ले गए", "hindi": "Nani Teri Morni Ko", "emoji": "🦚", "color": "#2EC4B6", "speak": "नानी तेरी मोरनी को मोर ले गए, बाकी जो बचा था काले चोर ले गए!"},
+        ],
+    },
 ]
 
 DAYS_OF_WEEK = [
