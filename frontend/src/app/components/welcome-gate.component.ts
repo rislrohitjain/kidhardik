@@ -85,6 +85,36 @@ import { SpeechService } from '../services/speech.service';
             </div>
           </div>
 
+          <div class="section-block">
+            <span class="field-label">Voice Style (All Audios)</span>
+            <div class="age-row">
+              <button
+                type="button"
+                class="age-pill"
+                [class.selected]="speech.voiceMode() === 'both'"
+                (click)="speech.setVoiceMode('both')"
+              >
+                👩👨 Indian Both
+              </button>
+              <button
+                type="button"
+                class="age-pill"
+                [class.selected]="speech.voiceMode() === 'female'"
+                (click)="speech.setVoiceMode('female')"
+              >
+                👩 Indian Female
+              </button>
+              <button
+                type="button"
+                class="age-pill"
+                [class.selected]="speech.voiceMode() === 'male'"
+                (click)="speech.setVoiceMode('male')"
+              >
+                👨 Indian Male
+              </button>
+            </div>
+          </div>
+
           <button type="submit" class="toy-btn big-start" [disabled]="saving() || !kidName.trim()">
             {{ saving() ? '🚀 Opening Magic World...' : '🎉 Start Playing & Learning!' }}
           </button>
@@ -303,7 +333,7 @@ export class WelcomeGateComponent {
   @Output() entered = new EventEmitter<KidProfile>();
 
   readonly api = inject(ApiService);
-  private readonly speech = inject(SpeechService);
+  readonly speech = inject(SpeechService);
   private readonly celebration = inject(CelebrationService);
 
   readonly avatars = AVATAR_OPTIONS;
