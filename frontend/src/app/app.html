@@ -38,6 +38,9 @@
             📺 {{ tvMode() ? 'TV On' : 'TV Mode' }}
           </button>
         }
+        <button type="button" class="icon-pill word-pill" (click)="showAskWord.set(true)">
+          🔍 Ask Word
+        </button>
         <button type="button" class="icon-pill gallery" (click)="showGallery.set(true)">
           🖼️ Gallery
         </button>
@@ -48,7 +51,7 @@
     </header>
 
     <main class="main-stage">
-      <app-mascot-buddy />
+      <app-mascot-buddy (askWord)="showAskWord.set(true)" />
 
       @if (!activeSubject()) {
         <section class="hero-strip animate-pop">
@@ -64,6 +67,9 @@
               </button>
               <button type="button" class="toy-btn green" (click)="openPoemsQuick('all', 'twinkle')">
                 🎵 Top 10 Poems
+              </button>
+              <button type="button" class="toy-btn blue" (click)="showAskWord.set(true)">
+                🔍 Ask Any Word
               </button>
               <button type="button" class="toy-btn gold" (click)="show3DShowcase.set(!show3DShowcase())">
                 {{ show3DShowcase() ? '🔽 Hide 3D Toybox' : '🚀 Quick 3D Toybox' }}
@@ -136,6 +142,12 @@
 
   @if (showGallery()) {
     <app-gallery-modal (close)="showGallery.set(false)" />
+  }
+  @if (showAskWord()) {
+    <app-ask-word-modal
+      (close)="showAskWord.set(false)"
+      (drawThis)="showAskWord.set(false); openDrawingQuick('draw', $event)"
+    />
   }
 }
 

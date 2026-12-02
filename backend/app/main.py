@@ -106,6 +106,81 @@ def get_days() -> list[dict[str, str]]:
     return DAYS_OF_WEEK
 
 
+@app.get("/api/lookup")
+def lookup_word(q: str = Query(..., min_length=1, max_length=80)) -> dict:
+    needle = q.strip().lower()
+    if not needle:
+        raise HTTPException(status_code=400, detail="Query cannot be empty")
+
+    scored_items: list[tuple[int, dict]] = []
+    for subj in SUBJECTS:
+        for item in subj["items"]:
+            label = str(item.get("label", "")).lower()
+            word = str(item.get("word", "")).lower()
+            hindi = str(item.get("hindi", "")).lower()
+            english = str(item.get("english", "")).lower()
+            fact = str(item.get("fact", "")).lower()
+            score = 0
+            if needle == label or needle == word:
+                score = 100
+            elif label.startswith(needle) or word.startswith(needle):
+                score = 70
+            elif needle in label or needle in word or needle in hindi or needle in english:
+                score = 45
+            elif needle in fact:
+                score = 20
+            if score > 0:
+                scored_items.append(
+                    (
+                        score,
+                        {
+                            **item,
+                            "subject_id": subj["id"],
+                            "subject_title": subj["title"],
+                        },
+                    )
+                )
+
+    for d in DAYS_OF_WEEK:
+        if needle in d["label"].lower() or needle in d["hindi"].lower():
+            scored_items.append(
+                (
+                    85 if needle == d["label"].lower() else 50,
+                    {
+                        **d,
+                        "motion": "bounce",
+                        "sfx": "sparkle",
+                        "speak": f"Happy {d['label']}! In Hindi we say {d['hindi']}! What fun game will you play today?",
+                        "subject_id": "months",
+                        "subject_title": "Months & Days",
+                    },
+                )
+            )
+
+    scored_items.sort(key=lambda pair: pair[0], reverse=True)
+    matched_items = [pair[1] for pair in scored_items[:12]]
+
+    like_pat = f"%{needle}%"
+    with get_db() as db:
+        art_rows = db.fetchall(
+            """
+            SELECT a.*, p.name AS kid_name, p.avatar AS kid_avatar
+            FROM artworks a
+            JOIN profiles p ON a.profile_id = p.id
+            WHERE LOWER(a.title) LIKE LOWER(?) OR LOWER(a.subject) LIKE LOWER(?)
+            ORDER BY a.id DESC
+            LIMIT 8
+            """,
+            (like_pat, like_pat),
+        )
+
+    return {
+        "query": q.strip(),
+        "items": matched_items,
+        "artworks": art_rows,
+    }
+
+
 @app.get("/api/profiles", response_model=list[ProfileOut])
 def list_profiles() -> list[ProfileOut]:
     with get_db() as db:

@@ -4,6 +4,7 @@ import { AVATAR_OPTIONS, KidProfile, SubjectDetail, SubjectSummary } from './mod
 import { ApiService } from './services/api.service';
 import { CelebrationService } from './services/celebration.service';
 import { SpeechService } from './services/speech.service';
+import { AskWordModalComponent } from './components/ask-word-modal.component';
 import { GalleryModalComponent } from './components/gallery-modal.component';
 import { MascotBuddyComponent } from './components/mascot-buddy.component';
 import { SubjectPlaygroundComponent } from './components/subject-playground.component';
@@ -20,6 +21,7 @@ import { WelcomeGateComponent } from './components/welcome-gate.component';
     SubjectPlaygroundComponent,
     ThreeWorldComponent,
     GalleryModalComponent,
+    AskWordModalComponent,
   ],
   templateUrl: './app.html',
   styleUrl: './app.scss',
@@ -32,6 +34,7 @@ export class App implements OnInit {
 
   readonly activeSubject = signal<SubjectDetail | null>(null);
   readonly showGallery = signal(false);
+  readonly showAskWord = signal(false);
   readonly show3DShowcase = signal(false);
   readonly tvMode = signal(false);
   readonly presetGuide = signal<string | null>(null);
@@ -81,7 +84,9 @@ export class App implements OnInit {
   @HostListener('window:keydown', ['$event'])
   onKeyDown(e: KeyboardEvent): void {
     if (e.key === 'Escape') {
-      if (this.showGallery()) {
+      if (this.showAskWord()) {
+        this.showAskWord.set(false);
+      } else if (this.showGallery()) {
         this.showGallery.set(false);
       } else if (this.activeSubject()) {
         this.goHome();

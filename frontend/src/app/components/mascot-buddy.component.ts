@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, EventEmitter, Output, inject, signal } from '@angular/core';
 import { ApiService } from '../services/api.service';
 import { CelebrationService } from '../services/celebration.service';
 import { SpeechService } from '../services/speech.service';
@@ -64,6 +64,9 @@ import { SpeechService } from '../services/speech.service';
         <div class="buddy-actions">
           <button type="button" class="mini-pill" (click)="askAiFact()" [disabled]="thinking()">
             {{ thinking() ? '✨ Thinking...' : '✨ Ask Buddy AI' }}
+          </button>
+          <button type="button" class="mini-pill word-btn" (click)="askWord.emit()">
+            🔍 Ask Any Word
           </button>
           <button type="button" class="mini-pill speak" (click)="speakBubble()">🔊 Hear</button>
           <span class="ai-note">Buddy uses AI and can make mistakes.</span>
@@ -137,6 +140,10 @@ import { SpeechService } from '../services/speech.service';
       background: #dbeafe;
       color: #1d4ed8;
     }
+    .mini-pill.word-btn {
+      background: #fce7f3;
+      color: #be185d;
+    }
     .ai-note {
       align-self: center;
       font-size: 0.76rem;
@@ -146,6 +153,7 @@ import { SpeechService } from '../services/speech.service';
   `],
 })
 export class MascotBuddyComponent {
+  @Output() askWord = new EventEmitter<void>();
   readonly celebration = inject(CelebrationService);
   private readonly speech = inject(SpeechService);
   private readonly api = inject(ApiService);

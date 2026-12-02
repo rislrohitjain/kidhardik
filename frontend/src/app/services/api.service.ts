@@ -6,9 +6,21 @@ import {
   Artwork,
   DayItem,
   KidProfile,
+  LearningItem,
   SubjectDetail,
   SubjectSummary,
 } from '../models/learning.models';
+
+export interface LookupItem extends LearningItem {
+  subject_id: string;
+  subject_title: string;
+}
+
+export interface LookupResult {
+  query: string;
+  items: LookupItem[];
+  artworks: Artwork[];
+}
 
 const ARTWORKS_KEY = 'kidhardik_local_artworks';
 const PROFILES_KEY = 'kidhardik_local_profiles';
@@ -245,5 +257,76 @@ export class ApiService {
         ),
     );
     return res.reply;
+  }
+
+  async lookupWord(query: string): Promise<LookupResult> {
+    const clean = query.trim();
+    if (!clean) return { query: '', items: [], artworks: [] };
+
+    const localFallback = (): LookupResult => {
+      const needle = clean.toLowerCase();
+      const scored: { score: number; item: LookupItem }[] = [];
+
+      for (const subj of FALLBACK_SUBJECTS) {
+        for (const item of subj.items) {
+          const label = (item.label || '').toLowerCase();
+          const word = (item.word || '').toLowerCase();
+          const hindi = (item.hindi || '').toLowerCase();
+          const english = (item.english || '').toLowerCase();
+          const fact = (item.fact || '').toLowerCase();
+          let score = 0;
+          if (needle === label || needle === word) score = 100;
+          else if (label.startsWith(needle) || word.startsWith(needle)) score = 70;
+          else if (needle && (label.includes(needle) || word.includes(needle) || hindi.includes(needle) || english.includes(needle))) score = 45;
+          else if (fact.includes(needle)) score = 20;
+          if (score > 0) {
+            scored.push({
+              score,
+              item: { ...item, subject_id: subj.id, subject_title: subj.title },
+            });
+          }
+        }
+      }
+
+      for (const d of FALLBACK_DAYS) {
+        if (d.label.toLowerCase().includes(needle) || d.hindi.toLowerCase().includes(needle)) {
+          scored.push({
+            score: d.label.toLowerCase() === needle ? 85 : 50,
+            item: {
+              ...d,
+              motion: 'bounce',
+              sfx: 'sparkle',
+              speak: `Happy ${d.label}! In Hindi we say ${d.hindi}!`,
+              subject_id: 'months',
+              subject_title: 'Months & Days',
+            },
+          });
+        }
+      }
+
+      scored.sort((a, b) => b.score - a.score);
+      const localArts = this.readLocalList<Artwork>(ARTWORKS_KEY).filter(
+        (a) => a.title.toLowerCase().includes(needle) || a.subject.toLowerCase().includes(needle),
+      );
+      return {
+        query: clean,
+        items: scored.slice(0, 12).map((x) => x.item),
+        artworks: localArts.slice(0, 8),
+      };
+    };
+
+    const apiRes = await firstValueFrom(
+      this.http
+        .get<LookupResult>(`/api/lookup?q=${encodeURIComponent(clean)}`)
+        .pipe(catchError(() => of(null))),
+    );
+    if (apiRes && (apiRes.items.length > 0 || apiRes.artworks.length > 0)) {
+      return apiRes;
+    }
+    const fallback = localFallback();
+    if (apiRes && fallback.items.length === 0 && fallback.artworks.length === 0) {
+      return apiRes;
+    }
+    return fallback;
   }
 }

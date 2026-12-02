@@ -80,3 +80,9 @@ def test_profile_progress_artworks_and_buddy(client: TestClient):
     buddy = client.post("/api/buddy-chat", json={"kid_name": "Hardik", "subject": "fruits", "topic": "Mango"})
     assert buddy.status_code == 200
     assert "Hardik" in buddy.json()["reply"] or len(buddy.json()["reply"]) > 5
+
+    lookup = client.get("/api/lookup?q=Apple")
+    assert lookup.status_code == 200
+    data = lookup.json()
+    assert len(data["items"]) >= 1
+    assert len(data["artworks"]) == 1
