@@ -36,6 +36,7 @@ export class App implements OnInit {
   readonly showGallery = signal(false);
   readonly showAskWord = signal(false);
   readonly show3DShowcase = signal(false);
+  readonly showParentFooter = signal(false);
   readonly tvMode = signal(false);
   readonly presetGuide = signal<string | null>(null);
   readonly presetTab = signal<'fill' | 'draw' | '3d' | null>(null);
@@ -79,6 +80,15 @@ export class App implements OnInit {
     if (prof && !this.activeSubject()) {
       this.celebration.say(`Hi ${prof.name}! Pick a fun subject or color in 3D! 🌟`, 'happy');
     }
+  }
+
+  @HostListener('window:contextmenu', ['$event'])
+  onContextMenu(e: MouseEvent): void {
+    const target = e.target as HTMLElement | null;
+    if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA')) {
+      return;
+    }
+    e.preventDefault();
   }
 
   @HostListener('window:keydown', ['$event'])

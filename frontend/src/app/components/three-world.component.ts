@@ -48,6 +48,7 @@ type ToyModelId = 'apple' | 'rocket' | 'robot' | 'house' | 'shapes';
 
       <div
         class="three-stage-wrap"
+        (contextmenu)="$event.preventDefault()"
         (pointermove)="updateStagePointer($event)"
         (pointerleave)="stagePointer.set(null)"
       >

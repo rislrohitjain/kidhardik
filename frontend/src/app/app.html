@@ -1,10 +1,10 @@
 @if (!api.profile()) {
   <app-welcome-gate (entered)="onProfileEntered($event)" />
 } @else {
-  <div class="app-shell" [class.tv-shell]="tvMode()">
+  <div class="app-shell" [class.tv-shell]="tvMode()" [class.kid-play-mode]="!!activeSubject()">
     <header class="top-bar">
-      <a href="/" class="site-brand" (click)="goHome($event)" title="Go to KidHardik Home">
-        <img src="/logo.png" alt="KidHardik Logo" class="site-logo" />
+      <a href="/" class="site-brand" draggable="false" (click)="goHome($event)" title="Go to KidHardik Home">
+        <img src="/logo.png" alt="KidHardik Logo" class="site-logo" draggable="false" />
         <div class="site-title-wrap">
           <span class="site-title">KidHardik</span>
           <small class="site-sub">Care &amp; Growth World</small>
@@ -155,10 +155,20 @@
   <div class="dev-footer-inner">
     <div class="dev-top-meta">
       <span>KidHardik Magic Learning World</span>
+      @if (activeSubject()) {
+        <button
+          type="button"
+          class="parent-toggle-btn"
+          (click)="showParentFooter.set(!showParentFooter())"
+        >
+          {{ showParentFooter() ? '🔼 Hide Developer & AI Info' : '👨‍💻 Developer & AI Info (Parents)' }}
+        </button>
+      }
       <span>Parent Support: <strong>{{ api.supportPhone() }}</strong></span>
     </div>
 
-    <div class="dev-profile-grid">
+    @if (!activeSubject() || showParentFooter()) {
+      <div class="dev-profile-grid">
       <div class="dev-card">
         <div class="dev-badge">👨‍💻 Software engineer of this site</div>
         <h3>Rohit Jain</h3>
@@ -253,6 +263,7 @@
         </p>
       </div>
     </div>
+    }
   </div>
 </footer>
 <router-outlet />

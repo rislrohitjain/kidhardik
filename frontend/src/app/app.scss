@@ -512,3 +512,37 @@
   color: #64748b;
   font-weight: 600;
 }
+
+.parent-toggle-btn {
+  border: 2px solid #c7d2fe;
+  background: #eef2ff;
+  color: #3730a3;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 640px) {
+  .app-shell.kid-play-mode {
+    padding: 8px 10px 88px;
+    gap: 10px;
+  }
+  .kid-play-mode .top-bar {
+    padding: 8px 10px;
+    border-radius: 22px;
+    gap: 8px;
+  }
+  .kid-play-mode .site-sub,
+  .kid-play-mode .kid-meta small {
+    display: none;
+  }
+  .kid-play-mode .top-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .kid-play-mode .icon-pill {
+    padding: 7px 10px;
+    font-size: 0.82rem;
+  }
+}

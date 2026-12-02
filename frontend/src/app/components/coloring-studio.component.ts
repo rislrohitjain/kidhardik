@@ -138,7 +138,7 @@ const TEMPLATES: ColoringTemplate[] = [
   standalone: true,
   imports: [ThreeWorldComponent],
   template: `
-    <div class="studio-wrap animate-pop">
+    <div class="studio-wrap animate-pop" (contextmenu)="$event.preventDefault()">
       <div class="studio-tabs">
         <button type="button" class="tab-pill" [class.active]="tab() === 'fill'" (click)="setTab('fill')">
           🪣 Tap-to-Fill Book
@@ -153,16 +153,17 @@ const TEMPLATES: ColoringTemplate[] = [
 
       <div class="share-bar">
         <span class="share-label">🔗 Drawing Link:</span>
-        <input
-          type="text"
-          class="share-url-input"
-          [value]="shareUrl()"
-          readonly
-          aria-label="Shareable Drawing URL"
+        <span
+          class="share-url-text"
+          role="button"
+          tabindex="0"
           (click)="copyDrawingLink()"
-        />
+          (keydown.enter)="copyDrawingLink()"
+        >
+          {{ shareUrl() }}
+        </span>
         <button type="button" class="share-btn copy" (click)="copyDrawingLink()">
-          {{ copied() ? '✅ Copied!' : '📋 Copy Link' }}
+          {{ copied() ? '✅ Copied!' : '📋 Copy' }}
         </button>
         <button type="button" class="share-btn send" (click)="shareDrawingLink()">
           📤 Share
@@ -361,9 +362,11 @@ const TEMPLATES: ColoringTemplate[] = [
               width="720"
               height="440"
               class="draw-canvas"
+              (contextmenu)="$event.preventDefault()"
               (pointerdown)="startStroke($event)"
               (pointermove)="moveStroke($event)"
               (pointerup)="endStroke()"
+              (pointercancel)="endStroke()"
               (pointerleave)="endStroke()"
             ></canvas>
             @if (traceGuide() !== 'none') {
@@ -489,16 +492,56 @@ const TEMPLATES: ColoringTemplate[] = [
       color: #4338ca;
       white-space: nowrap;
     }
-    .share-url-input {
+    .share-url-text {
       flex: 1;
-      min-width: 180px;
+      min-width: 140px;
       padding: 8px 12px;
       border-radius: 14px;
       border: 2px solid #e0e7ff;
       background: #f8fafc;
       color: #1e1b4b;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    @media (max-width: 640px) {
+      .studio-tabs {
+        gap: 6px;
+      }
+      .tab-pill {
+        flex: 1;
+        padding: 10px 10px;
+        font-size: 0.9rem;
+        text-align: center;
+      }
+      .share-bar {
+        padding: 8px 10px;
+      }
+      .share-label {
+        display: none;
+      }
+      .canvas-card,
+      .draw-layout {
+        padding: 12px;
+        border-radius: 24px;
+      }
+      .palette-bar {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        width: 100%;
+        padding: 6px 4px;
+        -webkit-overflow-scrolling: touch;
+      }
+      .crayon-dot,
+      .custom-color-btn {
+        flex-shrink: 0;
+        width: 44px;
+        height: 44px;
+      }
     }
     .share-btn {
       border: none;
@@ -1077,6 +1120,13 @@ export class ColoringStudioComponent implements AfterViewInit, OnChanges {
   }
 
   startStroke(e: PointerEvent): void {
+    e.preventDefault();
+    const target = e.currentTarget as HTMLElement | null;
+    try {
+      target?.setPointerCapture?.(e.pointerId);
+    } catch {
+      // ignore if unsupported
+    }
     this.drawing = true;
     [this.lastX, this.lastY] = this.canvasCoords(e);
   }
