@@ -696,7 +696,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Apple! Crunchy and sweet! (सेब)",
+        "speak": "Yum! Look at this fresh fruit, Apple! Crunchy and sweet! (सेब) Have you tasted sweet Apple before?",
         "fact": "Crunchy and sweet! (सेब)"
       },
       {
@@ -706,7 +706,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Banana! Soft yellow energy fruit! (केला)",
+        "speak": "Yum! Look at this fresh fruit, Banana! Soft yellow energy fruit! (केला) Do you like eating juicy Banana?",
         "fact": "Soft yellow energy fruit! (केला)"
       },
       {
@@ -716,7 +716,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Mango! King of fruits! (आम)",
+        "speak": "Yum! Look at this fresh fruit, Mango! King of fruits! (आम) What colour is this Mango, can you tell me?",
         "fact": "King of fruits! (आम)"
       },
       {
@@ -726,7 +726,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Orange! Round and juicy! (संतरा)",
+        "speak": "Yum! Look at this fresh fruit, Orange! Round and juicy! (संतरा) Have you tasted sweet Orange before?",
         "fact": "Round and juicy! (संतरा)"
       },
       {
@@ -736,7 +736,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Grapes! Sweet purple bunches! (अंगूर)",
+        "speak": "Yum! Look at this fresh fruit, Grapes! Sweet purple bunches! (अंगूर) Do you like eating juicy Grapes?",
         "fact": "Sweet purple bunches! (अंगूर)"
       },
       {
@@ -746,7 +746,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Watermelon! Cool summer fruit! (तरबूज़)",
+        "speak": "Yum! Look at this fresh fruit, Watermelon! Cool summer fruit! (तरबूज़) What colour is this Watermelon, can you tell me?",
         "fact": "Cool summer fruit! (तरबूज़)"
       },
       {
@@ -756,7 +756,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Papaya! Soft orange fruit! (पपीता)",
+        "speak": "Yum! Look at this fresh fruit, Papaya! Soft orange fruit! (पपीता) Have you tasted sweet Papaya before?",
         "fact": "Soft orange fruit! (पपीता)"
       },
       {
@@ -766,7 +766,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Pineapple! Wears a leafy green crown!",
+        "speak": "Yum! Look at this fresh fruit, Pineapple! Wears a leafy green crown! Do you like eating juicy Pineapple?",
         "fact": "Wears a leafy green crown!"
       },
       {
@@ -776,7 +776,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#D90429",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Pomegranate! Full of ruby red pearls! (अनार)",
+        "speak": "Yum! Look at this fresh fruit, Pomegranate! Full of ruby red pearls! (अनार) What colour is this Pomegranate, can you tell me?",
         "fact": "Full of ruby red pearls! (अनार)"
       },
       {
@@ -786,7 +786,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Guava! Crunchy green fruit! (अमरूद)",
+        "speak": "Yum! Look at this fresh fruit, Guava! Crunchy green fruit! (अमरूद) Have you tasted sweet Guava before?",
         "fact": "Crunchy green fruit! (अमरूद)"
       },
       {
@@ -796,7 +796,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Strawberry! Bright red heart berry!",
+        "speak": "Yum! Look at this fresh fruit, Strawberry! Bright red heart berry! Do you like eating juicy Strawberry?",
         "fact": "Bright red heart berry!"
       },
       {
@@ -806,7 +806,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Blueberry! Tiny blue super berry!",
+        "speak": "Yum! Look at this fresh fruit, Blueberry! Tiny blue super berry! What colour is this Blueberry, can you tell me?",
         "fact": "Tiny blue super berry!"
       },
       {
@@ -816,7 +816,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Raspberry! Sweet pink-red berry!",
+        "speak": "Yum! Look at this fresh fruit, Raspberry! Sweet pink-red berry! Have you tasted sweet Raspberry before?",
         "fact": "Sweet pink-red berry!"
       },
       {
@@ -826,7 +826,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Blackberry! Juicy dark berry!",
+        "speak": "Yum! Look at this fresh fruit, Blackberry! Juicy dark berry! Do you like eating juicy Blackberry?",
         "fact": "Juicy dark berry!"
       },
       {
@@ -836,7 +836,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Kiwi! Fuzzy outside, green inside!",
+        "speak": "Yum! Look at this fresh fruit, Kiwi! Fuzzy outside, green inside! What colour is this Kiwi, can you tell me?",
         "fact": "Fuzzy outside, green inside!"
       },
       {
@@ -846,7 +846,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Pear! Bell-shaped juicy fruit!",
+        "speak": "Yum! Look at this fresh fruit, Pear! Bell-shaped juicy fruit! Have you tasted sweet Pear before?",
         "fact": "Bell-shaped juicy fruit!"
       },
       {
@@ -856,7 +856,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Peach! Soft fuzzy pink-orange fruit!",
+        "speak": "Yum! Look at this fresh fruit, Peach! Soft fuzzy pink-orange fruit! Do you like eating juicy Peach?",
         "fact": "Soft fuzzy pink-orange fruit!"
       },
       {
@@ -866,7 +866,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Plum! Sweet purple stone fruit!",
+        "speak": "Yum! Look at this fresh fruit, Plum! Sweet purple stone fruit! What colour is this Plum, can you tell me?",
         "fact": "Sweet purple stone fruit!"
       },
       {
@@ -876,7 +876,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Cherry! Twin shiny red cherries!",
+        "speak": "Yum! Look at this fresh fruit, Cherry! Twin shiny red cherries! Have you tasted sweet Cherry before?",
         "fact": "Twin shiny red cherries!"
       },
       {
@@ -886,7 +886,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Apricot! Golden sunny fruit!",
+        "speak": "Yum! Look at this fresh fruit, Apricot! Golden sunny fruit! Do you like eating juicy Apricot?",
         "fact": "Golden sunny fruit!"
       },
       {
@@ -896,7 +896,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Lychee! Sweet juicy white fruit inside!",
+        "speak": "Yum! Look at this fresh fruit, Lychee! Sweet juicy white fruit inside! What colour is this Lychee, can you tell me?",
         "fact": "Sweet juicy white fruit inside!"
       },
       {
@@ -906,7 +906,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Jackfruit! Big spiky tropical fruit!",
+        "speak": "Yum! Look at this fresh fruit, Jackfruit! Big spiky tropical fruit! Have you tasted sweet Jackfruit before?",
         "fact": "Big spiky tropical fruit!"
       },
       {
@@ -916,7 +916,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Custard Apple! Creamy sweet sitaphal!",
+        "speak": "Yum! Look at this fresh fruit, Custard Apple! Creamy sweet sitaphal! Do you like eating juicy Custard Apple?",
         "fact": "Creamy sweet sitaphal!"
       },
       {
@@ -926,7 +926,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Sapodilla (Chikoo)! Sweet brown chikoo!",
+        "speak": "Yum! Look at this fresh fruit, Sapodilla (Chikoo)! Sweet brown chikoo! What colour is this Sapodilla (Chikoo), can you tell me?",
         "fact": "Sweet brown chikoo!"
       },
       {
@@ -936,7 +936,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Fig! Sweet soft anjeer!",
+        "speak": "Yum! Look at this fresh fruit, Fig! Sweet soft anjeer! Have you tasted sweet Fig before?",
         "fact": "Sweet soft anjeer!"
       },
       {
@@ -946,7 +946,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Date! Sweet energy khajoor!",
+        "speak": "Yum! Look at this fresh fruit, Date! Sweet energy khajoor! Do you like eating juicy Date?",
         "fact": "Sweet energy khajoor!"
       },
       {
@@ -956,7 +956,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Coconut! Cool coconut water inside!",
+        "speak": "Yum! Look at this fresh fruit, Coconut! Cool coconut water inside! What colour is this Coconut, can you tell me?",
         "fact": "Cool coconut water inside!"
       },
       {
@@ -966,7 +966,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Lemon! Tangy yellow nimbu!",
+        "speak": "Yum! Look at this fresh fruit, Lemon! Tangy yellow nimbu! Have you tasted sweet Lemon before?",
         "fact": "Tangy yellow nimbu!"
       },
       {
@@ -976,7 +976,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "spin",
         "sfx": "splash",
-        "speak": "Sweet Lime (Mosambi)! Refreshing mosambi juice!",
+        "speak": "Yum! Look at this fresh fruit, Sweet Lime (Mosambi)! Refreshing mosambi juice! Do you like eating juicy Sweet Lime (Mosambi)?",
         "fact": "Refreshing mosambi juice!"
       },
       {
@@ -986,7 +986,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF6B6B",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Grapefruit! Big tangy pink citrus!",
+        "speak": "Yum! Look at this fresh fruit, Grapefruit! Big tangy pink citrus! What colour is this Grapefruit, can you tell me?",
         "fact": "Big tangy pink citrus!"
       },
       {
@@ -996,7 +996,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Muskmelon! Sweet kharbuja melon!",
+        "speak": "Yum! Look at this fresh fruit, Muskmelon! Sweet kharbuja melon! Have you tasted sweet Muskmelon before?",
         "fact": "Sweet kharbuja melon!"
       },
       {
@@ -1006,7 +1006,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Dragon Fruit! Bright pink spiky wonder!",
+        "speak": "Yum! Look at this fresh fruit, Dragon Fruit! Bright pink spiky wonder! Do you like eating juicy Dragon Fruit?",
         "fact": "Bright pink spiky wonder!"
       },
       {
@@ -1016,7 +1016,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Passion Fruit! Fragrant tropical fruit!",
+        "speak": "Yum! Look at this fresh fruit, Passion Fruit! Fragrant tropical fruit! What colour is this Passion Fruit, can you tell me?",
         "fact": "Fragrant tropical fruit!"
       },
       {
@@ -1026,7 +1026,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "spin",
         "sfx": "sparkle",
-        "speak": "Starfruit! Shaped like a shiny star!",
+        "speak": "Yum! Look at this fresh fruit, Starfruit! Shaped like a shiny star! Have you tasted sweet Starfruit before?",
         "fact": "Shaped like a shiny star!"
       },
       {
@@ -1036,7 +1036,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Avocado! Creamy green fruit!",
+        "speak": "Yum! Look at this fresh fruit, Avocado! Creamy green fruit! Do you like eating juicy Avocado?",
         "fact": "Creamy green fruit!"
       },
       {
@@ -1046,7 +1046,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Persimmon! Sweet orange autumn fruit!",
+        "speak": "Yum! Look at this fresh fruit, Persimmon! Sweet orange autumn fruit! What colour is this Persimmon, can you tell me?",
         "fact": "Sweet orange autumn fruit!"
       },
       {
@@ -1056,7 +1056,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#D90429",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Cranberries! Tart little red berries!",
+        "speak": "Yum! Look at this fresh fruit, Cranberries! Tart little red berries! Have you tasted sweet Cranberries before?",
         "fact": "Tart little red berries!"
       },
       {
@@ -1066,7 +1066,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Gooseberry (Amla)! Vitamin-C rich amla!",
+        "speak": "Yum! Look at this fresh fruit, Gooseberry (Amla)! Vitamin-C rich amla! Do you like eating juicy Gooseberry (Amla)?",
         "fact": "Vitamin-C rich amla!"
       },
       {
@@ -1076,7 +1076,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8D5524",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Tamarind! Tangy imli pods!",
+        "speak": "Yum! Look at this fresh fruit, Tamarind! Tangy imli pods! What colour is this Tamarind, can you tell me?",
         "fact": "Tangy imli pods!"
       },
       {
@@ -1086,7 +1086,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Mulberry! Long sweet shahtoot berries!",
+        "speak": "Yum! Look at this fresh fruit, Mulberry! Long sweet shahtoot berries! Have you tasted sweet Mulberry before?",
         "fact": "Long sweet shahtoot berries!"
       },
       {
@@ -1096,7 +1096,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Jamun (Black Plum)! Purple summer jamun!",
+        "speak": "Yum! Look at this fresh fruit, Jamun (Black Plum)! Purple summer jamun! Do you like eating juicy Jamun (Black Plum)?",
         "fact": "Purple summer jamun!"
       },
       {
@@ -1106,7 +1106,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Wood Apple (Bael)! Cool summer bael fruit!",
+        "speak": "Yum! Look at this fresh fruit, Wood Apple (Bael)! Cool summer bael fruit! What colour is this Wood Apple (Bael), can you tell me?",
         "fact": "Cool summer bael fruit!"
       },
       {
@@ -1116,7 +1116,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Rambutan! Hairy red sweet fruit!",
+        "speak": "Yum! Look at this fresh fruit, Rambutan! Hairy red sweet fruit! Have you tasted sweet Rambutan before?",
         "fact": "Hairy red sweet fruit!"
       },
       {
@@ -1126,7 +1126,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Mangosteen! Purple queen of tropical fruits!",
+        "speak": "Yum! Look at this fresh fruit, Mangosteen! Purple queen of tropical fruits! Do you like eating juicy Mangosteen?",
         "fact": "Purple queen of tropical fruits!"
       },
       {
@@ -1136,7 +1136,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Durian! Spiky tropical king fruit!",
+        "speak": "Yum! Look at this fresh fruit, Durian! Spiky tropical king fruit! What colour is this Durian, can you tell me?",
         "fact": "Spiky tropical king fruit!"
       },
       {
@@ -1146,7 +1146,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Pomelo! Giant sweet citrus fruit!",
+        "speak": "Yum! Look at this fresh fruit, Pomelo! Giant sweet citrus fruit! Have you tasted sweet Pomelo before?",
         "fact": "Giant sweet citrus fruit!"
       },
       {
@@ -1156,7 +1156,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Mandarin! Easy-to-peel sweet orange!",
+        "speak": "Yum! Look at this fresh fruit, Mandarin! Easy-to-peel sweet orange! Do you like eating juicy Mandarin?",
         "fact": "Easy-to-peel sweet orange!"
       },
       {
@@ -1166,7 +1166,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Nectarine! Smooth-skinned sweet peach!",
+        "speak": "Yum! Look at this fresh fruit, Nectarine! Smooth-skinned sweet peach! What colour is this Nectarine, can you tell me?",
         "fact": "Smooth-skinned sweet peach!"
       },
       {
@@ -1176,7 +1176,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Cantaloupe! Sweet orange melon!",
+        "speak": "Yum! Look at this fresh fruit, Cantaloupe! Sweet orange melon! Have you tasted sweet Cantaloupe before?",
         "fact": "Sweet orange melon!"
       },
       {
@@ -1186,7 +1186,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Olive! Little green or black olive!",
+        "speak": "Yum! Look at this fresh fruit, Olive! Little green or black olive! Do you like eating juicy Olive?",
         "fact": "Little green or black olive!"
       }
     ],
@@ -1209,7 +1209,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Potato! Everyone's favorite aloo!",
+        "speak": "Look! That is a healthy vegetable, Potato! Everyone's favorite aloo! Have you seen Potato in the kitchen?",
         "fact": "Everyone's favorite aloo!"
       },
       {
@@ -1219,7 +1219,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Tomato! Red juicy tamatar!",
+        "speak": "Look! That is a healthy vegetable, Tomato! Red juicy tamatar! Do you eat Tomato to grow strong?",
         "fact": "Red juicy tamatar!"
       },
       {
@@ -1229,7 +1229,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#B56576",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Onion! Has yummy crunchy layers!",
+        "speak": "Look! That is a healthy vegetable, Onion! Has yummy crunchy layers! Can you tell me what colour Onion is?",
         "fact": "Has yummy crunchy layers!"
       },
       {
@@ -1239,7 +1239,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Garlic! Little white flavor cloves!",
+        "speak": "Look! That is a healthy vegetable, Garlic! Little white flavor cloves! Have you seen Garlic in the kitchen?",
         "fact": "Little white flavor cloves!"
       },
       {
@@ -1249,7 +1249,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Ginger! Warm spicy adrak root!",
+        "speak": "Look! That is a healthy vegetable, Ginger! Warm spicy adrak root! Do you eat Ginger to grow strong?",
         "fact": "Warm spicy adrak root!"
       },
       {
@@ -1259,7 +1259,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Carrot! Good for bright eyes!",
+        "speak": "Look! That is a healthy vegetable, Carrot! Good for bright eyes! Can you tell me what colour Carrot is?",
         "fact": "Good for bright eyes!"
       },
       {
@@ -1269,7 +1269,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Radish! Crunchy white mooli!",
+        "speak": "Look! That is a healthy vegetable, Radish! Crunchy white mooli! Have you seen Radish in the kitchen?",
         "fact": "Crunchy white mooli!"
       },
       {
@@ -1279,7 +1279,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#D90429",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Beetroot! Deep red healthy chukandar!",
+        "speak": "Look! That is a healthy vegetable, Beetroot! Deep red healthy chukandar! Do you eat Beetroot to grow strong?",
         "fact": "Deep red healthy chukandar!"
       },
       {
@@ -1289,7 +1289,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Cabbage! Round leafy patta gobhi!",
+        "speak": "Look! That is a healthy vegetable, Cabbage! Round leafy patta gobhi! Can you tell me what colour Cabbage is?",
         "fact": "Round leafy patta gobhi!"
       },
       {
@@ -1299,7 +1299,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Cauliflower! White flower phool gobhi!",
+        "speak": "Look! That is a healthy vegetable, Cauliflower! White flower phool gobhi! Have you seen Cauliflower in the kitchen?",
         "fact": "White flower phool gobhi!"
       },
       {
@@ -1309,7 +1309,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Broccoli! Looks like a tiny green tree!",
+        "speak": "Look! That is a healthy vegetable, Broccoli! Looks like a tiny green tree! Do you eat Broccoli to grow strong?",
         "fact": "Looks like a tiny green tree!"
       },
       {
@@ -1319,7 +1319,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Spinach! Makes muscles strong like palak!",
+        "speak": "Look! That is a healthy vegetable, Spinach! Makes muscles strong like palak! Can you tell me what colour Spinach is?",
         "fact": "Makes muscles strong like palak!"
       },
       {
@@ -1329,7 +1329,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Fenugreek (Methi)! Healthy green methi leaves!",
+        "speak": "Look! That is a healthy vegetable, Fenugreek (Methi)! Healthy green methi leaves! Have you seen Fenugreek (Methi) in the kitchen?",
         "fact": "Healthy green methi leaves!"
       },
       {
@@ -1339,7 +1339,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Coriander! Fresh smelling dhaniya!",
+        "speak": "Look! That is a healthy vegetable, Coriander! Fresh smelling dhaniya! Do you eat Coriander to grow strong?",
         "fact": "Fresh smelling dhaniya!"
       },
       {
@@ -1349,7 +1349,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Mint! Cool fresh pudina leaves!",
+        "speak": "Look! That is a healthy vegetable, Mint! Cool fresh pudina leaves! Can you tell me what colour Mint is?",
         "fact": "Cool fresh pudina leaves!"
       },
       {
@@ -1359,7 +1359,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Peas! Little green matar pearls!",
+        "speak": "Look! That is a healthy vegetable, Peas! Little green matar pearls! Have you seen Peas in the kitchen?",
         "fact": "Little green matar pearls!"
       },
       {
@@ -1369,7 +1369,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "French Beans! Long crunchy green beans!",
+        "speak": "Look! That is a healthy vegetable, French Beans! Long crunchy green beans! Do you eat French Beans to grow strong?",
         "fact": "Long crunchy green beans!"
       },
       {
@@ -1379,7 +1379,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Ladyfinger (Okra)! Green bhindi pods!",
+        "speak": "Look! That is a healthy vegetable, Ladyfinger (Okra)! Green bhindi pods! Can you tell me what colour Ladyfinger (Okra) is?",
         "fact": "Green bhindi pods!"
       },
       {
@@ -1389,7 +1389,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Brinjal (Eggplant)! Purple baingan with a green cap!",
+        "speak": "Look! That is a healthy vegetable, Brinjal (Eggplant)! Purple baingan with a green cap! Have you seen Brinjal (Eggplant) in the kitchen?",
         "fact": "Purple baingan with a green cap!"
       },
       {
@@ -1399,7 +1399,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Capsicum (Bell Pepper)! Crunchy green shimla mirch!",
+        "speak": "Look! That is a healthy vegetable, Capsicum (Bell Pepper)! Crunchy green shimla mirch! Do you eat Capsicum (Bell Pepper) to grow strong?",
         "fact": "Crunchy green shimla mirch!"
       },
       {
@@ -1409,7 +1409,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Chilli! Spicy little mirchi!",
+        "speak": "Look! That is a healthy vegetable, Chilli! Spicy little mirchi! Can you tell me what colour Chilli is?",
         "fact": "Spicy little mirchi!"
       },
       {
@@ -1419,7 +1419,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Cucumber! Cool crunchy kheera!",
+        "speak": "Look! That is a healthy vegetable, Cucumber! Cool crunchy kheera! Have you seen Cucumber in the kitchen?",
         "fact": "Cool crunchy kheera!"
       },
       {
@@ -1429,7 +1429,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Pumpkin! Big round orange kaddu!",
+        "speak": "Look! That is a healthy vegetable, Pumpkin! Big round orange kaddu! Do you eat Pumpkin to grow strong?",
         "fact": "Big round orange kaddu!"
       },
       {
@@ -1439,7 +1439,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Bottle Gourd (Lauki)! Healthy green lauki!",
+        "speak": "Look! That is a healthy vegetable, Bottle Gourd (Lauki)! Healthy green lauki! Can you tell me what colour Bottle Gourd (Lauki) is?",
         "fact": "Healthy green lauki!"
       },
       {
@@ -1449,7 +1449,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Bitter Gourd (Karela)! Bumpy healthy karela!",
+        "speak": "Look! That is a healthy vegetable, Bitter Gourd (Karela)! Bumpy healthy karela! Have you seen Bitter Gourd (Karela) in the kitchen?",
         "fact": "Bumpy healthy karela!"
       },
       {
@@ -1459,7 +1459,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Ridge Gourd! Ridged green turai!",
+        "speak": "Look! That is a healthy vegetable, Ridge Gourd! Ridged green turai! Do you eat Ridge Gourd to grow strong?",
         "fact": "Ridged green turai!"
       },
       {
@@ -1469,7 +1469,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Snake Gourd! Long curly chichinda!",
+        "speak": "Look! That is a healthy vegetable, Snake Gourd! Long curly chichinda! Can you tell me what colour Snake Gourd is?",
         "fact": "Long curly chichinda!"
       },
       {
@@ -1479,7 +1479,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Pointed Gourd (Parwal)! Little green parwal!",
+        "speak": "Look! That is a healthy vegetable, Pointed Gourd (Parwal)! Little green parwal! Have you seen Pointed Gourd (Parwal) in the kitchen?",
         "fact": "Little green parwal!"
       },
       {
@@ -1489,7 +1489,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "drum",
-        "speak": "Drumstick! Long healthy sahjan sticks!",
+        "speak": "Look! That is a healthy vegetable, Drumstick! Long healthy sahjan sticks! Do you eat Drumstick to grow strong?",
         "fact": "Long healthy sahjan sticks!"
       },
       {
@@ -1499,7 +1499,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Sweet Potato! Sweet roasted shakarkandi!",
+        "speak": "Look! That is a healthy vegetable, Sweet Potato! Sweet roasted shakarkandi! Can you tell me what colour Sweet Potato is?",
         "fact": "Sweet roasted shakarkandi!"
       },
       {
@@ -1509,7 +1509,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Yam! Earthy jimikand root!",
+        "speak": "Look! That is a healthy vegetable, Yam! Earthy jimikand root! Have you seen Yam in the kitchen?",
         "fact": "Earthy jimikand root!"
       },
       {
@@ -1519,7 +1519,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Taro Root (Arbi)! Little brown arbi!",
+        "speak": "Look! That is a healthy vegetable, Taro Root (Arbi)! Little brown arbi! Do you eat Taro Root (Arbi) to grow strong?",
         "fact": "Little brown arbi!"
       },
       {
@@ -1529,7 +1529,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#C77DFF",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Turnip! Purple and white shalgam!",
+        "speak": "Look! That is a healthy vegetable, Turnip! Purple and white shalgam! Can you tell me what colour Turnip is?",
         "fact": "Purple and white shalgam!"
       },
       {
@@ -1539,7 +1539,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "boing",
-        "speak": "Mushroom! Looks like a tiny umbrella!",
+        "speak": "Look! That is a healthy vegetable, Mushroom! Looks like a tiny umbrella! Have you seen Mushroom in the kitchen?",
         "fact": "Looks like a tiny umbrella!"
       },
       {
@@ -1549,7 +1549,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "jump",
         "sfx": "pop",
-        "speak": "Corn! Golden kernels make popcorn!",
+        "speak": "Look! That is a healthy vegetable, Corn! Golden kernels make popcorn! Do you eat Corn to grow strong?",
         "fact": "Golden kernels make popcorn!"
       },
       {
@@ -1559,7 +1559,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Lettuce! Crisp green salad leaves!",
+        "speak": "Look! That is a healthy vegetable, Lettuce! Crisp green salad leaves! Can you tell me what colour Lettuce is?",
         "fact": "Crisp green salad leaves!"
       },
       {
@@ -1569,7 +1569,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Celery! Crunchy green stalks!",
+        "speak": "Look! That is a healthy vegetable, Celery! Crunchy green stalks! Have you seen Celery in the kitchen?",
         "fact": "Crunchy green stalks!"
       },
       {
@@ -1579,7 +1579,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Zucchini! Soft green summer squash!",
+        "speak": "Look! That is a healthy vegetable, Zucchini! Soft green summer squash! Do you eat Zucchini to grow strong?",
         "fact": "Soft green summer squash!"
       },
       {
@@ -1589,7 +1589,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Asparagus! Tall green veggie spears!",
+        "speak": "Look! That is a healthy vegetable, Asparagus! Tall green veggie spears! Can you tell me what colour Asparagus is?",
         "fact": "Tall green veggie spears!"
       },
       {
@@ -1599,7 +1599,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Artichoke! Layered green flower bud!",
+        "speak": "Look! That is a healthy vegetable, Artichoke! Layered green flower bud! Have you seen Artichoke in the kitchen?",
         "fact": "Layered green flower bud!"
       },
       {
@@ -1609,7 +1609,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Leek! Tall mild onion relative!",
+        "speak": "Look! That is a healthy vegetable, Leek! Tall mild onion relative! Do you eat Leek to grow strong?",
         "fact": "Tall mild onion relative!"
       },
       {
@@ -1619,7 +1619,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Spring Onion! Green leafy hara pyaaz!",
+        "speak": "Look! That is a healthy vegetable, Spring Onion! Green leafy hara pyaaz! Can you tell me what colour Spring Onion is?",
         "fact": "Green leafy hara pyaaz!"
       },
       {
@@ -1629,7 +1629,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Brussels Sprouts! Cute mini green cabbages!",
+        "speak": "Look! That is a healthy vegetable, Brussels Sprouts! Cute mini green cabbages! Have you seen Brussels Sprouts in the kitchen?",
         "fact": "Cute mini green cabbages!"
       },
       {
@@ -1639,7 +1639,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Kale! Curly superfood greens!",
+        "speak": "Look! That is a healthy vegetable, Kale! Curly superfood greens! Do you eat Kale to grow strong?",
         "fact": "Curly superfood greens!"
       },
       {
@@ -1649,7 +1649,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Bok Choy! Crisp Asian cabbage!",
+        "speak": "Look! That is a healthy vegetable, Bok Choy! Crisp Asian cabbage! Can you tell me what colour Bok Choy is?",
         "fact": "Crisp Asian cabbage!"
       },
       {
@@ -1659,7 +1659,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "spin",
         "sfx": "splash",
-        "speak": "Lotus Stem! Crunchy kamal kakdi!",
+        "speak": "Look! That is a healthy vegetable, Lotus Stem! Crunchy kamal kakdi! Have you seen Lotus Stem in the kitchen?",
         "fact": "Crunchy kamal kakdi!"
       },
       {
@@ -1669,7 +1669,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Raw Banana! Green cooking kachcha kela!",
+        "speak": "Look! That is a healthy vegetable, Raw Banana! Green cooking kachcha kela! Do you eat Raw Banana to grow strong?",
         "fact": "Green cooking kachcha kela!"
       },
       {
@@ -1679,7 +1679,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Cluster Beans (Gavar)! Tiny green gavar phali!",
+        "speak": "Look! That is a healthy vegetable, Cluster Beans (Gavar)! Tiny green gavar phali! Can you tell me what colour Cluster Beans (Gavar) is?",
         "fact": "Tiny green gavar phali!"
       },
       {
@@ -1689,7 +1689,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Broad Beans! Flat green sem beans!",
+        "speak": "Look! That is a healthy vegetable, Broad Beans! Flat green sem beans! Have you seen Broad Beans in the kitchen?",
         "fact": "Flat green sem beans!"
       },
       {
@@ -1699,7 +1699,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Curry Leaves! Fragrant kadi patta leaves!",
+        "speak": "Look! That is a healthy vegetable, Curry Leaves! Fragrant kadi patta leaves! Do you eat Curry Leaves to grow strong?",
         "fact": "Fragrant kadi patta leaves!"
       }
     ],
@@ -1722,7 +1722,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4EA8DE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Head! Nod your head yes yes!",
+        "speak": "Touch gently near your Head! Nod your head yes yes! Can you point to your Head right now?",
         "fact": "Nod your head yes yes!"
       },
       {
@@ -1732,7 +1732,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Hair! Comb your neat hair!",
+        "speak": "Touch gently near your Hair! Comb your neat hair! Can you wiggle or move your Hair with me?",
         "fact": "Comb your neat hair!"
       },
       {
@@ -1742,7 +1742,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD6A5",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Forehead! Above your eyebrows!",
+        "speak": "Touch gently near your Forehead! Above your eyebrows! Do you know how helpful your Forehead is?",
         "fact": "Above your eyebrows!"
       },
       {
@@ -1752,7 +1752,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Eyebrow! Curved hair above your eye!",
+        "speak": "Touch gently near your Eyebrow! Curved hair above your eye! Can you point to your Eyebrow right now?",
         "fact": "Curved hair above your eye!"
       },
       {
@@ -1762,7 +1762,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Eyelash! Protects your eyes from dust!",
+        "speak": "Touch gently near your Eyelash! Protects your eyes from dust! Can you wiggle or move your Eyelash with me?",
         "fact": "Protects your eyes from dust!"
       },
       {
@@ -1772,7 +1772,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Eye! Blink your eyes to see!",
+        "speak": "Touch gently near your Eye! Blink your eyes to see! Do you know how helpful your Eye is?",
         "fact": "Blink your eyes to see!"
       },
       {
@@ -1782,7 +1782,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F77F00",
         "motion": "wiggle",
         "sfx": "bell",
-        "speak": "Ear! Listen to sweet music!",
+        "speak": "Touch gently near your Ear! Listen to sweet music! Can you point to your Ear right now?",
         "fact": "Listen to sweet music!"
       },
       {
@@ -1792,7 +1792,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Nose! Smell yummy flowers!",
+        "speak": "Touch gently near your Nose! Smell yummy flowers! Can you wiggle or move your Nose with me?",
         "fact": "Smell yummy flowers!"
       },
       {
@@ -1802,7 +1802,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Cheek! Soft rosy smiling cheeks!",
+        "speak": "Touch gently near your Cheek! Soft rosy smiling cheeks! Do you know how helpful your Cheek is?",
         "fact": "Soft rosy smiling cheeks!"
       },
       {
@@ -1812,7 +1812,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Mouth! Smile, talk, and eat!",
+        "speak": "Touch gently near your Mouth! Smile, talk, and eat! Can you point to your Mouth right now?",
         "fact": "Smile, talk, and eat!"
       },
       {
@@ -1822,7 +1822,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Lips! Helps speak and smile!",
+        "speak": "Touch gently near your Lips! Helps speak and smile! Can you wiggle or move your Lips with me?",
         "fact": "Helps speak and smile!"
       },
       {
@@ -1832,7 +1832,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Teeth! Brush your shiny teeth!",
+        "speak": "Touch gently near your Teeth! Brush your shiny teeth! Do you know how helpful your Teeth is?",
         "fact": "Brush your shiny teeth!"
       },
       {
@@ -1842,7 +1842,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Tongue! Tastes sweet and sour food!",
+        "speak": "Touch gently near your Tongue! Tastes sweet and sour food! Can you point to your Tongue right now?",
         "fact": "Tastes sweet and sour food!"
       },
       {
@@ -1852,7 +1852,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Chin! Right below your mouth!",
+        "speak": "Touch gently near your Chin! Right below your mouth! Can you wiggle or move your Chin with me?",
         "fact": "Right below your mouth!"
       },
       {
@@ -1862,7 +1862,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Jaw! Helps chew crunchy apples!",
+        "speak": "Touch gently near your Jaw! Helps chew crunchy apples! Do you know how helpful your Jaw is?",
         "fact": "Helps chew crunchy apples!"
       },
       {
@@ -1872,7 +1872,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Neck! Turns your head left and right!",
+        "speak": "Touch gently near your Neck! Turns your head left and right! Can you point to your Neck right now?",
         "fact": "Turns your head left and right!"
       },
       {
@@ -1882,7 +1882,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Throat! Carries your singing voice!",
+        "speak": "Touch gently near your Throat! Carries your singing voice! Can you wiggle or move your Throat with me?",
         "fact": "Carries your singing voice!"
       },
       {
@@ -1892,7 +1892,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "boing",
-        "speak": "Shoulder! Shrug your shoulders up and down!",
+        "speak": "Touch gently near your Shoulder! Shrug your shoulders up and down! Do you know how helpful your Shoulder is?",
         "fact": "Shrug your shoulders up and down!"
       },
       {
@@ -1902,7 +1902,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "boing",
-        "speak": "Arm! Strong arms for hugs!",
+        "speak": "Touch gently near your Arm! Strong arms for hugs! Can you point to your Arm right now?",
         "fact": "Strong arms for hugs!"
       },
       {
@@ -1912,7 +1912,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Elbow! Bends in the middle of your arm!",
+        "speak": "Touch gently near your Elbow! Bends in the middle of your arm! Can you wiggle or move your Elbow with me?",
         "fact": "Bends in the middle of your arm!"
       },
       {
@@ -1922,7 +1922,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Forearm! Between elbow and wrist!",
+        "speak": "Touch gently near your Forearm! Between elbow and wrist! Do you know how helpful your Forearm is?",
         "fact": "Between elbow and wrist!"
       },
       {
@@ -1932,7 +1932,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "spin",
         "sfx": "clock",
-        "speak": "Wrist! Turns your hand around!",
+        "speak": "Touch gently near your Wrist! Turns your hand around! Can you point to your Wrist right now?",
         "fact": "Turns your hand around!"
       },
       {
@@ -1942,7 +1942,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Hand! Clap your happy hands!",
+        "speak": "Touch gently near your Hand! Clap your happy hands! Can you wiggle or move your Hand with me?",
         "fact": "Clap your happy hands!"
       },
       {
@@ -1952,7 +1952,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Palm! High five with your palm!",
+        "speak": "Touch gently near your Palm! High five with your palm! Do you know how helpful your Palm is?",
         "fact": "High five with your palm!"
       },
       {
@@ -1962,7 +1962,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Finger! Point and count with fingers!",
+        "speak": "Touch gently near your Finger! Point and count with fingers! Can you point to your Finger right now?",
         "fact": "Point and count with fingers!"
       },
       {
@@ -1972,7 +1972,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Thumb! Thumbs up! Great job!",
+        "speak": "Touch gently near your Thumb! Thumbs up! Great job! Can you wiggle or move your Thumb with me?",
         "fact": "Thumbs up! Great job!"
       },
       {
@@ -1982,7 +1982,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Index Finger! Pointer finger!",
+        "speak": "Touch gently near your Index Finger! Pointer finger! Do you know how helpful your Index Finger is?",
         "fact": "Pointer finger!"
       },
       {
@@ -1992,7 +1992,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Middle Finger! Tallest finger on your hand!",
+        "speak": "Touch gently near your Middle Finger! Tallest finger on your hand! Can you point to your Middle Finger right now?",
         "fact": "Tallest finger on your hand!"
       },
       {
@@ -2002,7 +2002,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Ring Finger! Next to the little finger!",
+        "speak": "Touch gently near your Ring Finger! Next to the little finger! Can you wiggle or move your Ring Finger with me?",
         "fact": "Next to the little finger!"
       },
       {
@@ -2012,7 +2012,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Little Finger! Cute pinky finger!",
+        "speak": "Touch gently near your Little Finger! Cute pinky finger! Do you know how helpful your Little Finger is?",
         "fact": "Cute pinky finger!"
       },
       {
@@ -2022,7 +2022,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Fingernail! Keep nails clean and trim!",
+        "speak": "Touch gently near your Fingernail! Keep nails clean and trim! Can you point to your Fingernail right now?",
         "fact": "Keep nails clean and trim!"
       },
       {
@@ -2032,7 +2032,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4EA8DE",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Chest! Protects heart and lungs!",
+        "speak": "Touch gently near your Chest! Protects heart and lungs! Can you wiggle or move your Chest with me?",
         "fact": "Protects heart and lungs!"
       },
       {
@@ -2042,7 +2042,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Back! Stand tall and straight!",
+        "speak": "Touch gently near your Back! Stand tall and straight! Do you know how helpful your Back is?",
         "fact": "Stand tall and straight!"
       },
       {
@@ -2052,7 +2052,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "boing",
-        "speak": "Waist! Twist your waist left and right!",
+        "speak": "Touch gently near your Waist! Twist your waist left and right! Can you point to your Waist right now?",
         "fact": "Twist your waist left and right!"
       },
       {
@@ -2062,7 +2062,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Stomach! Digests yummy healthy food!",
+        "speak": "Touch gently near your Stomach! Digests yummy healthy food! Can you wiggle or move your Stomach with me?",
         "fact": "Digests yummy healthy food!"
       },
       {
@@ -2072,7 +2072,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Belly Button! Cute button on your tummy!",
+        "speak": "Touch gently near your Belly Button! Cute button on your tummy! Do you know how helpful your Belly Button is?",
         "fact": "Cute button on your tummy!"
       },
       {
@@ -2082,7 +2082,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "swing",
         "sfx": "boing",
-        "speak": "Hip! Helps you dance and jump!",
+        "speak": "Touch gently near your Hip! Helps you dance and jump! Can you point to your Hip right now?",
         "fact": "Helps you dance and jump!"
       },
       {
@@ -2092,7 +2092,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Leg! Run, hop, and jump high!",
+        "speak": "Touch gently near your Leg! Run, hop, and jump high! Can you wiggle or move your Leg with me?",
         "fact": "Run, hop, and jump high!"
       },
       {
@@ -2102,7 +2102,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Thigh! Strong upper leg!",
+        "speak": "Touch gently near your Thigh! Strong upper leg! Do you know how helpful your Thigh is?",
         "fact": "Strong upper leg!"
       },
       {
@@ -2112,7 +2112,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "boing",
-        "speak": "Knee! Bends when you sit and jump!",
+        "speak": "Touch gently near your Knee! Bends when you sit and jump! Can you point to your Knee right now?",
         "fact": "Bends when you sit and jump!"
       },
       {
@@ -2122,7 +2122,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Shin! Front part of your lower leg!",
+        "speak": "Touch gently near your Shin! Front part of your lower leg! Can you wiggle or move your Shin with me?",
         "fact": "Front part of your lower leg!"
       },
       {
@@ -2132,7 +2132,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Calf! Back muscle of your lower leg!",
+        "speak": "Touch gently near your Calf! Back muscle of your lower leg! Do you know how helpful your Calf is?",
         "fact": "Back muscle of your lower leg!"
       },
       {
@@ -2142,7 +2142,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Ankle! Connects leg to your foot!",
+        "speak": "Touch gently near your Ankle! Connects leg to your foot! Can you point to your Ankle right now?",
         "fact": "Connects leg to your foot!"
       },
       {
@@ -2152,7 +2152,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "drum",
-        "speak": "Foot! Tap tap tap your happy feet!",
+        "speak": "Touch gently near your Foot! Tap tap tap your happy feet! Can you wiggle or move your Foot with me?",
         "fact": "Tap tap tap your happy feet!"
       },
       {
@@ -2162,7 +2162,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Heel! Back part of your foot!",
+        "speak": "Touch gently near your Heel! Back part of your foot! Do you know how helpful your Heel is?",
         "fact": "Back part of your foot!"
       },
       {
@@ -2172,7 +2172,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Sole! Bottom of your foot — ticklish!",
+        "speak": "Touch gently near your Sole! Bottom of your foot — ticklish! Can you point to your Sole right now?",
         "fact": "Bottom of your foot — ticklish!"
       },
       {
@@ -2182,7 +2182,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Toe! Wiggle all ten little toes!",
+        "speak": "Touch gently near your Toe! Wiggle all ten little toes! Can you wiggle or move your Toe with me?",
         "fact": "Wiggle all ten little toes!"
       },
       {
@@ -2192,7 +2192,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Brain! Helps you think, learn, and dream!",
+        "speak": "Touch gently near your Brain! Helps you think, learn, and dream! Do you know how helpful your Brain is?",
         "fact": "Helps you think, learn, and dream!"
       },
       {
@@ -2202,7 +2202,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Heart! Lub dub! Pumps love and blood!",
+        "speak": "Touch gently near your Heart! Lub dub! Pumps love and blood! Can you point to your Heart right now?",
         "fact": "Lub dub! Pumps love and blood!"
       },
       {
@@ -2212,7 +2212,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Lungs! Breathe deep fresh air!",
+        "speak": "Touch gently near your Lungs! Breathe deep fresh air! Can you wiggle or move your Lungs with me?",
         "fact": "Breathe deep fresh air!"
       }
     ],
@@ -2380,7 +2380,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "jump",
         "sfx": "bark",
-        "speak": "Dog! Woof woof! Friendly puppy!",
+        "speak": "Meet the Dog! Woof woof! Friendly puppy! Can you copy the sound of a Dog?",
         "fact": "Woof woof! Friendly puppy!"
       },
       {
@@ -2390,7 +2390,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "meow",
-        "speak": "Cat! Meow meow! Cute kitty!",
+        "speak": "Meet the Cat! Meow meow! Cute kitty! Have you ever seen a Cat in a zoo or story?",
         "fact": "Meow meow! Cute kitty!"
       },
       {
@@ -2400,7 +2400,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "moo",
-        "speak": "Cow! Moo! Gives us healthy milk!",
+        "speak": "Meet the Cow! Moo! Gives us healthy milk! Do you think the Cow looks friendly?",
         "fact": "Moo! Gives us healthy milk!"
       },
       {
@@ -2410,7 +2410,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "pulse",
         "sfx": "moo",
-        "speak": "Buffalo! Strong gentle water buffalo!",
+        "speak": "Meet the Buffalo! Strong gentle water buffalo! Can you copy the sound of a Buffalo?",
         "fact": "Strong gentle water buffalo!"
       },
       {
@@ -2420,7 +2420,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "jump",
         "sfx": "bleat",
-        "speak": "Goat! Maa! Bouncy mountain goat!",
+        "speak": "Meet the Goat! Maa! Bouncy mountain goat! Have you ever seen a Goat in a zoo or story?",
         "fact": "Maa! Bouncy mountain goat!"
       },
       {
@@ -2430,7 +2430,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "bounce",
         "sfx": "bleat",
-        "speak": "Sheep! Baa baa! Soft fluffy wool!",
+        "speak": "Meet the Sheep! Baa baa! Soft fluffy wool! Do you think the Sheep looks friendly?",
         "fact": "Baa baa! Soft fluffy wool!"
       },
       {
@@ -2440,7 +2440,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "zoom",
         "sfx": "neigh",
-        "speak": "Horse! Neigh! Fast running horse!",
+        "speak": "Meet the Horse! Neigh! Fast running horse! Can you copy the sound of a Horse?",
         "fact": "Neigh! Fast running horse!"
       },
       {
@@ -2450,7 +2450,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "wiggle",
         "sfx": "bray",
-        "speak": "Donkey! Hee haw! Hardworking donkey!",
+        "speak": "Meet the Donkey! Hee haw! Hardworking donkey! Have you ever seen a Donkey in a zoo or story?",
         "fact": "Hee haw! Hardworking donkey!"
       },
       {
@@ -2460,7 +2460,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "oink",
-        "speak": "Pig! Oink oink! Pink piggy!",
+        "speak": "Meet the Pig! Oink oink! Pink piggy! Do you think the Pig looks friendly?",
         "fact": "Oink oink! Pink piggy!"
       },
       {
@@ -2470,7 +2470,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Rabbit! Hop hop! Loves carrots!",
+        "speak": "Meet the Rabbit! Hop hop! Loves carrots! Can you copy the sound of a Rabbit?",
         "fact": "Hop hop! Loves carrots!"
       },
       {
@@ -2480,7 +2480,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "bounce",
         "sfx": "roar",
-        "speak": "Lion! ROAR! King of the jungle!",
+        "speak": "Meet the Lion! ROAR! King of the jungle! Have you ever seen a Lion in a zoo or story?",
         "fact": "ROAR! King of the jungle!"
       },
       {
@@ -2490,7 +2490,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "zoom",
         "sfx": "roar",
-        "speak": "Tiger! Orange fur with black stripes!",
+        "speak": "Meet the Tiger! Orange fur with black stripes! Do you think the Tiger looks friendly?",
         "fact": "Orange fur with black stripes!"
       },
       {
@@ -2500,7 +2500,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "swing",
         "sfx": "trumpet",
-        "speak": "Elephant! Pawoo! Long friendly trunk!",
+        "speak": "Meet the Elephant! Pawoo! Long friendly trunk! Can you copy the sound of a Elephant?",
         "fact": "Pawoo! Long friendly trunk!"
       },
       {
@@ -2510,7 +2510,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "zoom",
         "sfx": "roar",
-        "speak": "Leopard! Fast spotted big cat!",
+        "speak": "Meet the Leopard! Fast spotted big cat! Have you ever seen a Leopard in a zoo or story?",
         "fact": "Fast spotted big cat!"
       },
       {
@@ -2520,7 +2520,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "zoom",
         "sfx": "roar",
-        "speak": "Cheetah! Fastest runner on land!",
+        "speak": "Meet the Cheetah! Fastest runner on land! Do you think the Cheetah looks friendly?",
         "fact": "Fastest runner on land!"
       },
       {
@@ -2530,7 +2530,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "bounce",
         "sfx": "roar",
-        "speak": "Bear! Big cuddly teddy bear!",
+        "speak": "Meet the Bear! Big cuddly teddy bear! Can you copy the sound of a Bear?",
         "fact": "Big cuddly teddy bear!"
       },
       {
@@ -2540,7 +2540,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "chatter",
-        "speak": "Monkey! Ooh aah! Swings on trees!",
+        "speak": "Meet the Monkey! Ooh aah! Swings on trees! Have you ever seen a Monkey in a zoo or story?",
         "fact": "Ooh aah! Swings on trees!"
       },
       {
@@ -2550,7 +2550,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Gorilla! Gentle strong forest giant!",
+        "speak": "Meet the Gorilla! Gentle strong forest giant! Do you think the Gorilla looks friendly?",
         "fact": "Gentle strong forest giant!"
       },
       {
@@ -2560,7 +2560,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8D5524",
         "motion": "jump",
         "sfx": "chatter",
-        "speak": "Chimpanzee! Smart playful chimp!",
+        "speak": "Meet the Chimpanzee! Smart playful chimp! Can you copy the sound of a Chimpanzee?",
         "fact": "Smart playful chimp!"
       },
       {
@@ -2570,7 +2570,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Giraffe! Tallest neck in the jungle!",
+        "speak": "Meet the Giraffe! Tallest neck in the jungle! Have you ever seen a Giraffe in a zoo or story?",
         "fact": "Tallest neck in the jungle!"
       },
       {
@@ -2580,7 +2580,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "zoom",
         "sfx": "neigh",
-        "speak": "Zebra! Black and white stripes!",
+        "speak": "Meet the Zebra! Black and white stripes! Do you think the Zebra looks friendly?",
         "fact": "Black and white stripes!"
       },
       {
@@ -2590,7 +2590,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Hippopotamus! Big splashy river hippo!",
+        "speak": "Meet the Hippopotamus! Big splashy river hippo! Can you copy the sound of a Hippopotamus?",
         "fact": "Big splashy river hippo!"
       },
       {
@@ -2600,7 +2600,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "zoom",
         "sfx": "roar",
-        "speak": "Rhinoceros! Has a horn on its nose!",
+        "speak": "Meet the Rhinoceros! Has a horn on its nose! Have you ever seen a Rhinoceros in a zoo or story?",
         "fact": "Has a horn on its nose!"
       },
       {
@@ -2610,7 +2610,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Deer! Graceful fast forest deer!",
+        "speak": "Meet the Deer! Graceful fast forest deer! Do you think the Deer looks friendly?",
         "fact": "Graceful fast forest deer!"
       },
       {
@@ -2620,7 +2620,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "wiggle",
         "sfx": "bark",
-        "speak": "Fox! Clever orange fluffy tail!",
+        "speak": "Meet the Fox! Clever orange fluffy tail! Can you copy the sound of a Fox?",
         "fact": "Clever orange fluffy tail!"
       },
       {
@@ -2630,7 +2630,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "pulse",
         "sfx": "howl",
-        "speak": "Wolf! Awooo! Howls at the moon!",
+        "speak": "Meet the Wolf! Awooo! Howls at the moon! Have you ever seen a Wolf in a zoo or story?",
         "fact": "Awooo! Howls at the moon!"
       },
       {
@@ -2640,7 +2640,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "chatter",
-        "speak": "Hyena! Laughing wild runner!",
+        "speak": "Meet the Hyena! Laughing wild runner! Do you think the Hyena looks friendly?",
         "fact": "Laughing wild runner!"
       },
       {
@@ -2650,7 +2650,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Kangaroo! Hops with baby in its pouch!",
+        "speak": "Meet the Kangaroo! Hops with baby in its pouch! Can you copy the sound of a Kangaroo?",
         "fact": "Hops with baby in its pouch!"
       },
       {
@@ -2660,7 +2660,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Koala! Sleepy eucalyptus tree buddy!",
+        "speak": "Meet the Koala! Sleepy eucalyptus tree buddy! Have you ever seen a Koala in a zoo or story?",
         "fact": "Sleepy eucalyptus tree buddy!"
       },
       {
@@ -2670,7 +2670,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Panda! Cute black and white bamboo eater!",
+        "speak": "Meet the Panda! Cute black and white bamboo eater! Do you think the Panda looks friendly?",
         "fact": "Cute black and white bamboo eater!"
       },
       {
@@ -2680,7 +2680,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "jump",
         "sfx": "chirp",
-        "speak": "Squirrel! Tiny bushy tail loves nuts!",
+        "speak": "Meet the Squirrel! Tiny bushy tail loves nuts! Can you copy the sound of a Squirrel?",
         "fact": "Tiny bushy tail loves nuts!"
       },
       {
@@ -2690,7 +2690,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "wiggle",
         "sfx": "squeak",
-        "speak": "Mouse! Squeak squeak! Tiny mouse!",
+        "speak": "Meet the Mouse! Squeak squeak! Tiny mouse! Have you ever seen a Mouse in a zoo or story?",
         "fact": "Squeak squeak! Tiny mouse!"
       },
       {
@@ -2700,7 +2700,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "zoom",
         "sfx": "squeak",
-        "speak": "Rat! Quick little whisker runner!",
+        "speak": "Meet the Rat! Quick little whisker runner! Do you think the Rat looks friendly?",
         "fact": "Quick little whisker runner!"
       },
       {
@@ -2710,7 +2710,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "flap",
         "sfx": "wind",
-        "speak": "Bat! Flies at night with wings!",
+        "speak": "Meet the Bat! Flies at night with wings! Can you copy the sound of a Bat?",
         "fact": "Flies at night with wings!"
       },
       {
@@ -2720,7 +2720,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Camel! Ship of the desert!",
+        "speak": "Meet the Camel! Ship of the desert! Have you ever seen a Camel in a zoo or story?",
         "fact": "Ship of the desert!"
       },
       {
@@ -2730,7 +2730,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Crocodile! Snappy green river swimmer!",
+        "speak": "Meet the Crocodile! Snappy green river swimmer! Do you think the Crocodile looks friendly?",
         "fact": "Snappy green river swimmer!"
       },
       {
@@ -2740,7 +2740,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Alligator! Swims quietly in ponds!",
+        "speak": "Meet the Alligator! Swims quietly in ponds! Can you copy the sound of a Alligator?",
         "fact": "Swims quietly in ponds!"
       },
       {
@@ -2750,7 +2750,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Tortoise! Walks slowly with strong shell!",
+        "speak": "Meet the Tortoise! Walks slowly with strong shell! Have you ever seen a Tortoise in a zoo or story?",
         "fact": "Walks slowly with strong shell!"
       },
       {
@@ -2760,7 +2760,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Turtle! Swims happily in the sea!",
+        "speak": "Meet the Turtle! Swims happily in the sea! Do you think the Turtle looks friendly?",
         "fact": "Swims happily in the sea!"
       },
       {
@@ -2770,7 +2770,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "wiggle",
         "sfx": "hiss",
-        "speak": "Snake! Sss! Slithers silently!",
+        "speak": "Meet the Snake! Sss! Slithers silently! Can you copy the sound of a Snake?",
         "fact": "Sss! Slithers silently!"
       },
       {
@@ -2780,7 +2780,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "frog",
-        "speak": "Frog! Ribbit ribbit! Hops in rain!",
+        "speak": "Meet the Frog! Ribbit ribbit! Hops in rain! Have you ever seen a Frog in a zoo or story?",
         "fact": "Ribbit ribbit! Hops in rain!"
       },
       {
@@ -2790,7 +2790,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Lizard! Quick little wall climber!",
+        "speak": "Meet the Lizard! Quick little wall climber! Do you think the Lizard looks friendly?",
         "fact": "Quick little wall climber!"
       },
       {
@@ -2800,7 +2800,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Chameleon! Changes colors like magic!",
+        "speak": "Meet the Chameleon! Changes colors like magic! Can you copy the sound of a Chameleon?",
         "fact": "Changes colors like magic!"
       },
       {
@@ -2810,7 +2810,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Whale! Biggest ocean giant!",
+        "speak": "Meet the Whale! Biggest ocean giant! Have you ever seen a Whale in a zoo or story?",
         "fact": "Biggest ocean giant!"
       },
       {
@@ -2820,7 +2820,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "jump",
         "sfx": "splash",
-        "speak": "Dolphin! Friendly jumping sea friend!",
+        "speak": "Meet the Dolphin! Friendly jumping sea friend! Do you think the Dolphin looks friendly?",
         "fact": "Friendly jumping sea friend!"
       },
       {
@@ -2830,7 +2830,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "zoom",
         "sfx": "splash",
-        "speak": "Shark! Fast swimmer in deep ocean!",
+        "speak": "Meet the Shark! Fast swimmer in deep ocean! Can you copy the sound of a Shark?",
         "fact": "Fast swimmer in deep ocean!"
       },
       {
@@ -2840,7 +2840,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Octopus! Has eight wiggly arms!",
+        "speak": "Meet the Octopus! Has eight wiggly arms! Have you ever seen a Octopus in a zoo or story?",
         "fact": "Has eight wiggly arms!"
       },
       {
@@ -2850,7 +2850,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Crab! Walks sideways with pinchers!",
+        "speak": "Meet the Crab! Walks sideways with pinchers! Do you think the Crab looks friendly?",
         "fact": "Walks sideways with pinchers!"
       },
       {
@@ -2860,7 +2860,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "bounce",
         "sfx": "bark",
-        "speak": "Seal! Claps flippers on the beach!",
+        "speak": "Meet the Seal! Claps flippers on the beach! Can you copy the sound of a Seal?",
         "fact": "Claps flippers on the beach!"
       },
       {
@@ -2870,7 +2870,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "wiggle",
         "sfx": "chirp",
-        "speak": "Penguin! Waddles in icy snow!",
+        "speak": "Meet the Penguin! Waddles in icy snow! Have you ever seen a Penguin in a zoo or story?",
         "fact": "Waddles in icy snow!"
       }
     ],
@@ -2893,7 +2893,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Red! Bright red like an apple!",
+        "speak": "Look at this lovely Red colour! Bright red like an apple! Can you spot something Red around you right now?",
         "fact": "Bright red like an apple!"
       },
       {
@@ -2903,7 +2903,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Blue! Cool blue like the ocean!",
+        "speak": "Look at this lovely Blue colour! Cool blue like the ocean! Would you like to paint with Blue?",
         "fact": "Cool blue like the ocean!"
       },
       {
@@ -2913,7 +2913,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Yellow! Sunny yellow like a star!",
+        "speak": "Look at this lovely Yellow colour! Sunny yellow like a star! Isn't Yellow such a pretty shade?",
         "fact": "Sunny yellow like a star!"
       },
       {
@@ -2923,7 +2923,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "frog",
-        "speak": "Green! Fresh green like leaves!",
+        "speak": "Look at this lovely Green colour! Fresh green like leaves! Can you spot something Green around you right now?",
         "fact": "Fresh green like leaves!"
       },
       {
@@ -2933,7 +2933,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Orange! Juicy orange like a carrot!",
+        "speak": "Look at this lovely Orange colour! Juicy orange like a carrot! Would you like to paint with Orange?",
         "fact": "Juicy orange like a carrot!"
       },
       {
@@ -2943,7 +2943,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Purple! Royal purple like grapes!",
+        "speak": "Look at this lovely Purple colour! Royal purple like grapes! Isn't Purple such a pretty shade?",
         "fact": "Royal purple like grapes!"
       },
       {
@@ -2953,7 +2953,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Pink! Pretty pink like a lotus!",
+        "speak": "Look at this lovely Pink colour! Pretty pink like a lotus! Can you spot something Pink around you right now?",
         "fact": "Pretty pink like a lotus!"
       },
       {
@@ -2963,7 +2963,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Brown! Warm brown like a teddy!",
+        "speak": "Look at this lovely Brown colour! Warm brown like a teddy! Would you like to paint with Brown?",
         "fact": "Warm brown like a teddy!"
       },
       {
@@ -2973,7 +2973,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Black! Deep dark night color!",
+        "speak": "Look at this lovely Black colour! Deep dark night color! Isn't Black such a pretty shade?",
         "fact": "Deep dark night color!"
       },
       {
@@ -2983,7 +2983,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "float",
         "sfx": "wind",
-        "speak": "White! Pure white like fluffy clouds!",
+        "speak": "Look at this lovely White colour! Pure white like fluffy clouds! Can you spot something White around you right now?",
         "fact": "Pure white like fluffy clouds!"
       },
       {
@@ -2993,7 +2993,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Grey! Soft grey like an elephant!",
+        "speak": "Look at this lovely Grey colour! Soft grey like an elephant! Would you like to paint with Grey?",
         "fact": "Soft grey like an elephant!"
       },
       {
@@ -3003,7 +3003,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Gold! Shiny golden trophy color!",
+        "speak": "Look at this lovely Gold colour! Shiny golden trophy color! Isn't Gold such a pretty shade?",
         "fact": "Shiny golden trophy color!"
       },
       {
@@ -3013,7 +3013,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Silver! Sparkling silver moon color!",
+        "speak": "Look at this lovely Silver colour! Sparkling silver moon color! Can you spot something Silver around you right now?",
         "fact": "Sparkling silver moon color!"
       },
       {
@@ -3023,7 +3023,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Violet! Deep purple flower shade!",
+        "speak": "Look at this lovely Violet colour! Deep purple flower shade! Would you like to paint with Violet?",
         "fact": "Deep purple flower shade!"
       },
       {
@@ -3033,7 +3033,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Indigo! Night sky rainbow shade!",
+        "speak": "Look at this lovely Indigo colour! Night sky rainbow shade! Isn't Indigo such a pretty shade?",
         "fact": "Night sky rainbow shade!"
       },
       {
@@ -3043,7 +3043,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#800F2F",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Maroon! Deep rich dark red!",
+        "speak": "Look at this lovely Maroon colour! Deep rich dark red! Can you spot something Maroon around you right now?",
         "fact": "Deep rich dark red!"
       },
       {
@@ -3053,7 +3053,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DC2F02",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Crimson! Bright rose crimson red!",
+        "speak": "Look at this lovely Crimson colour! Bright rose crimson red! Would you like to paint with Crimson?",
         "fact": "Bright rose crimson red!"
       },
       {
@@ -3063,7 +3063,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Scarlet! Fiery bright red-orange!",
+        "speak": "Look at this lovely Scarlet colour! Fiery bright red-orange! Isn't Scarlet such a pretty shade?",
         "fact": "Fiery bright red-orange!"
       },
       {
@@ -3073,7 +3073,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#D90429",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Ruby! Sparkling ruby gemstone red!",
+        "speak": "Look at this lovely Ruby colour! Sparkling ruby gemstone red! Can you spot something Ruby around you right now?",
         "fact": "Sparkling ruby gemstone red!"
       },
       {
@@ -3083,7 +3083,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF6B6B",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Coral! Warm ocean coral pink!",
+        "speak": "Look at this lovely Coral colour! Warm ocean coral pink! Would you like to paint with Coral?",
         "fact": "Warm ocean coral pink!"
       },
       {
@@ -3093,7 +3093,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFADAD",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Peach! Soft sweet peach tint!",
+        "speak": "Look at this lovely Peach colour! Soft sweet peach tint! Isn't Peach such a pretty shade?",
         "fact": "Soft sweet peach tint!"
       },
       {
@@ -3103,7 +3103,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF758F",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Salmon! Warm rosy pink-orange!",
+        "speak": "Look at this lovely Salmon colour! Warm rosy pink-orange! Can you spot something Salmon around you right now?",
         "fact": "Warm rosy pink-orange!"
       },
       {
@@ -3113,7 +3113,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Magenta! Bright vivid pink-purple!",
+        "speak": "Look at this lovely Magenta colour! Bright vivid pink-purple! Would you like to paint with Magenta?",
         "fact": "Bright vivid pink-purple!"
       },
       {
@@ -3123,7 +3123,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E01E5A",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Fuchsia! Vibrant flower pink!",
+        "speak": "Look at this lovely Fuchsia colour! Vibrant flower pink! Isn't Fuchsia such a pretty shade?",
         "fact": "Vibrant flower pink!"
       },
       {
@@ -3133,7 +3133,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB6F92",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Rose! Soft sweet rose petal pink!",
+        "speak": "Look at this lovely Rose colour! Soft sweet rose petal pink! Can you spot something Rose around you right now?",
         "fact": "Soft sweet rose petal pink!"
       },
       {
@@ -3143,7 +3143,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#C77DFF",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Lavender! Gentle pastel purple!",
+        "speak": "Look at this lovely Lavender colour! Gentle pastel purple! Would you like to paint with Lavender?",
         "fact": "Gentle pastel purple!"
       },
       {
@@ -3153,7 +3153,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E0AAFF",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Lilac! Light dreamy purple shade!",
+        "speak": "Look at this lovely Lilac colour! Light dreamy purple shade! Isn't Lilac such a pretty shade?",
         "fact": "Light dreamy purple shade!"
       },
       {
@@ -3163,7 +3163,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#5A189A",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Plum! Rich juicy plum purple!",
+        "speak": "Look at this lovely Plum colour! Rich juicy plum purple! Can you spot something Plum around you right now?",
         "fact": "Rich juicy plum purple!"
       },
       {
@@ -3173,7 +3173,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1D3557",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Navy Blue! Deep sailor uniform blue!",
+        "speak": "Look at this lovely Navy Blue colour! Deep sailor uniform blue! Would you like to paint with Navy Blue?",
         "fact": "Deep sailor uniform blue!"
       },
       {
@@ -3183,7 +3183,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Sky Blue! Clear daytime sky blue!",
+        "speak": "Look at this lovely Sky Blue colour! Clear daytime sky blue! Isn't Sky Blue such a pretty shade?",
         "fact": "Clear daytime sky blue!"
       },
       {
@@ -3193,7 +3193,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Royal Blue! Bright regal blue!",
+        "speak": "Look at this lovely Royal Blue colour! Bright regal blue! Can you spot something Royal Blue around you right now?",
         "fact": "Bright regal blue!"
       },
       {
@@ -3203,7 +3203,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00F5D4",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Cyan! Glowing bright blue-green!",
+        "speak": "Look at this lovely Cyan colour! Glowing bright blue-green! Would you like to paint with Cyan?",
         "fact": "Glowing bright blue-green!"
       },
       {
@@ -3213,7 +3213,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "spin",
         "sfx": "splash",
-        "speak": "Turquoise! Tropical sea water shade!",
+        "speak": "Look at this lovely Turquoise colour! Tropical sea water shade! Isn't Turquoise such a pretty shade?",
         "fact": "Tropical sea water shade!"
       },
       {
@@ -3223,7 +3223,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#008080",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Teal! Deep peacock feather blue-green!",
+        "speak": "Look at this lovely Teal colour! Deep peacock feather blue-green! Can you spot something Teal around you right now?",
         "fact": "Deep peacock feather blue-green!"
       },
       {
@@ -3233,7 +3233,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Aqua! Fresh sparkling water blue!",
+        "speak": "Look at this lovely Aqua colour! Fresh sparkling water blue! Would you like to paint with Aqua?",
         "fact": "Fresh sparkling water blue!"
       },
       {
@@ -3243,7 +3243,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Mint Green! Cool pastel mint leaf green!",
+        "speak": "Look at this lovely Mint Green colour! Cool pastel mint leaf green! Isn't Mint Green such a pretty shade?",
         "fact": "Cool pastel mint leaf green!"
       },
       {
@@ -3253,7 +3253,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9EF01A",
         "motion": "jump",
         "sfx": "pop",
-        "speak": "Lime Green! Zesty bright citrus green!",
+        "speak": "Look at this lovely Lime Green colour! Zesty bright citrus green! Can you spot something Lime Green around you right now?",
         "fact": "Zesty bright citrus green!"
       },
       {
@@ -3263,7 +3263,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#709775",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Olive Green! Earthy natural olive shade!",
+        "speak": "Look at this lovely Olive Green colour! Earthy natural olive shade! Would you like to paint with Olive Green?",
         "fact": "Earthy natural olive shade!"
       },
       {
@@ -3273,7 +3273,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#10B981",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Emerald! Rich green gemstone color!",
+        "speak": "Look at this lovely Emerald colour! Rich green gemstone color! Isn't Emerald such a pretty shade?",
         "fact": "Rich green gemstone color!"
       },
       {
@@ -3283,7 +3283,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2D6A4F",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Forest Green! Deep shady tree green!",
+        "speak": "Look at this lovely Forest Green colour! Deep shady tree green! Can you spot something Forest Green around you right now?",
         "fact": "Deep shady tree green!"
       },
       {
@@ -3293,7 +3293,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E9C46A",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Mustard! Warm golden yellow-brown!",
+        "speak": "Look at this lovely Mustard colour! Warm golden yellow-brown! Would you like to paint with Mustard?",
         "fact": "Warm golden yellow-brown!"
       },
       {
@@ -3303,7 +3303,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Lemon Yellow! Zingy bright yellow!",
+        "speak": "Look at this lovely Lemon Yellow colour! Zingy bright yellow! Isn't Lemon Yellow such a pretty shade?",
         "fact": "Zingy bright yellow!"
       },
       {
@@ -3313,7 +3313,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Amber! Warm golden honey shade!",
+        "speak": "Look at this lovely Amber colour! Warm golden honey shade! Can you spot something Amber around you right now?",
         "fact": "Warm golden honey shade!"
       },
       {
@@ -3323,7 +3323,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFF3B0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Cream! Soft yummy vanilla cream!",
+        "speak": "Look at this lovely Cream colour! Soft yummy vanilla cream! Would you like to paint with Cream?",
         "fact": "Soft yummy vanilla cream!"
       },
       {
@@ -3333,7 +3333,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E6CCB2",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Beige! Warm sandy beach shade!",
+        "speak": "Look at this lovely Beige colour! Warm sandy beach shade! Isn't Beige such a pretty shade?",
         "fact": "Warm sandy beach shade!"
       },
       {
@@ -3343,7 +3343,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F8F9FA",
         "motion": "float",
         "sfx": "pop",
-        "speak": "Ivory! Soft pearl white shade!",
+        "speak": "Look at this lovely Ivory colour! Soft pearl white shade! Can you spot something Ivory around you right now?",
         "fact": "Soft pearl white shade!"
       },
       {
@@ -3353,7 +3353,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDB892",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Tan! Light toasted brown!",
+        "speak": "Look at this lovely Tan colour! Light toasted brown! Would you like to paint with Tan?",
         "fact": "Light toasted brown!"
       },
       {
@@ -3363,7 +3363,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Chocolate! Rich sweet cocoa brown!",
+        "speak": "Look at this lovely Chocolate colour! Rich sweet cocoa brown! Isn't Chocolate such a pretty shade?",
         "fact": "Rich sweet cocoa brown!"
       },
       {
@@ -3373,7 +3373,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#343A40",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Charcoal! Dark smoky stone grey!",
+        "speak": "Look at this lovely Charcoal colour! Dark smoky stone grey! Can you spot something Charcoal around you right now?",
         "fact": "Dark smoky stone grey!"
       },
       {
@@ -3383,7 +3383,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CD7F32",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Bronze! Shiny warm medal brown!",
+        "speak": "Look at this lovely Bronze colour! Shiny warm medal brown! Would you like to paint with Bronze?",
         "fact": "Shiny warm medal brown!"
       }
     ],
@@ -3406,7 +3406,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Pencil! Write and draw neat lines!",
+        "speak": "Look! This is Pencil. Write and draw neat lines! Do you use Pencil in your school?",
         "fact": "Write and draw neat lines!"
       },
       {
@@ -3416,7 +3416,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Pen! Smooth ink pen for writing!",
+        "speak": "Look! This is Pen. Smooth ink pen for writing! Can you find a Pen in your bag or room?",
         "fact": "Smooth ink pen for writing!"
       },
       {
@@ -3426,7 +3426,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Eraser! Rubs away pencil mistakes!",
+        "speak": "Look! This is Eraser. Rubs away pencil mistakes! Would you like to draw a Eraser today?",
         "fact": "Rubs away pencil mistakes!"
       },
       {
@@ -3436,7 +3436,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Sharpener! Makes your pencil sharp!",
+        "speak": "Look! This is Sharpener. Makes your pencil sharp! Do you use Sharpener in your school?",
         "fact": "Makes your pencil sharp!"
       },
       {
@@ -3446,7 +3446,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Ruler! Measures straight lines!",
+        "speak": "Look! This is Ruler. Measures straight lines! Can you find a Ruler in your bag or room?",
         "fact": "Measures straight lines!"
       },
       {
@@ -3456,7 +3456,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Notebook! Pages for writing and notes!",
+        "speak": "Look! This is Notebook. Pages for writing and notes! Would you like to draw a Notebook today?",
         "fact": "Pages for writing and notes!"
       },
       {
@@ -3466,7 +3466,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Textbook! Full of stories and lessons!",
+        "speak": "Look! This is Textbook. Full of stories and lessons! Do you use Textbook in your school?",
         "fact": "Full of stories and lessons!"
       },
       {
@@ -3476,7 +3476,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "School Bag! Carry your books to school!",
+        "speak": "Look! This is School Bag. Carry your books to school! Can you find a School Bag in your bag or room?",
         "fact": "Carry your books to school!"
       },
       {
@@ -3486,7 +3486,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Lunch Box! Keeps yummy tiffin fresh!",
+        "speak": "Look! This is Lunch Box. Keeps yummy tiffin fresh! Would you like to draw a Lunch Box today?",
         "fact": "Keeps yummy tiffin fresh!"
       },
       {
@@ -3496,7 +3496,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Water Bottle! Drink water to stay fresh!",
+        "speak": "Look! This is Water Bottle. Drink water to stay fresh! Do you use Water Bottle in your school?",
         "fact": "Drink water to stay fresh!"
       },
       {
@@ -3506,7 +3506,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Blackboard! Teacher writes with chalk here!",
+        "speak": "Look! This is Blackboard. Teacher writes with chalk here! Can you find a Blackboard in your bag or room?",
         "fact": "Teacher writes with chalk here!"
       },
       {
@@ -3516,7 +3516,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Chalk! White and colorful chalk sticks!",
+        "speak": "Look! This is Chalk. White and colorful chalk sticks! Would you like to draw a Chalk today?",
         "fact": "White and colorful chalk sticks!"
       },
       {
@@ -3526,7 +3526,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Whiteboard! Smooth board for markers!",
+        "speak": "Look! This is Whiteboard. Smooth board for markers! Do you use Whiteboard in your school?",
         "fact": "Smooth board for markers!"
       },
       {
@@ -3536,7 +3536,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Marker! Bright colorful drawing marker!",
+        "speak": "Look! This is Marker. Bright colorful drawing marker! Can you find a Marker in your bag or room?",
         "fact": "Bright colorful drawing marker!"
       },
       {
@@ -3546,7 +3546,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Duster! Wipes the board clean!",
+        "speak": "Look! This is Duster. Wipes the board clean! Would you like to draw a Duster today?",
         "fact": "Wipes the board clean!"
       },
       {
@@ -3556,7 +3556,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Desk! Your neat study table!",
+        "speak": "Look! This is Desk. Your neat study table! Do you use Desk in your school?",
         "fact": "Your neat study table!"
       },
       {
@@ -3566,7 +3566,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Chair! Sit comfortably in class!",
+        "speak": "Look! This is Chair. Sit comfortably in class! Can you find a Chair in your bag or room?",
         "fact": "Sit comfortably in class!"
       },
       {
@@ -3576,7 +3576,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Teacher! Helps us learn new things!",
+        "speak": "Look! This is Teacher. Helps us learn new things! Would you like to draw a Teacher today?",
         "fact": "Helps us learn new things!"
       },
       {
@@ -3586,7 +3586,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Student! Happy curious learner!",
+        "speak": "Look! This is Student. Happy curious learner! Do you use Student in your school?",
         "fact": "Happy curious learner!"
       },
       {
@@ -3596,7 +3596,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Classroom! Where friends learn together!",
+        "speak": "Look! This is Classroom. Where friends learn together! Can you find a Classroom in your bag or room?",
         "fact": "Where friends learn together!"
       },
       {
@@ -3606,7 +3606,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Library! Quiet room full of books!",
+        "speak": "Look! This is Library. Quiet room full of books! Would you like to draw a Library today?",
         "fact": "Quiet room full of books!"
       },
       {
@@ -3616,7 +3616,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Playground! Swings, slides, and playtime!",
+        "speak": "Look! This is Playground. Swings, slides, and playtime! Do you use Playground in your school?",
         "fact": "Swings, slides, and playtime!"
       },
       {
@@ -3626,7 +3626,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "School Bus! Beep beep! Ride to school!",
+        "speak": "Look! This is School Bus. Beep beep! Ride to school! Can you find a School Bus in your bag or room?",
         "fact": "Beep beep! Ride to school!"
       },
       {
@@ -3636,7 +3636,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "swing",
         "sfx": "bell",
-        "speak": "Bell! Ding dong! School bell rings!",
+        "speak": "Look! This is Bell. Ding dong! School bell rings! Would you like to draw a Bell today?",
         "fact": "Ding dong! School bell rings!"
       },
       {
@@ -3646,7 +3646,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "spin",
         "sfx": "sparkle",
-        "speak": "Globe! Round model of our Earth!",
+        "speak": "Look! This is Globe. Round model of our Earth! Do you use Globe in your school?",
         "fact": "Round model of our Earth!"
       },
       {
@@ -3656,7 +3656,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "float",
         "sfx": "pop",
-        "speak": "Map! Shows countries and oceans!",
+        "speak": "Look! This is Map. Shows countries and oceans! Can you find a Map in your bag or room?",
         "fact": "Shows countries and oceans!"
       },
       {
@@ -3666,7 +3666,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Scissors! Snip snip craft paper!",
+        "speak": "Look! This is Scissors. Snip snip craft paper! Would you like to draw a Scissors today?",
         "fact": "Snip snip craft paper!"
       },
       {
@@ -3676,7 +3676,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Glue Stick! Sticks craft pictures together!",
+        "speak": "Look! This is Glue Stick. Sticks craft pictures together! Do you use Glue Stick in your school?",
         "fact": "Sticks craft pictures together!"
       },
       {
@@ -3686,7 +3686,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Crayons! Colorful wax crayons!",
+        "speak": "Look! This is Crayons. Colorful wax crayons! Can you find a Crayons in your bag or room?",
         "fact": "Colorful wax crayons!"
       },
       {
@@ -3696,7 +3696,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Paintbrush! Dips in paint for art!",
+        "speak": "Look! This is Paintbrush. Dips in paint for art! Would you like to draw a Paintbrush today?",
         "fact": "Dips in paint for art!"
       },
       {
@@ -3706,7 +3706,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "pulse",
         "sfx": "splash",
-        "speak": "Watercolours! Mix colors with water!",
+        "speak": "Look! This is Watercolours. Mix colors with water! Do you use Watercolours in your school?",
         "fact": "Mix colors with water!"
       },
       {
@@ -3716,7 +3716,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Stapler! Clips pages neatly together!",
+        "speak": "Look! This is Stapler. Clips pages neatly together! Can you find a Stapler in your bag or room?",
         "fact": "Clips pages neatly together!"
       },
       {
@@ -3726,7 +3726,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Paper Clip! Holds loose sheets together!",
+        "speak": "Look! This is Paper Clip. Holds loose sheets together! Would you like to draw a Paper Clip today?",
         "fact": "Holds loose sheets together!"
       },
       {
@@ -3736,7 +3736,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Folder! Keeps worksheets organized!",
+        "speak": "Look! This is Folder. Keeps worksheets organized! Do you use Folder in your school?",
         "fact": "Keeps worksheets organized!"
       },
       {
@@ -3746,7 +3746,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Calculator! Helps count big numbers!",
+        "speak": "Look! This is Calculator. Helps count big numbers! Can you find a Calculator in your bag or room?",
         "fact": "Helps count big numbers!"
       },
       {
@@ -3756,7 +3756,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Computer! Smart screen for learning!",
+        "speak": "Look! This is Computer. Smart screen for learning! Would you like to draw a Computer today?",
         "fact": "Smart screen for learning!"
       },
       {
@@ -3766,7 +3766,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Projector! Shows big pictures on screen!",
+        "speak": "Look! This is Projector. Shows big pictures on screen! Do you use Projector in your school?",
         "fact": "Shows big pictures on screen!"
       },
       {
@@ -3776,7 +3776,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Microscope! Sees tiny invisible things!",
+        "speak": "Look! This is Microscope. Sees tiny invisible things! Can you find a Microscope in your bag or room?",
         "fact": "Sees tiny invisible things!"
       },
       {
@@ -3786,7 +3786,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Test Tube! Glass tube for science fun!",
+        "speak": "Look! This is Test Tube. Glass tube for science fun! Would you like to draw a Test Tube today?",
         "fact": "Glass tube for science fun!"
       },
       {
@@ -3796,7 +3796,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Magnet! Pulls metal things like magic!",
+        "speak": "Look! This is Magnet. Pulls metal things like magic! Do you use Magnet in your school?",
         "fact": "Pulls metal things like magic!"
       },
       {
@@ -3806,7 +3806,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Compass! Points North, South, East, West!",
+        "speak": "Look! This is Compass. Points North, South, East, West! Can you find a Compass in your bag or room?",
         "fact": "Points North, South, East, West!"
       },
       {
@@ -3816,7 +3816,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Protractor! Measures angles in geometry!",
+        "speak": "Look! This is Protractor. Measures angles in geometry! Would you like to draw a Protractor today?",
         "fact": "Measures angles in geometry!"
       },
       {
@@ -3826,7 +3826,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Uniform! Neat school outfit!",
+        "speak": "Look! This is Uniform. Neat school outfit! Do you use Uniform in your school?",
         "fact": "Neat school outfit!"
       },
       {
@@ -3836,7 +3836,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Tie! Smart school necktie!",
+        "speak": "Look! This is Tie. Smart school necktie! Can you find a Tie in your bag or room?",
         "fact": "Smart school necktie!"
       },
       {
@@ -3846,7 +3846,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "ID Card! Shows your name and class!",
+        "speak": "Look! This is ID Card. Shows your name and class! Would you like to draw a ID Card today?",
         "fact": "Shows your name and class!"
       },
       {
@@ -3856,7 +3856,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Report Card! Shows your shiny stars!",
+        "speak": "Look! This is Report Card. Shows your shiny stars! Do you use Report Card in your school?",
         "fact": "Shows your shiny stars!"
       },
       {
@@ -3866,7 +3866,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Trophy! Winner prize cup!",
+        "speak": "Look! This is Trophy. Winner prize cup! Can you find a Trophy in your bag or room?",
         "fact": "Winner prize cup!"
       },
       {
@@ -3876,7 +3876,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Medal! Gold medal for great effort!",
+        "speak": "Look! This is Medal. Gold medal for great effort! Would you like to draw a Medal today?",
         "fact": "Gold medal for great effort!"
       },
       {
@@ -3886,7 +3886,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Dustbin! Keeps our classroom clean!",
+        "speak": "Look! This is Dustbin. Keeps our classroom clean! Do you use Dustbin in your school?",
         "fact": "Keeps our classroom clean!"
       },
       {
@@ -3896,7 +3896,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "spin",
         "sfx": "clock",
-        "speak": "Clock! Tick tock! Tells the time!",
+        "speak": "Look! This is Clock. Tick tock! Tells the time! Can you find a Clock in your bag or room?",
         "fact": "Tick tock! Tells the time!"
       }
     ],
@@ -3919,7 +3919,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Mother! Loving mom who cares for us!",
+        "speak": "Say hello to Mother! Loving mom who cares for us! Can you give your Mother a big happy smile?",
         "fact": "Loving mom who cares for us!"
       },
       {
@@ -3929,7 +3929,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Father! Caring dad who guides us!",
+        "speak": "Say hello to Father! Caring dad who guides us! How do you greet Father with namaste?",
         "fact": "Caring dad who guides us!"
       },
       {
@@ -3939,7 +3939,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Brother! Fun buddy to play with!",
+        "speak": "Say hello to Brother! Fun buddy to play with! Do you love spending time with Brother?",
         "fact": "Fun buddy to play with!"
       },
       {
@@ -3949,7 +3949,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Sister! Sweet sister and best friend!",
+        "speak": "Say hello to Sister! Sweet sister and best friend! Can you give your Sister a big happy smile?",
         "fact": "Sweet sister and best friend!"
       },
       {
@@ -3959,7 +3959,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Baby! Cute little smiling baby!",
+        "speak": "Say hello to Baby! Cute little smiling baby! How do you greet Baby with namaste?",
         "fact": "Cute little smiling baby!"
       },
       {
@@ -3969,7 +3969,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Grandfather! Kind dada or nana telling stories!",
+        "speak": "Say hello to Grandfather! Kind dada or nana telling stories! Do you love spending time with Grandfather?",
         "fact": "Kind dada or nana telling stories!"
       },
       {
@@ -3979,7 +3979,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Grandmother! Sweet dadi or nani with warm hugs!",
+        "speak": "Say hello to Grandmother! Sweet dadi or nani with warm hugs! Can you give your Grandmother a big happy smile?",
         "fact": "Sweet dadi or nani with warm hugs!"
       },
       {
@@ -3989,7 +3989,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Uncle! Chacha or mama who brings treats!",
+        "speak": "Say hello to Uncle! Chacha or mama who brings treats! How do you greet Uncle with namaste?",
         "fact": "Chacha or mama who brings treats!"
       },
       {
@@ -3999,7 +3999,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Aunt! Chachi, bua, or mausi!",
+        "speak": "Say hello to Aunt! Chachi, bua, or mausi! Do you love spending time with Aunt?",
         "fact": "Chachi, bua, or mausi!"
       },
       {
@@ -4009,7 +4009,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Cousin! Playful cousin friend!",
+        "speak": "Say hello to Cousin! Playful cousin friend! Can you give your Cousin a big happy smile?",
         "fact": "Playful cousin friend!"
       },
       {
@@ -4019,7 +4019,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "jump",
         "sfx": "pop",
-        "speak": "Son! Loving boy in the family!",
+        "speak": "Say hello to Son! Loving boy in the family! How do you greet Son with namaste?",
         "fact": "Loving boy in the family!"
       },
       {
@@ -4029,7 +4029,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Daughter! Bright girl in the family!",
+        "speak": "Say hello to Daughter! Bright girl in the family! Do you love spending time with Daughter?",
         "fact": "Bright girl in the family!"
       },
       {
@@ -4039,7 +4039,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Husband! Caring partner!",
+        "speak": "Say hello to Husband! Caring partner! Can you give your Husband a big happy smile?",
         "fact": "Caring partner!"
       },
       {
@@ -4049,7 +4049,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Wife! Loving partner!",
+        "speak": "Say hello to Wife! Loving partner! How do you greet Wife with namaste?",
         "fact": "Loving partner!"
       },
       {
@@ -4059,7 +4059,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Twins! Two siblings born together!",
+        "speak": "Say hello to Twins! Two siblings born together! Do you love spending time with Twins?",
         "fact": "Two siblings born together!"
       },
       {
@@ -4069,7 +4069,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Nephew! Brother or sister's son!",
+        "speak": "Say hello to Nephew! Brother or sister's son! Can you give your Nephew a big happy smile?",
         "fact": "Brother or sister's son!"
       },
       {
@@ -4079,7 +4079,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Niece! Brother or sister's daughter!",
+        "speak": "Say hello to Niece! Brother or sister's daughter! How do you greet Niece with namaste?",
         "fact": "Brother or sister's daughter!"
       },
       {
@@ -4089,7 +4089,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Parents! Mom and Dad together!",
+        "speak": "Say hello to Parents! Mom and Dad together! Do you love spending time with Parents?",
         "fact": "Mom and Dad together!"
       },
       {
@@ -4099,7 +4099,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Grandparents! Loving elders of the family!",
+        "speak": "Say hello to Grandparents! Loving elders of the family! Can you give your Grandparents a big happy smile?",
         "fact": "Loving elders of the family!"
       },
       {
@@ -4109,7 +4109,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Family! Everyone living with love!",
+        "speak": "Say hello to Family! Everyone living with love! How do you greet Family with namaste?",
         "fact": "Everyone living with love!"
       },
       {
@@ -4119,7 +4119,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Friend! Buddy who shares and laughs!",
+        "speak": "Say hello to Friend! Buddy who shares and laughs! Do you love spending time with Friend?",
         "fact": "Buddy who shares and laughs!"
       },
       {
@@ -4129,7 +4129,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "doorbell",
-        "speak": "Neighbour! Friendly people next door!",
+        "speak": "Say hello to Neighbour! Friendly people next door! Can you give your Neighbour a big happy smile?",
         "fact": "Friendly people next door!"
       },
       {
@@ -4139,7 +4139,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "jump",
         "sfx": "pop",
-        "speak": "Boy! Cheerful young boy!",
+        "speak": "Say hello to Boy! Cheerful young boy! How do you greet Boy with namaste?",
         "fact": "Cheerful young boy!"
       },
       {
@@ -4149,7 +4149,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Girl! Cheerful young girl!",
+        "speak": "Say hello to Girl! Cheerful young girl! Do you love spending time with Girl?",
         "fact": "Cheerful young girl!"
       },
       {
@@ -4159,7 +4159,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Man! Grown-up gentleman!",
+        "speak": "Say hello to Man! Grown-up gentleman! Can you give your Man a big happy smile?",
         "fact": "Grown-up gentleman!"
       },
       {
@@ -4169,7 +4169,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Woman! Grown-up lady!",
+        "speak": "Say hello to Woman! Grown-up lady! How do you greet Woman with namaste?",
         "fact": "Grown-up lady!"
       },
       {
@@ -4179,7 +4179,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "wiggle",
         "sfx": "boing",
-        "speak": "Toddler! Little one learning to walk!",
+        "speak": "Say hello to Toddler! Little one learning to walk! Do you love spending time with Toddler?",
         "fact": "Little one learning to walk!"
       },
       {
@@ -4189,7 +4189,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Teenager! Growing school student!",
+        "speak": "Say hello to Teenager! Growing school student! Can you give your Teenager a big happy smile?",
         "fact": "Growing school student!"
       },
       {
@@ -4199,7 +4199,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Elder! Wise senior family member!",
+        "speak": "Say hello to Elder! Wise senior family member! How do you greet Elder with namaste?",
         "fact": "Wise senior family member!"
       },
       {
@@ -4209,7 +4209,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "doorbell",
-        "speak": "Guest! Welcome visitor at home!",
+        "speak": "Say hello to Guest! Welcome visitor at home! Do you love spending time with Guest?",
         "fact": "Welcome visitor at home!"
       },
       {
@@ -4219,7 +4219,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Doctor! Helps us stay healthy!",
+        "speak": "Say hello to Doctor! Helps us stay healthy! Can you give your Doctor a big happy smile?",
         "fact": "Helps us stay healthy!"
       },
       {
@@ -4229,7 +4229,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Nurse! Cares kindly for patients!",
+        "speak": "Say hello to Nurse! Cares kindly for patients! How do you greet Nurse with namaste?",
         "fact": "Cares kindly for patients!"
       },
       {
@@ -4239,7 +4239,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "siren",
-        "speak": "Police Officer! Keeps our neighborhood safe!",
+        "speak": "Say hello to Police Officer! Keeps our neighborhood safe! Do you love spending time with Police Officer?",
         "fact": "Keeps our neighborhood safe!"
       },
       {
@@ -4249,7 +4249,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "zoom",
         "sfx": "siren",
-        "speak": "Firefighter! Puts out fires bravely!",
+        "speak": "Say hello to Firefighter! Puts out fires bravely! Can you give your Firefighter a big happy smile?",
         "fact": "Puts out fires bravely!"
       },
       {
@@ -4259,7 +4259,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "zoom",
         "sfx": "doorbell",
-        "speak": "Postman! Delivers letters and parcels!",
+        "speak": "Say hello to Postman! Delivers letters and parcels! How do you greet Postman with namaste?",
         "fact": "Delivers letters and parcels!"
       },
       {
@@ -4269,7 +4269,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Chef! Cooks tasty healthy food!",
+        "speak": "Say hello to Chef! Cooks tasty healthy food! Do you love spending time with Chef?",
         "fact": "Cooks tasty healthy food!"
       },
       {
@@ -4279,7 +4279,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "moo",
-        "speak": "Farmer! Grows fresh fruits and veggies!",
+        "speak": "Say hello to Farmer! Grows fresh fruits and veggies! Can you give your Farmer a big happy smile?",
         "fact": "Grows fresh fruits and veggies!"
       },
       {
@@ -4289,7 +4289,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Driver! Drives vehicles safely!",
+        "speak": "Say hello to Driver! Drives vehicles safely! How do you greet Driver with namaste?",
         "fact": "Drives vehicles safely!"
       },
       {
@@ -4299,7 +4299,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "float",
         "sfx": "plane",
-        "speak": "Pilot! Flies aeroplanes in the sky!",
+        "speak": "Say hello to Pilot! Flies aeroplanes in the sky! Do you love spending time with Pilot?",
         "fact": "Flies aeroplanes in the sky!"
       },
       {
@@ -4309,7 +4309,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Astronaut! Travels to space and moon!",
+        "speak": "Say hello to Astronaut! Travels to space and moon! Can you give your Astronaut a big happy smile?",
         "fact": "Travels to space and moon!"
       },
       {
@@ -4319,7 +4319,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "bounce",
         "sfx": "piano",
-        "speak": "Singer! Sings sweet melodies!",
+        "speak": "Say hello to Singer! Sings sweet melodies! How do you greet Singer with namaste?",
         "fact": "Sings sweet melodies!"
       },
       {
@@ -4329,7 +4329,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "swing",
         "sfx": "drum",
-        "speak": "Dancer! Dances joyfully to music!",
+        "speak": "Say hello to Dancer! Dances joyfully to music! Do you love spending time with Dancer?",
         "fact": "Dances joyfully to music!"
       },
       {
@@ -4339,7 +4339,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Artist! Paints colorful pictures!",
+        "speak": "Say hello to Artist! Paints colorful pictures! Can you give your Artist a big happy smile?",
         "fact": "Paints colorful pictures!"
       },
       {
@@ -4349,7 +4349,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Judge! Makes fair decisions!",
+        "speak": "Say hello to Judge! Makes fair decisions! How do you greet Judge with namaste?",
         "fact": "Makes fair decisions!"
       },
       {
@@ -4359,7 +4359,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Soldier! Protects our nation bravely!",
+        "speak": "Say hello to Soldier! Protects our nation bravely! Do you love spending time with Soldier?",
         "fact": "Protects our nation bravely!"
       },
       {
@@ -4369,7 +4369,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Barber! Gives neat haircuts!",
+        "speak": "Say hello to Barber! Gives neat haircuts! Can you give your Barber a big happy smile?",
         "fact": "Gives neat haircuts!"
       },
       {
@@ -4379,7 +4379,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Tailor! Stitches pretty clothes!",
+        "speak": "Say hello to Tailor! Stitches pretty clothes! How do you greet Tailor with namaste?",
         "fact": "Stitches pretty clothes!"
       },
       {
@@ -4389,7 +4389,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "drum",
-        "speak": "Carpenter! Makes wooden tables and chairs!",
+        "speak": "Say hello to Carpenter! Makes wooden tables and chairs! Do you love spending time with Carpenter?",
         "fact": "Makes wooden tables and chairs!"
       },
       {
@@ -4399,7 +4399,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "spin",
         "sfx": "splash",
-        "speak": "Plumber! Fixes water taps and pipes!",
+        "speak": "Say hello to Plumber! Fixes water taps and pipes! Can you give your Plumber a big happy smile?",
         "fact": "Fixes water taps and pipes!"
       },
       {
@@ -4409,7 +4409,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Electrician! Fixes lights and switches!",
+        "speak": "Say hello to Electrician! Fixes lights and switches! How do you greet Electrician with namaste?",
         "fact": "Fixes lights and switches!"
       }
     ],
@@ -4432,7 +4432,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Taj Mahal! White marble wonder in Agra, India!",
+        "speak": "Look how grand! This famous place is Taj Mahal! White marble wonder in Agra, India! Would you love to visit Taj Mahal with your family?",
         "fact": "White marble wonder in Agra, India!"
       },
       {
@@ -4442,7 +4442,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Red Fort! Historic red sandstone fort in Delhi!",
+        "speak": "Look how grand! This famous place is Red Fort! Historic red sandstone fort in Delhi! Have you seen pictures of Red Fort before?",
         "fact": "Historic red sandstone fort in Delhi!"
       },
       {
@@ -4452,7 +4452,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "India Gate! Famous monument in New Delhi!",
+        "speak": "Look how grand! This famous place is India Gate! Famous monument in New Delhi! Doesn't India Gate look amazing?",
         "fact": "Famous monument in New Delhi!"
       },
       {
@@ -4462,7 +4462,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Qutub Minar! Tall historic tower in Delhi!",
+        "speak": "Look how grand! This famous place is Qutub Minar! Tall historic tower in Delhi! Would you love to visit Qutub Minar with your family?",
         "fact": "Tall historic tower in Delhi!"
       },
       {
@@ -4472,7 +4472,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Hawa Mahal! Palace of Winds in Jaipur!",
+        "speak": "Look how grand! This famous place is Hawa Mahal! Palace of Winds in Jaipur! Have you seen pictures of Hawa Mahal before?",
         "fact": "Palace of Winds in Jaipur!"
       },
       {
@@ -4482,7 +4482,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "splash",
-        "speak": "Gateway of India! Famous seafront arch in Mumbai!",
+        "speak": "Look how grand! This famous place is Gateway of India! Famous seafront arch in Mumbai! Doesn't Gateway of India look amazing?",
         "fact": "Famous seafront arch in Mumbai!"
       },
       {
@@ -4492,7 +4492,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Golden Temple! Peaceful shiny temple in Amritsar!",
+        "speak": "Look how grand! This famous place is Golden Temple! Peaceful shiny temple in Amritsar! Would you love to visit Golden Temple with your family?",
         "fact": "Peaceful shiny temple in Amritsar!"
       },
       {
@@ -4502,7 +4502,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Charminar! Four-minaret landmark in Hyderabad!",
+        "speak": "Look how grand! This famous place is Charminar! Four-minaret landmark in Hyderabad! Have you seen pictures of Charminar before?",
         "fact": "Four-minaret landmark in Hyderabad!"
       },
       {
@@ -4512,7 +4512,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Mysore Palace! Grand illuminated royal palace!",
+        "speak": "Look how grand! This famous place is Mysore Palace! Grand illuminated royal palace! Doesn't Mysore Palace look amazing?",
         "fact": "Grand illuminated royal palace!"
       },
       {
@@ -4522,7 +4522,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Victoria Memorial! White marble landmark in Kolkata!",
+        "speak": "Look how grand! This famous place is Victoria Memorial! White marble landmark in Kolkata! Would you love to visit Victoria Memorial with your family?",
         "fact": "White marble landmark in Kolkata!"
       },
       {
@@ -4532,7 +4532,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Ajanta Caves! Ancient painted rock caves!",
+        "speak": "Look how grand! This famous place is Ajanta Caves! Ancient painted rock caves! Have you seen pictures of Ajanta Caves before?",
         "fact": "Ancient painted rock caves!"
       },
       {
@@ -4542,7 +4542,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Ellora Caves! Amazing carved stone temples!",
+        "speak": "Look how grand! This famous place is Ellora Caves! Amazing carved stone temples! Doesn't Ellora Caves look amazing?",
         "fact": "Amazing carved stone temples!"
       },
       {
@@ -4552,7 +4552,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "spin",
         "sfx": "sparkle",
-        "speak": "Sun Temple (Konark)! Shaped like a giant chariot!",
+        "speak": "Look how grand! This famous place is Sun Temple (Konark)! Shaped like a giant chariot! Would you love to visit Sun Temple (Konark) with your family?",
         "fact": "Shaped like a giant chariot!"
       },
       {
@@ -4562,7 +4562,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Hampi! Ancient stone chariot city!",
+        "speak": "Look how grand! This famous place is Hampi! Ancient stone chariot city! Have you seen pictures of Hampi before?",
         "fact": "Ancient stone chariot city!"
       },
       {
@@ -4572,7 +4572,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Statue of Unity! World's tallest statue in Gujarat!",
+        "speak": "Look how grand! This famous place is Statue of Unity! World's tallest statue in Gujarat! Doesn't Statue of Unity look amazing?",
         "fact": "World's tallest statue in Gujarat!"
       },
       {
@@ -4582,7 +4582,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "float",
         "sfx": "bell",
-        "speak": "Lotus Temple! Shaped like a blooming white lotus!",
+        "speak": "Look how grand! This famous place is Lotus Temple! Shaped like a blooming white lotus! Would you love to visit Lotus Temple with your family?",
         "fact": "Shaped like a blooming white lotus!"
       },
       {
@@ -4592,7 +4592,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Amber Fort! Hilltop royal fort in Jaipur!",
+        "speak": "Look how grand! This famous place is Amber Fort! Hilltop royal fort in Jaipur! Have you seen pictures of Amber Fort before?",
         "fact": "Hilltop royal fort in Jaipur!"
       },
       {
@@ -4602,7 +4602,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Meenakshi Temple! Colorful tall temple towers in Madurai!",
+        "speak": "Look how grand! This famous place is Meenakshi Temple! Colorful tall temple towers in Madurai! Doesn't Meenakshi Temple look amazing?",
         "fact": "Colorful tall temple towers in Madurai!"
       },
       {
@@ -4612,7 +4612,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Dal Lake! Pretty floating shikara boats in Kashmir!",
+        "speak": "Look how grand! This famous place is Dal Lake! Pretty floating shikara boats in Kashmir! Would you love to visit Dal Lake with your family?",
         "fact": "Pretty floating shikara boats in Kashmir!"
       },
       {
@@ -4622,7 +4622,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Varanasi Ghats! Glowing evening lamps by the river!",
+        "speak": "Look how grand! This famous place is Varanasi Ghats! Glowing evening lamps by the river! Have you seen pictures of Varanasi Ghats before?",
         "fact": "Glowing evening lamps by the river!"
       },
       {
@@ -4632,7 +4632,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Eiffel Tower! Famous iron tower in Paris!",
+        "speak": "Look how grand! This famous place is Eiffel Tower! Famous iron tower in Paris! Doesn't Eiffel Tower look amazing?",
         "fact": "Famous iron tower in Paris!"
       },
       {
@@ -4642,7 +4642,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Statue of Liberty! Holding a bright torch in New York!",
+        "speak": "Look how grand! This famous place is Statue of Liberty! Holding a bright torch in New York! Would you love to visit Statue of Liberty with your family?",
         "fact": "Holding a bright torch in New York!"
       },
       {
@@ -4652,7 +4652,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "drum",
-        "speak": "Great Wall of China! Longest stone wall across hills!",
+        "speak": "Look how grand! This famous place is Great Wall of China! Longest stone wall across hills! Have you seen pictures of Great Wall of China before?",
         "fact": "Longest stone wall across hills!"
       },
       {
@@ -4662,7 +4662,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Pyramids of Giza! Ancient triangle wonders in Egypt!",
+        "speak": "Look how grand! This famous place is Pyramids of Giza! Ancient triangle wonders in Egypt! Doesn't Pyramids of Giza look amazing?",
         "fact": "Ancient triangle wonders in Egypt!"
       },
       {
@@ -4672,7 +4672,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Colosseum! Ancient oval arena in Rome!",
+        "speak": "Look how grand! This famous place is Colosseum! Ancient oval arena in Rome! Would you love to visit Colosseum with your family?",
         "fact": "Ancient oval arena in Rome!"
       },
       {
@@ -4682,7 +4682,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "swing",
         "sfx": "clock",
-        "speak": "Big Ben! Famous giant clock tower in London!",
+        "speak": "Look how grand! This famous place is Big Ben! Famous giant clock tower in London! Have you seen pictures of Big Ben before?",
         "fact": "Famous giant clock tower in London!"
       },
       {
@@ -4692,7 +4692,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "boing",
-        "speak": "Leaning Tower of Pisa! Fun tilted white tower in Italy!",
+        "speak": "Look how grand! This famous place is Leaning Tower of Pisa! Fun tilted white tower in Italy! Doesn't Leaning Tower of Pisa look amazing?",
         "fact": "Fun tilted white tower in Italy!"
       },
       {
@@ -4702,7 +4702,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "float",
         "sfx": "piano",
-        "speak": "Sydney Opera House! Shaped like giant white sails!",
+        "speak": "Look how grand! This famous place is Sydney Opera House! Shaped like giant white sails! Would you love to visit Sydney Opera House with your family?",
         "fact": "Shaped like giant white sails!"
       },
       {
@@ -4712,7 +4712,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Burj Khalifa! Tallest skyscraper in Dubai!",
+        "speak": "Look how grand! This famous place is Burj Khalifa! Tallest skyscraper in Dubai! Have you seen pictures of Burj Khalifa before?",
         "fact": "Tallest skyscraper in Dubai!"
       },
       {
@@ -4722,7 +4722,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Mount Fuji! Snow-capped cone volcano in Japan!",
+        "speak": "Look how grand! This famous place is Mount Fuji! Snow-capped cone volcano in Japan! Doesn't Mount Fuji look amazing?",
         "fact": "Snow-capped cone volcano in Japan!"
       },
       {
@@ -4732,7 +4732,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Mount Everest! Highest snowy mountain on Earth!",
+        "speak": "Look how grand! This famous place is Mount Everest! Highest snowy mountain on Earth! Would you love to visit Mount Everest with your family?",
         "fact": "Highest snowy mountain on Earth!"
       },
       {
@@ -4742,7 +4742,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Niagara Falls! Roaring giant waterfalls!",
+        "speak": "Look how grand! This famous place is Niagara Falls! Roaring giant waterfalls! Have you seen pictures of Niagara Falls before?",
         "fact": "Roaring giant waterfalls!"
       },
       {
@@ -4752,7 +4752,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Grand Canyon! Deep colorful red rock valley!",
+        "speak": "Look how grand! This famous place is Grand Canyon! Deep colorful red rock valley! Doesn't Grand Canyon look amazing?",
         "fact": "Deep colorful red rock valley!"
       },
       {
@@ -4762,7 +4762,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Machu Picchu! Mountain sky city in Peru!",
+        "speak": "Look how grand! This famous place is Machu Picchu! Mountain sky city in Peru! Would you love to visit Machu Picchu with your family?",
         "fact": "Mountain sky city in Peru!"
       },
       {
@@ -4772,7 +4772,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Christ the Redeemer! Hilltop statue in Rio!",
+        "speak": "Look how grand! This famous place is Christ the Redeemer! Hilltop statue in Rio! Have you seen pictures of Christ the Redeemer before?",
         "fact": "Hilltop statue in Rio!"
       },
       {
@@ -4782,7 +4782,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Petra! Rose-red city carved into rock!",
+        "speak": "Look how grand! This famous place is Petra! Rose-red city carved into rock! Doesn't Petra look amazing?",
         "fact": "Rose-red city carved into rock!"
       },
       {
@@ -4792,7 +4792,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Stonehenge! Ancient giant stone circle!",
+        "speak": "Look how grand! This famous place is Stonehenge! Ancient giant stone circle! Would you love to visit Stonehenge with your family?",
         "fact": "Ancient giant stone circle!"
       },
       {
@@ -4802,7 +4802,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Acropolis! Ancient hilltop temples in Athens!",
+        "speak": "Look how grand! This famous place is Acropolis! Ancient hilltop temples in Athens! Have you seen pictures of Acropolis before?",
         "fact": "Ancient hilltop temples in Athens!"
       },
       {
@@ -4812,7 +4812,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Louvre Museum! Glass pyramid art museum in Paris!",
+        "speak": "Look how grand! This famous place is Louvre Museum! Glass pyramid art museum in Paris! Doesn't Louvre Museum look amazing?",
         "fact": "Glass pyramid art museum in Paris!"
       },
       {
@@ -4822,7 +4822,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Buckingham Palace! Royal palace in London!",
+        "speak": "Look how grand! This famous place is Buckingham Palace! Royal palace in London! Would you love to visit Buckingham Palace with your family?",
         "fact": "Royal palace in London!"
       },
       {
@@ -4832,7 +4832,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "White House! Famous white mansion in Washington!",
+        "speak": "Look how grand! This famous place is White House! Famous white mansion in Washington! Have you seen pictures of White House before?",
         "fact": "Famous white mansion in Washington!"
       },
       {
@@ -4842,7 +4842,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Golden Gate Bridge! Giant red suspension bridge!",
+        "speak": "Look how grand! This famous place is Golden Gate Bridge! Giant red suspension bridge! Doesn't Golden Gate Bridge look amazing?",
         "fact": "Giant red suspension bridge!"
       },
       {
@@ -4852,7 +4852,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Mount Rushmore! Four faces carved on a mountain!",
+        "speak": "Look how grand! This famous place is Mount Rushmore! Four faces carved on a mountain! Would you love to visit Mount Rushmore with your family?",
         "fact": "Four faces carved on a mountain!"
       },
       {
@@ -4862,7 +4862,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Great Barrier Reef! Colorful coral sea underwater!",
+        "speak": "Look how grand! This famous place is Great Barrier Reef! Colorful coral sea underwater! Have you seen pictures of Great Barrier Reef before?",
         "fact": "Colorful coral sea underwater!"
       },
       {
@@ -4872,7 +4872,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Amazon Rainforest! Giant green jungle full of birds!",
+        "speak": "Look how grand! This famous place is Amazon Rainforest! Giant green jungle full of birds! Doesn't Amazon Rainforest look amazing?",
         "fact": "Giant green jungle full of birds!"
       },
       {
@@ -4882,7 +4882,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Sahara Desert! Vast golden sand dunes!",
+        "speak": "Look how grand! This famous place is Sahara Desert! Vast golden sand dunes! Would you love to visit Sahara Desert with your family?",
         "fact": "Vast golden sand dunes!"
       },
       {
@@ -4892,7 +4892,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Victoria Falls! Thundering misty waterfall!",
+        "speak": "Look how grand! This famous place is Victoria Falls! Thundering misty waterfall! Have you seen pictures of Victoria Falls before?",
         "fact": "Thundering misty waterfall!"
       },
       {
@@ -4902,7 +4902,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Angkor Wat! Giant ancient temple complex!",
+        "speak": "Look how grand! This famous place is Angkor Wat! Giant ancient temple complex! Doesn't Angkor Wat look amazing?",
         "fact": "Giant ancient temple complex!"
       },
       {
@@ -4912,7 +4912,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Kremlin! Colorful domes in Moscow!",
+        "speak": "Look how grand! This famous place is Kremlin! Colorful domes in Moscow! Would you love to visit Kremlin with your family?",
         "fact": "Colorful domes in Moscow!"
       },
       {
@@ -4922,7 +4922,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Sagrada Familia! Artistic soaring towers in Barcelona!",
+        "speak": "Look how grand! This famous place is Sagrada Familia! Artistic soaring towers in Barcelona! Have you seen pictures of Sagrada Familia before?",
         "fact": "Artistic soaring towers in Barcelona!"
       }
     ],
@@ -4945,7 +4945,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Peacock! Dances in the rain! (मोर)",
+        "speak": "Look up! That is a Peacock! Dances in the rain! (मोर) Can you flap or buzz gently like a Peacock?",
         "fact": "Dances in the rain! (मोर)"
       },
       {
@@ -4955,7 +4955,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "flap",
         "sfx": "crow",
-        "speak": "Crow! Caw caw! Clever black bird!",
+        "speak": "Look up! That is a Crow! Caw caw! Clever black bird! Have you seen a Crow in your garden or park?",
         "fact": "Caw caw! Clever black bird!"
       },
       {
@@ -4965,7 +4965,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "flap",
         "sfx": "sparkle",
-        "speak": "Butterfly! Flutters with colorful wings!",
+        "speak": "Look up! That is a Butterfly! Flutters with colorful wings! Can you hear the sweet sound of a Butterfly?",
         "fact": "Flutters with colorful wings!"
       },
       {
@@ -4975,7 +4975,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Honeybee! Bzzz! Makes sweet golden honey!",
+        "speak": "Look up! That is a Honeybee! Bzzz! Makes sweet golden honey! Can you flap or buzz gently like a Honeybee?",
         "fact": "Bzzz! Makes sweet golden honey!"
       },
       {
@@ -4985,7 +4985,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "flap",
         "sfx": "chirp",
-        "speak": "Parrot! Green talking bird loves chillies!",
+        "speak": "Look up! That is a Parrot! Green talking bird loves chillies! Have you seen a Parrot in your garden or park?",
         "fact": "Green talking bird loves chillies!"
       },
       {
@@ -4995,7 +4995,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "flap",
         "sfx": "chirp",
-        "speak": "Sparrow! Chirp chirp! Tiny cute bird!",
+        "speak": "Look up! That is a Sparrow! Chirp chirp! Tiny cute bird! Can you hear the sweet sound of a Sparrow?",
         "fact": "Chirp chirp! Tiny cute bird!"
       },
       {
@@ -5005,7 +5005,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "flap",
         "sfx": "coo",
-        "speak": "Pigeon! Coo coo! Gentle messenger bird!",
+        "speak": "Look up! That is a Pigeon! Coo coo! Gentle messenger bird! Can you flap or buzz gently like a Pigeon?",
         "fact": "Coo coo! Gentle messenger bird!"
       },
       {
@@ -5015,7 +5015,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8D5524",
         "motion": "wiggle",
         "sfx": "hoot",
-        "speak": "Owl! Hoot hoot! Awake at night!",
+        "speak": "Look up! That is a Owl! Hoot hoot! Awake at night! Have you seen a Owl in your garden or park?",
         "fact": "Hoot hoot! Awake at night!"
       },
       {
@@ -5025,7 +5025,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "flap",
         "sfx": "chirp",
-        "speak": "Eagle! Soars high in the sky!",
+        "speak": "Look up! That is a Eagle! Soars high in the sky! Can you hear the sweet sound of a Eagle?",
         "fact": "Soars high in the sky!"
       },
       {
@@ -5035,7 +5035,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "quack",
-        "speak": "Duck! Quack quack! Swims in ponds!",
+        "speak": "Look up! That is a Duck! Quack quack! Swims in ponds! Can you flap or buzz gently like a Duck?",
         "fact": "Quack quack! Swims in ponds!"
       },
       {
@@ -5045,7 +5045,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Swan! Graceful white lake bird!",
+        "speak": "Look up! That is a Swan! Graceful white lake bird! Have you seen a Swan in your garden or park?",
         "fact": "Graceful white lake bird!"
       },
       {
@@ -5055,7 +5055,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Flamingo! Tall pink bird stands on one leg!",
+        "speak": "Look up! That is a Flamingo! Tall pink bird stands on one leg! Can you hear the sweet sound of a Flamingo?",
         "fact": "Tall pink bird stands on one leg!"
       },
       {
@@ -5065,7 +5065,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "crow",
-        "speak": "Rooster! Cock-a-doodle-doo! Good morning!",
+        "speak": "Look up! That is a Rooster! Cock-a-doodle-doo! Good morning! Can you flap or buzz gently like a Rooster?",
         "fact": "Cock-a-doodle-doo! Good morning!"
       },
       {
@@ -5075,7 +5075,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "wiggle",
         "sfx": "cluck",
-        "speak": "Hen! Cluck cluck! Lays fresh eggs!",
+        "speak": "Look up! That is a Hen! Cluck cluck! Lays fresh eggs! Have you seen a Hen in your garden or park?",
         "fact": "Cluck cluck! Lays fresh eggs!"
       },
       {
@@ -5085,7 +5085,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "jump",
         "sfx": "chirp",
-        "speak": "Chick! Cheep cheep! Fluffy yellow baby!",
+        "speak": "Look up! That is a Chick! Cheep cheep! Fluffy yellow baby! Can you hear the sweet sound of a Chick?",
         "fact": "Cheep cheep! Fluffy yellow baby!"
       },
       {
@@ -5095,7 +5095,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "cluck",
-        "speak": "Turkey! Gobble gobble! Big fan tail!",
+        "speak": "Look up! That is a Turkey! Gobble gobble! Big fan tail! Can you flap or buzz gently like a Turkey?",
         "fact": "Gobble gobble! Big fan tail!"
       },
       {
@@ -5105,7 +5105,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "zoom",
         "sfx": "boing",
-        "speak": "Ostrich! Biggest fast running bird!",
+        "speak": "Look up! That is a Ostrich! Biggest fast running bird! Have you seen a Ostrich in your garden or park?",
         "fact": "Biggest fast running bird!"
       },
       {
@@ -5115,7 +5115,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "flap",
         "sfx": "splash",
-        "speak": "Kingfisher! Dives swiftly to catch fish!",
+        "speak": "Look up! That is a Kingfisher! Dives swiftly to catch fish! Can you hear the sweet sound of a Kingfisher?",
         "fact": "Dives swiftly to catch fish!"
       },
       {
@@ -5125,7 +5125,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "drum",
-        "speak": "Woodpecker! Tap tap tap on tree trunks!",
+        "speak": "Look up! That is a Woodpecker! Tap tap tap on tree trunks! Can you flap or buzz gently like a Woodpecker?",
         "fact": "Tap tap tap on tree trunks!"
       },
       {
@@ -5135,7 +5135,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Hummingbird! Tiny bird flaps super fast!",
+        "speak": "Look up! That is a Hummingbird! Tiny bird flaps super fast! Have you seen a Hummingbird in your garden or park?",
         "fact": "Tiny bird flaps super fast!"
       },
       {
@@ -5145,7 +5145,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Crane! Long legs wading in water!",
+        "speak": "Look up! That is a Crane! Long legs wading in water! Can you hear the sweet sound of a Crane?",
         "fact": "Long legs wading in water!"
       },
       {
@@ -5155,7 +5155,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "flap",
         "sfx": "splash",
-        "speak": "Pelican! Big beak pouch scoops fish!",
+        "speak": "Look up! That is a Pelican! Big beak pouch scoops fish! Can you flap or buzz gently like a Pelican?",
         "fact": "Big beak pouch scoops fish!"
       },
       {
@@ -5165,7 +5165,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "flap",
         "sfx": "chirp",
-        "speak": "Seagull! Flies over sandy ocean beaches!",
+        "speak": "Look up! That is a Seagull! Flies over sandy ocean beaches! Have you seen a Seagull in your garden or park?",
         "fact": "Flies over sandy ocean beaches!"
       },
       {
@@ -5175,7 +5175,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "flap",
         "sfx": "chirp",
-        "speak": "Hawk! Sharp eyes spot from high up!",
+        "speak": "Look up! That is a Hawk! Sharp eyes spot from high up! Can you hear the sweet sound of a Hawk?",
         "fact": "Sharp eyes spot from high up!"
       },
       {
@@ -5185,7 +5185,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "zoom",
         "sfx": "wind",
-        "speak": "Falcon! Fastest flying bird!",
+        "speak": "Look up! That is a Falcon! Fastest flying bird! Can you flap or buzz gently like a Falcon?",
         "fact": "Fastest flying bird!"
       },
       {
@@ -5195,7 +5195,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "flap",
         "sfx": "coo",
-        "speak": "Cuckoo! Koo-hoo! Sings in mango trees!",
+        "speak": "Look up! That is a Cuckoo! Koo-hoo! Sings in mango trees! Have you seen a Cuckoo in your garden or park?",
         "fact": "Koo-hoo! Sings in mango trees!"
       },
       {
@@ -5205,7 +5205,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "bounce",
         "sfx": "chirp",
-        "speak": "Myna! Chatty brown singing bird!",
+        "speak": "Look up! That is a Myna! Chatty brown singing bird! Can you hear the sweet sound of a Myna?",
         "fact": "Chatty brown singing bird!"
       },
       {
@@ -5215,7 +5215,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Stork! Tall white bird with long beak!",
+        "speak": "Look up! That is a Stork! Tall white bird with long beak! Can you flap or buzz gently like a Stork?",
         "fact": "Tall white bird with long beak!"
       },
       {
@@ -5225,7 +5225,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "flap",
         "sfx": "wind",
-        "speak": "Vulture! Glides high in warm air!",
+        "speak": "Look up! That is a Vulture! Glides high in warm air! Have you seen a Vulture in your garden or park?",
         "fact": "Glides high in warm air!"
       },
       {
@@ -5235,7 +5235,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "chirp",
-        "speak": "Robin! Cute little red-breasted bird!",
+        "speak": "Look up! That is a Robin! Cute little red-breasted bird! Can you hear the sweet sound of a Robin?",
         "fact": "Cute little red-breasted bird!"
       },
       {
@@ -5245,7 +5245,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "buzz",
-        "speak": "Ladybug! Red shell with cute black spots!",
+        "speak": "Look up! That is a Ladybug! Red shell with cute black spots! Can you flap or buzz gently like a Ladybug?",
         "fact": "Red shell with cute black spots!"
       },
       {
@@ -5255,7 +5255,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "zoom",
         "sfx": "pop",
-        "speak": "Ant! Tiny strong team worker!",
+        "speak": "Look up! That is a Ant! Tiny strong team worker! Have you seen a Ant in your garden or park?",
         "fact": "Tiny strong team worker!"
       },
       {
@@ -5265,7 +5265,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Grasshopper! Leaps high across green grass!",
+        "speak": "Look up! That is a Grasshopper! Leaps high across green grass! Can you hear the sweet sound of a Grasshopper?",
         "fact": "Leaps high across green grass!"
       },
       {
@@ -5275,7 +5275,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "wiggle",
         "sfx": "chirp",
-        "speak": "Cricket! Chirps sweet night songs!",
+        "speak": "Look up! That is a Cricket! Chirps sweet night songs! Can you flap or buzz gently like a Cricket?",
         "fact": "Chirps sweet night songs!"
       },
       {
@@ -5285,7 +5285,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Dragonfly! Four shimmering clear wings!",
+        "speak": "Look up! That is a Dragonfly! Four shimmering clear wings! Have you seen a Dragonfly in your garden or park?",
         "fact": "Four shimmering clear wings!"
       },
       {
@@ -5295,7 +5295,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Firefly! Glows like a tiny night lantern!",
+        "speak": "Look up! That is a Firefly! Glows like a tiny night lantern! Can you hear the sweet sound of a Firefly?",
         "fact": "Glows like a tiny night lantern!"
       },
       {
@@ -5305,7 +5305,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Caterpillar! Munches leaves to become butterfly!",
+        "speak": "Look up! That is a Caterpillar! Munches leaves to become butterfly! Can you flap or buzz gently like a Caterpillar?",
         "fact": "Munches leaves to become butterfly!"
       },
       {
@@ -5315,7 +5315,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "buzz",
-        "speak": "Beetle! Shiny hard-shelled little bug!",
+        "speak": "Look up! That is a Beetle! Shiny hard-shelled little bug! Have you seen a Beetle in your garden or park?",
         "fact": "Shiny hard-shelled little bug!"
       },
       {
@@ -5325,7 +5325,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6C757D",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Mosquito! Tiny buzzing night flyer!",
+        "speak": "Look up! That is a Mosquito! Tiny buzzing night flyer! Can you hear the sweet sound of a Mosquito?",
         "fact": "Tiny buzzing night flyer!"
       },
       {
@@ -5335,7 +5335,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#343A40",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Housefly! Zips fast around rooms!",
+        "speak": "Look up! That is a Housefly! Zips fast around rooms! Can you flap or buzz gently like a Housefly?",
         "fact": "Zips fast around rooms!"
       },
       {
@@ -5345,7 +5345,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Spider! Spins silky webs with 8 legs!",
+        "speak": "Look up! That is a Spider! Spins silky webs with 8 legs! Have you seen a Spider in your garden or park?",
         "fact": "Spins silky webs with 8 legs!"
       },
       {
@@ -5355,7 +5355,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Snail! Carries its cozy spiral home!",
+        "speak": "Look up! That is a Snail! Carries its cozy spiral home! Can you hear the sweet sound of a Snail?",
         "fact": "Carries its cozy spiral home!"
       },
       {
@@ -5365,7 +5365,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Worm! Helps garden soil stay healthy!",
+        "speak": "Look up! That is a Worm! Helps garden soil stay healthy! Can you flap or buzz gently like a Worm?",
         "fact": "Helps garden soil stay healthy!"
       },
       {
@@ -5375,7 +5375,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "flap",
         "sfx": "wind",
-        "speak": "Moth! Soft wings visit porch lights!",
+        "speak": "Look up! That is a Moth! Soft wings visit porch lights! Have you seen a Moth in your garden or park?",
         "fact": "Soft wings visit porch lights!"
       },
       {
@@ -5385,7 +5385,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Wasp! Yellow and black striped flyer!",
+        "speak": "Look up! That is a Wasp! Yellow and black striped flyer! Can you hear the sweet sound of a Wasp?",
         "fact": "Yellow and black striped flyer!"
       },
       {
@@ -5395,7 +5395,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "bounce",
         "sfx": "buzz",
-        "speak": "Bumblebee! Fuzzy round pollen helper!",
+        "speak": "Look up! That is a Bumblebee! Fuzzy round pollen helper! Can you flap or buzz gently like a Bumblebee?",
         "fact": "Fuzzy round pollen helper!"
       },
       {
@@ -5405,7 +5405,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "wiggle",
         "sfx": "chirp",
-        "speak": "Cicada! Sings loudly on sunny summer trees!",
+        "speak": "Look up! That is a Cicada! Sings loudly on sunny summer trees! Have you seen a Cicada in your garden or park?",
         "fact": "Sings loudly on sunny summer trees!"
       },
       {
@@ -5415,7 +5415,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Praying Mantis! Green camouflaged leaf hunter!",
+        "speak": "Look up! That is a Praying Mantis! Green camouflaged leaf hunter! Can you hear the sweet sound of a Praying Mantis?",
         "fact": "Green camouflaged leaf hunter!"
       },
       {
@@ -5425,7 +5425,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "zoom",
         "sfx": "pop",
-        "speak": "Cockroach! Quick night kitchen crawler!",
+        "speak": "Look up! That is a Cockroach! Quick night kitchen crawler! Can you flap or buzz gently like a Cockroach?",
         "fact": "Quick night kitchen crawler!"
       },
       {
@@ -5435,7 +5435,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Silkworm! Spins soft shiny silk threads!",
+        "speak": "Look up! That is a Silkworm! Spins soft shiny silk threads! Have you seen a Silkworm in your garden or park?",
         "fact": "Spins soft shiny silk threads!"
       }
     ],
@@ -5458,7 +5458,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "zoom",
         "sfx": "train",
-        "speak": "Train! Choo choo! Rides on iron tracks!",
+        "speak": "Look! Here comes a Train! Choo choo! Rides on iron tracks! Have you ever ridden in a Train?",
         "fact": "Choo choo! Rides on iron tracks!"
       },
       {
@@ -5468,7 +5468,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "float",
         "sfx": "plane",
-        "speak": "Aeroplane! Zooms high above the clouds!",
+        "speak": "Look! Here comes a Aeroplane! Zooms high above the clouds! Can you make the sound of a Aeroplane?",
         "fact": "Zooms high above the clouds!"
       },
       {
@@ -5478,7 +5478,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "zoom",
         "sfx": "siren",
-        "speak": "Ambulance! Wee-ooo! Helps sick people fast!",
+        "speak": "Look! Here comes a Ambulance! Wee-ooo! Helps sick people fast! Where would you travel in this Ambulance?",
         "fact": "Wee-ooo! Helps sick people fast!"
       },
       {
@@ -5488,7 +5488,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#D90429",
         "motion": "zoom",
         "sfx": "siren",
-        "speak": "Fire Truck! Wee-ooo! Brings water and ladders!",
+        "speak": "Look! Here comes a Fire Truck! Wee-ooo! Brings water and ladders! Have you ever ridden in a Fire Truck?",
         "fact": "Wee-ooo! Brings water and ladders!"
       },
       {
@@ -5498,7 +5498,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "zoom",
         "sfx": "siren",
-        "speak": "Police Car! Beep wee-ooo! Patrols safely!",
+        "speak": "Look! Here comes a Police Car! Beep wee-ooo! Patrols safely! Can you make the sound of a Police Car?",
         "fact": "Beep wee-ooo! Patrols safely!"
       },
       {
@@ -5508,7 +5508,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Car! Beep beep! Family road car!",
+        "speak": "Look! Here comes a Car! Beep beep! Family road car! Where would you travel in this Car?",
         "fact": "Beep beep! Family road car!"
       },
       {
@@ -5518,7 +5518,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "School Bus! Big yellow bus for kids!",
+        "speak": "Look! Here comes a School Bus! Big yellow bus for kids! Have you ever ridden in a School Bus?",
         "fact": "Big yellow bus for kids!"
       },
       {
@@ -5528,7 +5528,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Truck! Honk honk! Carries heavy goods!",
+        "speak": "Look! Here comes a Truck! Honk honk! Carries heavy goods! Can you make the sound of a Truck?",
         "fact": "Honk honk! Carries heavy goods!"
       },
       {
@@ -5538,7 +5538,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "zoom",
         "sfx": "bell",
-        "speak": "Bicycle! Tring tring! Pedal with your legs!",
+        "speak": "Look! Here comes a Bicycle! Tring tring! Pedal with your legs! Where would you travel in this Bicycle?",
         "fact": "Tring tring! Pedal with your legs!"
       },
       {
@@ -5548,7 +5548,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Motorcycle! Vroom vroom! Fast two-wheeler!",
+        "speak": "Look! Here comes a Motorcycle! Vroom vroom! Fast two-wheeler! Have you ever ridden in a Motorcycle?",
         "fact": "Vroom vroom! Fast two-wheeler!"
       },
       {
@@ -5558,7 +5558,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Scooter! Beep beep! Fun city ride!",
+        "speak": "Look! Here comes a Scooter! Beep beep! Fun city ride! Can you make the sound of a Scooter?",
         "fact": "Beep beep! Fun city ride!"
       },
       {
@@ -5568,7 +5568,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Auto Rickshaw! Three-wheeler city tuk-tuk!",
+        "speak": "Look! Here comes a Auto Rickshaw! Three-wheeler city tuk-tuk! Where would you travel in this Auto Rickshaw?",
         "fact": "Three-wheeler city tuk-tuk!"
       },
       {
@@ -5578,7 +5578,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Tractor! Helps farmers plow fields!",
+        "speak": "Look! Here comes a Tractor! Helps farmers plow fields! Have you ever ridden in a Tractor?",
         "fact": "Helps farmers plow fields!"
       },
       {
@@ -5588,7 +5588,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "float",
         "sfx": "plane",
-        "speak": "Helicopter! Whirring blades lift straight up!",
+        "speak": "Look! Here comes a Helicopter! Whirring blades lift straight up! Can you make the sound of a Helicopter?",
         "fact": "Whirring blades lift straight up!"
       },
       {
@@ -5598,7 +5598,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "jump",
         "sfx": "plane",
-        "speak": "Rocket! 3, 2, 1 blast off to space!",
+        "speak": "Look! Here comes a Rocket! 3, 2, 1 blast off to space! Where would you travel in this Rocket?",
         "fact": "3, 2, 1 blast off to space!"
       },
       {
@@ -5608,7 +5608,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Ship! Sails across big deep oceans!",
+        "speak": "Look! Here comes a Ship! Sails across big deep oceans! Have you ever ridden in a Ship?",
         "fact": "Sails across big deep oceans!"
       },
       {
@@ -5618,7 +5618,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Boat! Floats gently on lakes and rivers!",
+        "speak": "Look! Here comes a Boat! Floats gently on lakes and rivers! Can you make the sound of a Boat?",
         "fact": "Floats gently on lakes and rivers!"
       },
       {
@@ -5628,7 +5628,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Submarine! Dives deep underwater!",
+        "speak": "Look! Here comes a Submarine! Dives deep underwater! Where would you travel in this Submarine?",
         "fact": "Dives deep underwater!"
       },
       {
@@ -5638,7 +5638,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#7209B7",
         "motion": "zoom",
         "sfx": "train",
-        "speak": "Metro Train! Fast electric city train!",
+        "speak": "Look! Here comes a Metro Train! Fast electric city train! Have you ever ridden in a Metro Train?",
         "fact": "Fast electric city train!"
       },
       {
@@ -5648,7 +5648,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "zoom",
         "sfx": "bell",
-        "speak": "Tram! Ding ding! Street rail car!",
+        "speak": "Look! Here comes a Tram! Ding ding! Street rail car! Can you make the sound of a Tram?",
         "fact": "Ding ding! Street rail car!"
       },
       {
@@ -5658,7 +5658,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Taxi! Yellow cab takes passengers!",
+        "speak": "Look! Here comes a Taxi! Yellow cab takes passengers! Where would you travel in this Taxi?",
         "fact": "Yellow cab takes passengers!"
       },
       {
@@ -5668,7 +5668,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Van! Spacious family travel van!",
+        "speak": "Look! Here comes a Van! Spacious family travel van! Have you ever ridden in a Van?",
         "fact": "Spacious family travel van!"
       },
       {
@@ -5678,7 +5678,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2D6A4F",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Jeep! Climbs bumpy mountain roads!",
+        "speak": "Look! Here comes a Jeep! Climbs bumpy mountain roads! Can you make the sound of a Jeep?",
         "fact": "Climbs bumpy mountain roads!"
       },
       {
@@ -5688,7 +5688,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Crane! Lifts heavy beams high up!",
+        "speak": "Look! Here comes a Crane! Lifts heavy beams high up! Where would you travel in this Crane?",
         "fact": "Lifts heavy beams high up!"
       },
       {
@@ -5698,7 +5698,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Bulldozer! Pushes dirt and clears roads!",
+        "speak": "Look! Here comes a Bulldozer! Pushes dirt and clears roads! Have you ever ridden in a Bulldozer?",
         "fact": "Pushes dirt and clears roads!"
       },
       {
@@ -5708,7 +5708,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Excavator! Digs deep with a giant bucket!",
+        "speak": "Look! Here comes a Excavator! Digs deep with a giant bucket! Can you make the sound of a Excavator?",
         "fact": "Digs deep with a giant bucket!"
       },
       {
@@ -5718,7 +5718,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Dump Truck! Tips sand and stones out!",
+        "speak": "Look! Here comes a Dump Truck! Tips sand and stones out! Where would you travel in this Dump Truck?",
         "fact": "Tips sand and stones out!"
       },
       {
@@ -5728,7 +5728,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "zoom",
         "sfx": "horn",
-        "speak": "Garbage Truck! Keeps our city streets clean!",
+        "speak": "Look! Here comes a Garbage Truck! Keeps our city streets clean! Have you ever ridden in a Garbage Truck?",
         "fact": "Keeps our city streets clean!"
       },
       {
@@ -5738,7 +5738,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "spin",
         "sfx": "horn",
-        "speak": "Cement Mixer! Spins drum to mix concrete!",
+        "speak": "Look! Here comes a Cement Mixer! Spins drum to mix concrete! Can you make the sound of a Cement Mixer?",
         "fact": "Spins drum to mix concrete!"
       },
       {
@@ -5748,7 +5748,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Forklift! Lifts boxes in warehouses!",
+        "speak": "Look! Here comes a Forklift! Lifts boxes in warehouses! Where would you travel in this Forklift?",
         "fact": "Lifts boxes in warehouses!"
       },
       {
@@ -5758,7 +5758,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Hot Air Balloon! Floats gently with colorful basket!",
+        "speak": "Look! Here comes a Hot Air Balloon! Floats gently with colorful basket! Have you ever ridden in a Hot Air Balloon?",
         "fact": "Floats gently with colorful basket!"
       },
       {
@@ -5768,7 +5768,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Glider! Soars silently on wind currents!",
+        "speak": "Look! Here comes a Glider! Soars silently on wind currents! Can you make the sound of a Glider?",
         "fact": "Soars silently on wind currents!"
       },
       {
@@ -5778,7 +5778,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "zoom",
         "sfx": "plane",
-        "speak": "Jet! Super fast supersonic flyer!",
+        "speak": "Look! Here comes a Jet! Super fast supersonic flyer! Where would you travel in this Jet?",
         "fact": "Super fast supersonic flyer!"
       },
       {
@@ -5788,7 +5788,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8338EC",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Space Shuttle! Visits stars and space stations!",
+        "speak": "Look! Here comes a Space Shuttle! Visits stars and space stations! Have you ever ridden in a Space Shuttle?",
         "fact": "Visits stars and space stations!"
       },
       {
@@ -5798,7 +5798,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "zoom",
         "sfx": "splash",
-        "speak": "Speedboat! Zips fast across waves!",
+        "speak": "Look! Here comes a Speedboat! Zips fast across waves! Can you make the sound of a Speedboat?",
         "fact": "Zips fast across waves!"
       },
       {
@@ -5808,7 +5808,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Canoe! Paddle smoothly down a stream!",
+        "speak": "Look! Here comes a Canoe! Paddle smoothly down a stream! Where would you travel in this Canoe?",
         "fact": "Paddle smoothly down a stream!"
       },
       {
@@ -5818,7 +5818,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Kayak! Sleek river paddle boat!",
+        "speak": "Look! Here comes a Kayak! Sleek river paddle boat! Have you ever ridden in a Kayak?",
         "fact": "Sleek river paddle boat!"
       },
       {
@@ -5828,7 +5828,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "float",
         "sfx": "horn",
-        "speak": "Ferry! Carries people and cars over water!",
+        "speak": "Look! Here comes a Ferry! Carries people and cars over water! Can you make the sound of a Ferry?",
         "fact": "Carries people and cars over water!"
       },
       {
@@ -5838,7 +5838,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Yacht! Sleek sailing pleasure boat!",
+        "speak": "Look! Here comes a Yacht! Sleek sailing pleasure boat! Where would you travel in this Yacht?",
         "fact": "Sleek sailing pleasure boat!"
       },
       {
@@ -5848,7 +5848,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "zoom",
         "sfx": "boing",
-        "speak": "Skateboard! Roll and glide on four wheels!",
+        "speak": "Look! Here comes a Skateboard! Roll and glide on four wheels! Have you ever ridden in a Skateboard?",
         "fact": "Roll and glide on four wheels!"
       },
       {
@@ -5858,7 +5858,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "zoom",
         "sfx": "sparkle",
-        "speak": "Roller Skates! Spin and skate smoothly!",
+        "speak": "Look! Here comes a Roller Skates! Spin and skate smoothly! Can you make the sound of a Roller Skates?",
         "fact": "Spin and skate smoothly!"
       },
       {
@@ -5868,7 +5868,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "zoom",
         "sfx": "pop",
-        "speak": "Cart! Push along grocery aisles!",
+        "speak": "Look! Here comes a Cart! Push along grocery aisles! Where would you travel in this Cart?",
         "fact": "Push along grocery aisles!"
       },
       {
@@ -5878,7 +5878,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Wheelbarrow! Carries garden soil and plants!",
+        "speak": "Look! Here comes a Wheelbarrow! Carries garden soil and plants! Have you ever ridden in a Wheelbarrow?",
         "fact": "Carries garden soil and plants!"
       },
       {
@@ -5888,7 +5888,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Caravan! Cozy home on wheels for trips!",
+        "speak": "Look! Here comes a Caravan! Cozy home on wheels for trips! Can you make the sound of a Caravan?",
         "fact": "Cozy home on wheels for trips!"
       },
       {
@@ -5898,7 +5898,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2A9D8F",
         "motion": "bounce",
         "sfx": "horn",
-        "speak": "Camper! Adventure camping van!",
+        "speak": "Look! Here comes a Camper! Adventure camping van! Where would you travel in this Camper?",
         "fact": "Adventure camping van!"
       },
       {
@@ -5908,7 +5908,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "swing",
         "sfx": "bell",
-        "speak": "Cable Car! Glides up high mountain ropes!",
+        "speak": "Look! Here comes a Cable Car! Glides up high mountain ropes! Have you ever ridden in a Cable Car?",
         "fact": "Glides up high mountain ropes!"
       },
       {
@@ -5918,7 +5918,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "zoom",
         "sfx": "wind",
-        "speak": "Snowmobile! Zips fast over snowy hills!",
+        "speak": "Look! Here comes a Snowmobile! Zips fast over snowy hills! Can you make the sound of a Snowmobile?",
         "fact": "Zips fast over snowy hills!"
       },
       {
@@ -5928,7 +5928,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "zoom",
         "sfx": "wind",
-        "speak": "Sled! Slides down white snow slopes!",
+        "speak": "Look! Here comes a Sled! Slides down white snow slopes! Where would you travel in this Sled?",
         "fact": "Slides down white snow slopes!"
       },
       {
@@ -5938,7 +5938,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "bell",
-        "speak": "Rickshaw! Pedal cycle rickshaw ride!",
+        "speak": "Look! Here comes a Rickshaw! Pedal cycle rickshaw ride! Have you ever ridden in a Rickshaw?",
         "fact": "Pedal cycle rickshaw ride!"
       },
       {
@@ -5948,7 +5948,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "bounce",
         "sfx": "neigh",
-        "speak": "Tonga! Traditional horse-pulled cart!",
+        "speak": "Look! Here comes a Tonga! Traditional horse-pulled cart! Can you make the sound of a Tonga?",
         "fact": "Traditional horse-pulled cart!"
       }
     ],
@@ -5971,7 +5971,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Jumping! Jump up high to the sky!",
+        "speak": "Let's learn the action: Jumping! Jump up high to the sky! Can you try Jumping with me right now?",
         "fact": "Jump up high to the sky!"
       },
       {
@@ -5981,7 +5981,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "sparkle",
-        "speak": "Clapping! Clap clap clap your hands!",
+        "speak": "Let's learn the action: Clapping! Clap clap clap your hands! Do you enjoy Clapping when you play?",
         "fact": "Clap clap clap your hands!"
       },
       {
@@ -5991,7 +5991,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Sleeping! Shh! Close eyes and dream!",
+        "speak": "Let's learn the action: Sleeping! Shh! Close eyes and dream! Show me your happiest Sleeping move!",
         "fact": "Shh! Close eyes and dream!"
       },
       {
@@ -6001,7 +6001,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Eating! Chew yummy healthy food!",
+        "speak": "Let's learn the action: Eating! Chew yummy healthy food! Can you try Eating with me right now?",
         "fact": "Chew yummy healthy food!"
       },
       {
@@ -6011,7 +6011,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Drinking! Sip fresh cool water!",
+        "speak": "Let's learn the action: Drinking! Sip fresh cool water! Do you enjoy Drinking when you play?",
         "fact": "Sip fresh cool water!"
       },
       {
@@ -6021,7 +6021,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "zoom",
         "sfx": "boing",
-        "speak": "Running! Run fast on the playground!",
+        "speak": "Let's learn the action: Running! Run fast on the playground! Show me your happiest Running move!",
         "fact": "Run fast on the playground!"
       },
       {
@@ -6031,7 +6031,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Walking! Step step step forward!",
+        "speak": "Let's learn the action: Walking! Step step step forward! Can you try Walking with me right now?",
         "fact": "Step step step forward!"
       },
       {
@@ -6041,7 +6041,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "swing",
         "sfx": "drum",
-        "speak": "Dancing! Dance happily to the beat!",
+        "speak": "Let's learn the action: Dancing! Dance happily to the beat! Do you enjoy Dancing when you play?",
         "fact": "Dance happily to the beat!"
       },
       {
@@ -6051,7 +6051,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "bounce",
         "sfx": "piano",
-        "speak": "Singing! La la la! Sing a happy song!",
+        "speak": "Let's learn the action: Singing! La la la! Sing a happy song! Show me your happiest Singing move!",
         "fact": "La la la! Sing a happy song!"
       },
       {
@@ -6061,7 +6061,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Laughing! Ha ha ha! Big happy laugh!",
+        "speak": "Let's learn the action: Laughing! Ha ha ha! Big happy laugh! Can you try Laughing with me right now?",
         "fact": "Ha ha ha! Big happy laugh!"
       },
       {
@@ -6071,7 +6071,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Smiling! Show your bright shiny smile!",
+        "speak": "Let's learn the action: Smiling! Show your bright shiny smile! Do you enjoy Smiling when you play?",
         "fact": "Show your bright shiny smile!"
       },
       {
@@ -6081,7 +6081,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Crying! Gentle hugs dry tears!",
+        "speak": "Let's learn the action: Crying! Gentle hugs dry tears! Show me your happiest Crying move!",
         "fact": "Gentle hugs dry tears!"
       },
       {
@@ -6091,7 +6091,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Reading! Read colorful story books!",
+        "speak": "Let's learn the action: Reading! Read colorful story books! Can you try Reading with me right now?",
         "fact": "Read colorful story books!"
       },
       {
@@ -6101,7 +6101,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Writing! Write neat ABCs and words!",
+        "speak": "Let's learn the action: Writing! Write neat ABCs and words! Do you enjoy Writing when you play?",
         "fact": "Write neat ABCs and words!"
       },
       {
@@ -6111,7 +6111,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Drawing! Color and paint pretty art!",
+        "speak": "Let's learn the action: Drawing! Color and paint pretty art! Show me your happiest Drawing move!",
         "fact": "Color and paint pretty art!"
       },
       {
@@ -6121,7 +6121,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Painting! Brush bright colors on paper!",
+        "speak": "Let's learn the action: Painting! Brush bright colors on paper! Can you try Painting with me right now?",
         "fact": "Brush bright colors on paper!"
       },
       {
@@ -6131,7 +6131,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Swimming! Splash splash in the pool!",
+        "speak": "Let's learn the action: Swimming! Splash splash in the pool! Do you enjoy Swimming when you play?",
         "fact": "Splash splash in the pool!"
       },
       {
@@ -6141,7 +6141,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "flap",
         "sfx": "wind",
-        "speak": "Flying! Spread arms like a bird!",
+        "speak": "Let's learn the action: Flying! Spread arms like a bird! Show me your happiest Flying move!",
         "fact": "Spread arms like a bird!"
       },
       {
@@ -6151,7 +6151,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Climbing! Climb carefully up ladders!",
+        "speak": "Let's learn the action: Climbing! Climb carefully up ladders! Can you try Climbing with me right now?",
         "fact": "Climb carefully up ladders!"
       },
       {
@@ -6161,7 +6161,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "zoom",
         "sfx": "boing",
-        "speak": "Sliding! Wheee! Zoom down the slide!",
+        "speak": "Let's learn the action: Sliding! Wheee! Zoom down the slide! Do you enjoy Sliding when you play?",
         "fact": "Wheee! Zoom down the slide!"
       },
       {
@@ -6171,7 +6171,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Swinging! Swing high back and forth!",
+        "speak": "Let's learn the action: Swinging! Swing high back and forth! Show me your happiest Swinging move!",
         "fact": "Swing high back and forth!"
       },
       {
@@ -6181,7 +6181,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Kicking! Kick the football into goal!",
+        "speak": "Let's learn the action: Kicking! Kick the football into goal! Can you try Kicking with me right now?",
         "fact": "Kick the football into goal!"
       },
       {
@@ -6191,7 +6191,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "bounce",
         "sfx": "boing",
-        "speak": "Throwing! Toss the ball to your friend!",
+        "speak": "Let's learn the action: Throwing! Toss the ball to your friend! Do you enjoy Throwing when you play?",
         "fact": "Toss the ball to your friend!"
       },
       {
@@ -6201,7 +6201,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Catching! Catch with both hands!",
+        "speak": "Let's learn the action: Catching! Catch with both hands! Show me your happiest Catching move!",
         "fact": "Catch with both hands!"
       },
       {
@@ -6211,7 +6211,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Bouncing! Boing boing like a bouncy ball!",
+        "speak": "Let's learn the action: Bouncing! Boing boing like a bouncy ball! Can you try Bouncing with me right now?",
         "fact": "Boing boing like a bouncy ball!"
       },
       {
@@ -6221,7 +6221,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "spin",
         "sfx": "wind",
-        "speak": "Spinning! Twirl gently round and round!",
+        "speak": "Let's learn the action: Spinning! Twirl gently round and round! Do you enjoy Spinning when you play?",
         "fact": "Twirl gently round and round!"
       },
       {
@@ -6231,7 +6231,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Stretching! Reach tall up to the clouds!",
+        "speak": "Let's learn the action: Stretching! Reach tall up to the clouds! Show me your happiest Stretching move!",
         "fact": "Reach tall up to the clouds!"
       },
       {
@@ -6241,7 +6241,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Bending! Bend down and touch your toes!",
+        "speak": "Let's learn the action: Bending! Bend down and touch your toes! Can you try Bending with me right now?",
         "fact": "Bend down and touch your toes!"
       },
       {
@@ -6251,7 +6251,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Waving! Wave hello to everyone!",
+        "speak": "Let's learn the action: Waving! Wave hello to everyone! Do you enjoy Waving when you play?",
         "fact": "Wave hello to everyone!"
       },
       {
@@ -6261,7 +6261,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Hugging! Warm big friendly hug!",
+        "speak": "Let's learn the action: Hugging! Warm big friendly hug! Show me your happiest Hugging move!",
         "fact": "Warm big friendly hug!"
       },
       {
@@ -6271,7 +6271,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF006E",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Kissing! Sweet flying kiss!",
+        "speak": "Let's learn the action: Kissing! Sweet flying kiss! Can you try Kissing with me right now?",
         "fact": "Sweet flying kiss!"
       },
       {
@@ -6281,7 +6281,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Winking! Blink one cheerful eye!",
+        "speak": "Let's learn the action: Winking! Blink one cheerful eye! Do you enjoy Winking when you play?",
         "fact": "Blink one cheerful eye!"
       },
       {
@@ -6291,7 +6291,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Blinking! Blink blink both eyes!",
+        "speak": "Let's learn the action: Blinking! Blink blink both eyes! Show me your happiest Blinking move!",
         "fact": "Blink blink both eyes!"
       },
       {
@@ -6301,7 +6301,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F77F00",
         "motion": "wiggle",
         "sfx": "bell",
-        "speak": "Listening! Listen carefully to sounds!",
+        "speak": "Let's learn the action: Listening! Listen carefully to sounds! Can you try Listening with me right now?",
         "fact": "Listen carefully to sounds!"
       },
       {
@@ -6311,7 +6311,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Looking! Look around and explore!",
+        "speak": "Let's learn the action: Looking! Look around and explore! Do you enjoy Looking when you play?",
         "fact": "Look around and explore!"
       },
       {
@@ -6321,7 +6321,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Smelling! Smell a sweet garden flower!",
+        "speak": "Let's learn the action: Smelling! Smell a sweet garden flower! Show me your happiest Smelling move!",
         "fact": "Smell a sweet garden flower!"
       },
       {
@@ -6331,7 +6331,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Tasting! Yum! Taste sweet ice cream!",
+        "speak": "Let's learn the action: Tasting! Yum! Taste sweet ice cream! Can you try Tasting with me right now?",
         "fact": "Yum! Taste sweet ice cream!"
       },
       {
@@ -6341,7 +6341,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Touching! Feel soft fur and smooth wood!",
+        "speak": "Let's learn the action: Touching! Feel soft fur and smooth wood! Do you enjoy Touching when you play?",
         "fact": "Feel soft fur and smooth wood!"
       },
       {
@@ -6351,7 +6351,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Cooking! Stir yummy soup in a pot!",
+        "speak": "Let's learn the action: Cooking! Stir yummy soup in a pot! Show me your happiest Cooking move!",
         "fact": "Stir yummy soup in a pot!"
       },
       {
@@ -6361,7 +6361,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "bell",
-        "speak": "Baking! Bake sweet cupcakes!",
+        "speak": "Let's learn the action: Baking! Bake sweet cupcakes! Can you try Baking with me right now?",
         "fact": "Bake sweet cupcakes!"
       },
       {
@@ -6371,7 +6371,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Cleaning! Sweep and keep toys tidy!",
+        "speak": "Let's learn the action: Cleaning! Sweep and keep toys tidy! Do you enjoy Cleaning when you play?",
         "fact": "Sweep and keep toys tidy!"
       },
       {
@@ -6381,7 +6381,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Washing! Wash hands with bubbly soap!",
+        "speak": "Let's learn the action: Washing! Wash hands with bubbly soap! Show me your happiest Washing move!",
         "fact": "Wash hands with bubbly soap!"
       },
       {
@@ -6391,7 +6391,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Brushing! Brush teeth morning and night!",
+        "speak": "Let's learn the action: Brushing! Brush teeth morning and night! Can you try Brushing with me right now?",
         "fact": "Brush teeth morning and night!"
       },
       {
@@ -6401,7 +6401,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Combing! Comb hair neat and shiny!",
+        "speak": "Let's learn the action: Combing! Comb hair neat and shiny! Do you enjoy Combing when you play?",
         "fact": "Comb hair neat and shiny!"
       },
       {
@@ -6411,7 +6411,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Sitting! Sit neatly on your chair!",
+        "speak": "Let's learn the action: Sitting! Sit neatly on your chair! Show me your happiest Sitting move!",
         "fact": "Sit neatly on your chair!"
       },
       {
@@ -6421,7 +6421,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Standing! Stand straight and tall!",
+        "speak": "Let's learn the action: Standing! Stand straight and tall! Can you try Standing with me right now?",
         "fact": "Stand straight and tall!"
       },
       {
@@ -6431,7 +6431,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "drum",
-        "speak": "Marching! Left, right, left! March in line!",
+        "speak": "Let's learn the action: Marching! Left, right, left! March in line! Do you enjoy Marching when you play?",
         "fact": "Left, right, left! March in line!"
       },
       {
@@ -6441,7 +6441,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "jump",
         "sfx": "frog",
-        "speak": "Hopping! Hop on one foot like a frog!",
+        "speak": "Let's learn the action: Hopping! Hop on one foot like a frog! Show me your happiest Hopping move!",
         "fact": "Hop on one foot like a frog!"
       },
       {
@@ -6451,7 +6451,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Skipping! Jump over the spinning rope!",
+        "speak": "Let's learn the action: Skipping! Jump over the spinning rope! Can you try Skipping with me right now?",
         "fact": "Jump over the spinning rope!"
       },
       {
@@ -6461,7 +6461,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "jump",
         "sfx": "sparkle",
-        "speak": "Cheering! Hooray! Shout and celebrate!",
+        "speak": "Let's learn the action: Cheering! Hooray! Shout and celebrate! Do you enjoy Cheering when you play?",
         "fact": "Hooray! Shout and celebrate!"
       }
     ],
@@ -6484,7 +6484,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "tabla",
-        "speak": "Tabla! Dha dhin dhin dha! Classical Indian drums!",
+        "speak": "Listen to the Tabla! Dha dhin dhin dha! Classical Indian drums! Do you like the musical sound of the Tabla?",
         "fact": "Dha dhin dhin dha! Classical Indian drums!"
       },
       {
@@ -6494,7 +6494,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Guitar! Strum strum! Six musical strings!",
+        "speak": "Listen to the Guitar! Strum strum! Six musical strings! Can you pretend to play the Guitar with your hands?",
         "fact": "Strum strum! Six musical strings!"
       },
       {
@@ -6504,7 +6504,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "bounce",
         "sfx": "piano",
-        "speak": "Piano! Press black and white keys!",
+        "speak": "Listen to the Piano! Press black and white keys! Should we dance to the Piano?",
         "fact": "Press black and white keys!"
       },
       {
@@ -6514,7 +6514,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "jump",
         "sfx": "drum",
-        "speak": "Drum! Boom boom! Keeps the rhythm!",
+        "speak": "Listen to the Drum! Boom boom! Keeps the rhythm! Do you like the musical sound of the Drum?",
         "fact": "Boom boom! Keeps the rhythm!"
       },
       {
@@ -6524,7 +6524,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "flute",
-        "speak": "Flute! Sweet bamboo bansuri melody!",
+        "speak": "Listen to the Flute! Sweet bamboo bansuri melody! Can you pretend to play the Flute with your hands?",
         "fact": "Sweet bamboo bansuri melody!"
       },
       {
@@ -6534,7 +6534,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Violin! Bow plays sweet singing strings!",
+        "speak": "Listen to the Violin! Bow plays sweet singing strings! Should we dance to the Violin?",
         "fact": "Bow plays sweet singing strings!"
       },
       {
@@ -6544,7 +6544,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "trumpet",
-        "speak": "Trumpet! Ta-da! Shiny brass horn!",
+        "speak": "Listen to the Trumpet! Ta-da! Shiny brass horn! Do you like the musical sound of the Trumpet?",
         "fact": "Ta-da! Shiny brass horn!"
       },
       {
@@ -6554,7 +6554,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "swing",
         "sfx": "trumpet",
-        "speak": "Saxophone! Smooth jazzy curved horn!",
+        "speak": "Listen to the Saxophone! Smooth jazzy curved horn! Can you pretend to play the Saxophone with your hands?",
         "fact": "Smooth jazzy curved horn!"
       },
       {
@@ -6564,7 +6564,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "bounce",
         "sfx": "piano",
-        "speak": "Harmonium! Pump and play sweet Indian notes!",
+        "speak": "Listen to the Harmonium! Pump and play sweet Indian notes! Should we dance to the Harmonium?",
         "fact": "Pump and play sweet Indian notes!"
       },
       {
@@ -6574,7 +6574,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Sitar! Rich shimmering classical strings!",
+        "speak": "Listen to the Sitar! Rich shimmering classical strings! Do you like the musical sound of the Sitar?",
         "fact": "Rich shimmering classical strings!"
       },
       {
@@ -6584,7 +6584,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "bell",
-        "speak": "Tambourine! Jingle jingle shake in your hand!",
+        "speak": "Listen to the Tambourine! Jingle jingle shake in your hand! Can you pretend to play the Tambourine with your hands?",
         "fact": "Jingle jingle shake in your hand!"
       },
       {
@@ -6594,7 +6594,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "wiggle",
         "sfx": "bell",
-        "speak": "Maracas! Cha cha cha! Shake colorful shakers!",
+        "speak": "Listen to the Maracas! Cha cha cha! Shake colorful shakers! Should we dance to the Maracas?",
         "fact": "Cha cha cha! Shake colorful shakers!"
       },
       {
@@ -6604,7 +6604,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "bounce",
         "sfx": "piano",
-        "speak": "Xylophone! Ding dong! Rainbow wooden bars!",
+        "speak": "Listen to the Xylophone! Ding dong! Rainbow wooden bars! Do you like the musical sound of the Xylophone?",
         "fact": "Ding dong! Rainbow wooden bars!"
       },
       {
@@ -6614,7 +6614,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "swing",
         "sfx": "bell",
-        "speak": "Bell! Ting-a-ling! Clear ringing chime!",
+        "speak": "Listen to the Bell! Ting-a-ling! Clear ringing chime! Can you pretend to play the Bell with your hands?",
         "fact": "Ting-a-ling! Clear ringing chime!"
       },
       {
@@ -6624,7 +6624,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "jump",
         "sfx": "bell",
-        "speak": "Cymbals! Crash! Two shiny metal plates!",
+        "speak": "Listen to the Cymbals! Crash! Two shiny metal plates! Should we dance to the Cymbals?",
         "fact": "Crash! Two shiny metal plates!"
       },
       {
@@ -6634,7 +6634,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "float",
         "sfx": "guitar",
-        "speak": "Harp! Pluck gentle angel strings!",
+        "speak": "Listen to the Harp! Pluck gentle angel strings! Do you like the musical sound of the Harp?",
         "fact": "Pluck gentle angel strings!"
       },
       {
@@ -6644,7 +6644,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "piano",
-        "speak": "Accordion! Squeeze in and out to play!",
+        "speak": "Listen to the Accordion! Squeeze in and out to play! Can you pretend to play the Accordion with your hands?",
         "fact": "Squeeze in and out to play!"
       },
       {
@@ -6654,7 +6654,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Banjo! Happy twangy round strings!",
+        "speak": "Listen to the Banjo! Happy twangy round strings! Should we dance to the Banjo?",
         "fact": "Happy twangy round strings!"
       },
       {
@@ -6664,7 +6664,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "guitar",
-        "speak": "Ukulele! Cute mini four-string guitar!",
+        "speak": "Listen to the Ukulele! Cute mini four-string guitar! Do you like the musical sound of the Ukulele?",
         "fact": "Cute mini four-string guitar!"
       },
       {
@@ -6674,7 +6674,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "pulse",
         "sfx": "piano",
-        "speak": "Keyboard! Electronic music keys!",
+        "speak": "Listen to the Keyboard! Electronic music keys! Can you pretend to play the Keyboard with your hands?",
         "fact": "Electronic music keys!"
       },
       {
@@ -6684,7 +6684,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "swing",
         "sfx": "flute",
-        "speak": "Clarinet! Smooth woodwind pipe!",
+        "speak": "Listen to the Clarinet! Smooth woodwind pipe! Should we dance to the Clarinet?",
         "fact": "Smooth woodwind pipe!"
       },
       {
@@ -6694,7 +6694,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "swing",
         "sfx": "flute",
-        "speak": "Oboe! Sweet double-reed pipe!",
+        "speak": "Listen to the Oboe! Sweet double-reed pipe! Do you like the musical sound of the Oboe?",
         "fact": "Sweet double-reed pipe!"
       },
       {
@@ -6704,7 +6704,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "horn",
-        "speak": "Tuba! Deep big low brass horn!",
+        "speak": "Listen to the Tuba! Deep big low brass horn! Can you pretend to play the Tuba with your hands?",
         "fact": "Deep big low brass horn!"
       },
       {
@@ -6714,7 +6714,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "swing",
         "sfx": "horn",
-        "speak": "Trombone! Sliding brass horn!",
+        "speak": "Listen to the Trombone! Sliding brass horn! Should we dance to the Trombone?",
         "fact": "Sliding brass horn!"
       },
       {
@@ -6724,7 +6724,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "spin",
         "sfx": "trumpet",
-        "speak": "French Horn! Coiled golden brass horn!",
+        "speak": "Listen to the French Horn! Coiled golden brass horn! Do you like the musical sound of the French Horn?",
         "fact": "Coiled golden brass horn!"
       },
       {
@@ -6734,7 +6734,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8D5524",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Cello! Big warm singing string instrument!",
+        "speak": "Listen to the Cello! Big warm singing string instrument! Can you pretend to play the Cello with your hands?",
         "fact": "Big warm singing string instrument!"
       },
       {
@@ -6744,7 +6744,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "pulse",
         "sfx": "drum",
-        "speak": "Double Bass! Giant deep string instrument!",
+        "speak": "Listen to the Double Bass! Giant deep string instrument! Should we dance to the Double Bass?",
         "fact": "Giant deep string instrument!"
       },
       {
@@ -6754,7 +6754,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "wiggle",
         "sfx": "guitar",
-        "speak": "Mandolin! Little pear-shaped string instrument!",
+        "speak": "Listen to the Mandolin! Little pear-shaped string instrument! Do you like the musical sound of the Mandolin?",
         "fact": "Little pear-shaped string instrument!"
       },
       {
@@ -6764,7 +6764,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Veena! Ancient Indian goddess instrument!",
+        "speak": "Listen to the Veena! Ancient Indian goddess instrument! Can you pretend to play the Veena with your hands?",
         "fact": "Ancient Indian goddess instrument!"
       },
       {
@@ -6774,7 +6774,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "guitar",
-        "speak": "Sarangi! Expressive bowed Indian strings!",
+        "speak": "Listen to the Sarangi! Expressive bowed Indian strings! Should we dance to the Sarangi?",
         "fact": "Expressive bowed Indian strings!"
       },
       {
@@ -6784,7 +6784,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "tabla",
-        "speak": "Dholak! Festive two-sided folk drum!",
+        "speak": "Listen to the Dholak! Festive two-sided folk drum! Do you like the musical sound of the Dholak?",
         "fact": "Festive two-sided folk drum!"
       },
       {
@@ -6794,7 +6794,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "jump",
         "sfx": "drum",
-        "speak": "Dhol! Loud joyful festival drum!",
+        "speak": "Listen to the Dhol! Loud joyful festival drum! Can you pretend to play the Dhol with your hands?",
         "fact": "Loud joyful festival drum!"
       },
       {
@@ -6804,7 +6804,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "bounce",
         "sfx": "tabla",
-        "speak": "Mridangam! South Indian classical drum!",
+        "speak": "Listen to the Mridangam! South Indian classical drum! Should we dance to the Mridangam?",
         "fact": "South Indian classical drum!"
       },
       {
@@ -6814,7 +6814,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "tabla",
-        "speak": "Damru! Little spin-shake hand drum!",
+        "speak": "Listen to the Damru! Little spin-shake hand drum! Do you like the musical sound of the Damru?",
         "fact": "Little spin-shake hand drum!"
       },
       {
@@ -6824,7 +6824,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "flute",
-        "speak": "Shehnai! Joyful Indian wedding pipe!",
+        "speak": "Listen to the Shehnai! Joyful Indian wedding pipe! Can you pretend to play the Shehnai with your hands?",
         "fact": "Joyful Indian wedding pipe!"
       },
       {
@@ -6834,7 +6834,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "wiggle",
         "sfx": "piano",
-        "speak": "Santoor! Hammered shimmering strings!",
+        "speak": "Listen to the Santoor! Hammered shimmering strings! Should we dance to the Santoor?",
         "fact": "Hammered shimmering strings!"
       },
       {
@@ -6844,7 +6844,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "bounce",
         "sfx": "tabla",
-        "speak": "Bongo! Twin small hand drums!",
+        "speak": "Listen to the Bongo! Twin small hand drums! Do you like the musical sound of the Bongo?",
         "fact": "Twin small hand drums!"
       },
       {
@@ -6854,7 +6854,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "bounce",
         "sfx": "drum",
-        "speak": "Conga! Tall rhythmic hand drum!",
+        "speak": "Listen to the Conga! Tall rhythmic hand drum! Can you pretend to play the Conga with your hands?",
         "fact": "Tall rhythmic hand drum!"
       },
       {
@@ -6864,7 +6864,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "swing",
         "sfx": "bell",
-        "speak": "Triangle! Ting! Three-sided metal chime!",
+        "speak": "Listen to the Triangle! Ting! Three-sided metal chime! Should we dance to the Triangle?",
         "fact": "Ting! Three-sided metal chime!"
       },
       {
@@ -6874,7 +6874,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Gong! Deep echoing golden disc!",
+        "speak": "Listen to the Gong! Deep echoing golden disc! Do you like the musical sound of the Gong?",
         "fact": "Deep echoing golden disc!"
       },
       {
@@ -6884,7 +6884,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "bell",
-        "speak": "Chimes! Sparkling hanging wind bells!",
+        "speak": "Listen to the Chimes! Sparkling hanging wind bells! Can you pretend to play the Chimes with your hands?",
         "fact": "Sparkling hanging wind bells!"
       },
       {
@@ -6894,7 +6894,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "bounce",
         "sfx": "flute",
-        "speak": "Bagpipes! Scottish puffing music pipes!",
+        "speak": "Listen to the Bagpipes! Scottish puffing music pipes! Should we dance to the Bagpipes?",
         "fact": "Scottish puffing music pipes!"
       },
       {
@@ -6904,7 +6904,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "flute",
-        "speak": "Harmonica! Pocket mouth organ!",
+        "speak": "Listen to the Harmonica! Pocket mouth organ! Do you like the musical sound of the Harmonica?",
         "fact": "Pocket mouth organ!"
       },
       {
@@ -6914,7 +6914,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "swing",
         "sfx": "flute",
-        "speak": "Recorder! Easy school wind flute!",
+        "speak": "Listen to the Recorder! Easy school wind flute! Can you pretend to play the Recorder with your hands?",
         "fact": "Easy school wind flute!"
       },
       {
@@ -6924,7 +6924,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "buzz",
         "sfx": "buzz",
-        "speak": "Kazoo! Hum a funny buzzing tune!",
+        "speak": "Listen to the Kazoo! Hum a funny buzzing tune! Should we dance to the Kazoo?",
         "fact": "Hum a funny buzzing tune!"
       },
       {
@@ -6934,7 +6934,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Castanets! Click clack wooden clappers!",
+        "speak": "Listen to the Castanets! Click clack wooden clappers! Do you like the musical sound of the Castanets?",
         "fact": "Click clack wooden clappers!"
       },
       {
@@ -6944,7 +6944,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "chirp",
-        "speak": "Whistle! Tweet! Referee sports whistle!",
+        "speak": "Listen to the Whistle! Tweet! Referee sports whistle! Can you pretend to play the Whistle with your hands?",
         "fact": "Tweet! Referee sports whistle!"
       },
       {
@@ -6954,7 +6954,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#6F4E37",
         "motion": "swing",
         "sfx": "clock",
-        "speak": "Metronome! Tick tock! Keeps steady tempo!",
+        "speak": "Listen to the Metronome! Tick tock! Keeps steady tempo! Should we dance to the Metronome?",
         "fact": "Tick tock! Keeps steady tempo!"
       },
       {
@@ -6964,7 +6964,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Microphone! Amplifies your singing voice!",
+        "speak": "Listen to the Microphone! Amplifies your singing voice! Do you like the musical sound of the Microphone?",
         "fact": "Amplifies your singing voice!"
       },
       {
@@ -6974,7 +6974,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "spin",
         "sfx": "piano",
-        "speak": "Gramophone! Classic spinning music horn!",
+        "speak": "Listen to the Gramophone! Classic spinning music horn! Can you pretend to play the Gramophone with your hands?",
         "fact": "Classic spinning music horn!"
       }
     ],
@@ -6997,7 +6997,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "rain",
-        "speak": "Rain! Pitter patter rain drops!",
+        "speak": "Look at nature's wonder: Rain! Pitter patter rain drops! Have you ever seen Rain outside your window?",
         "fact": "Pitter patter rain drops!"
       },
       {
@@ -7007,7 +7007,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "wiggle",
         "sfx": "thunder",
-        "speak": "Thunder! Boom rumble in storm clouds!",
+        "speak": "Look at nature's wonder: Thunder! Boom rumble in storm clouds! How does Thunder make you feel?",
         "fact": "Boom rumble in storm clouds!"
       },
       {
@@ -7017,7 +7017,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Wind! Whoosh! Cool blowing breeze!",
+        "speak": "Look at nature's wonder: Wind! Whoosh! Cool blowing breeze! Isn't Wind magical in nature?",
         "fact": "Whoosh! Cool blowing breeze!"
       },
       {
@@ -7027,7 +7027,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Ocean Waves! Splash! Rolling blue sea waves!",
+        "speak": "Look at nature's wonder: Ocean Waves! Splash! Rolling blue sea waves! Have you ever seen Ocean Waves outside your window?",
         "fact": "Splash! Rolling blue sea waves!"
       },
       {
@@ -7037,7 +7037,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "spin",
         "sfx": "sparkle",
-        "speak": "Sunshine! Bright warm sunny day!",
+        "speak": "Look at nature's wonder: Sunshine! Bright warm sunny day! How does Sunshine make you feel?",
         "fact": "Bright warm sunny day!"
       },
       {
@@ -7047,7 +7047,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Rainbow! Seven bright colors in the sky!",
+        "speak": "Look at nature's wonder: Rainbow! Seven bright colors in the sky! Isn't Rainbow magical in nature?",
         "fact": "Seven bright colors in the sky!"
       },
       {
@@ -7057,7 +7057,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Cloud! Soft white cotton clouds!",
+        "speak": "Look at nature's wonder: Cloud! Soft white cotton clouds! Have you ever seen Cloud outside your window?",
         "fact": "Soft white cotton clouds!"
       },
       {
@@ -7067,7 +7067,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "pulse",
         "sfx": "thunder",
-        "speak": "Lightning! Bright zigzag flash in sky!",
+        "speak": "Look at nature's wonder: Lightning! Bright zigzag flash in sky! How does Lightning make you feel?",
         "fact": "Bright zigzag flash in sky!"
       },
       {
@@ -7077,7 +7077,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Snow! Soft chilly white snowflakes!",
+        "speak": "Look at nature's wonder: Snow! Soft chilly white snowflakes! Isn't Snow magical in nature?",
         "fact": "Soft chilly white snowflakes!"
       },
       {
@@ -7087,7 +7087,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFFFFF",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Snowman! Frosty carrot-nose friend!",
+        "speak": "Look at nature's wonder: Snowman! Frosty carrot-nose friend! Have you ever seen Snowman outside your window?",
         "fact": "Frosty carrot-nose friend!"
       },
       {
@@ -7097,7 +7097,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Hail! Tiny bouncing ice balls!",
+        "speak": "Look at nature's wonder: Hail! Tiny bouncing ice balls! How does Hail make you feel?",
         "fact": "Tiny bouncing ice balls!"
       },
       {
@@ -7107,7 +7107,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Fog! Misty cloud blanket near ground!",
+        "speak": "Look at nature's wonder: Fog! Misty cloud blanket near ground! Isn't Fog magical in nature?",
         "fact": "Misty cloud blanket near ground!"
       },
       {
@@ -7117,7 +7117,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Mist! Light cool morning haze!",
+        "speak": "Look at nature's wonder: Mist! Light cool morning haze! Have you ever seen Mist outside your window?",
         "fact": "Light cool morning haze!"
       },
       {
@@ -7127,7 +7127,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "wiggle",
         "sfx": "thunder",
-        "speak": "Storm! Wind, rain, and thunder together!",
+        "speak": "Look at nature's wonder: Storm! Wind, rain, and thunder together! How does Storm make you feel?",
         "fact": "Wind, rain, and thunder together!"
       },
       {
@@ -7137,7 +7137,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "spin",
         "sfx": "wind",
-        "speak": "Tornado! Fast spinning funnel wind!",
+        "speak": "Look at nature's wonder: Tornado! Fast spinning funnel wind! Isn't Tornado magical in nature?",
         "fact": "Fast spinning funnel wind!"
       },
       {
@@ -7147,7 +7147,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "spin",
         "sfx": "wind",
-        "speak": "Cyclone! Giant swirling sea storm!",
+        "speak": "Look at nature's wonder: Cyclone! Giant swirling sea storm! Have you ever seen Cyclone outside your window?",
         "fact": "Giant swirling sea storm!"
       },
       {
@@ -7157,7 +7157,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Breeze! Gentle cooling leaf wind!",
+        "speak": "Look at nature's wonder: Breeze! Gentle cooling leaf wind! How does Breeze make you feel?",
         "fact": "Gentle cooling leaf wind!"
       },
       {
@@ -7167,7 +7167,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "splash",
-        "speak": "Dew! Tiny morning drops on grass!",
+        "speak": "Look at nature's wonder: Dew! Tiny morning drops on grass! Isn't Dew magical in nature?",
         "fact": "Tiny morning drops on grass!"
       },
       {
@@ -7177,7 +7177,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E0F2FE",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Frost! Sparkling icy morning coat!",
+        "speak": "Look at nature's wonder: Frost! Sparkling icy morning coat! Have you ever seen Frost outside your window?",
         "fact": "Sparkling icy morning coat!"
       },
       {
@@ -7187,7 +7187,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "sparkle",
-        "speak": "Icicle! Hanging pointy ice crystal!",
+        "speak": "Look at nature's wonder: Icicle! Hanging pointy ice crystal! How does Icicle make you feel?",
         "fact": "Hanging pointy ice crystal!"
       },
       {
@@ -7197,7 +7197,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Sunrise! Golden morning sun wakes up!",
+        "speak": "Look at nature's wonder: Sunrise! Golden morning sun wakes up! Isn't Sunrise magical in nature?",
         "fact": "Golden morning sun wakes up!"
       },
       {
@@ -7207,7 +7207,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Sunset! Orange pink evening sky!",
+        "speak": "Look at nature's wonder: Sunset! Orange pink evening sky! Have you ever seen Sunset outside your window?",
         "fact": "Orange pink evening sky!"
       },
       {
@@ -7217,7 +7217,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Moonlight! Soft glowing full moon night!",
+        "speak": "Look at nature's wonder: Moonlight! Soft glowing full moon night! How does Moonlight make you feel?",
         "fact": "Soft glowing full moon night!"
       },
       {
@@ -7227,7 +7227,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3F37C9",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Starry Sky! Twinkling stars at night!",
+        "speak": "Look at nature's wonder: Starry Sky! Twinkling stars at night! Isn't Starry Sky magical in nature?",
         "fact": "Twinkling stars at night!"
       },
       {
@@ -7237,7 +7237,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "spin",
         "sfx": "sparkle",
-        "speak": "Eclipse! Sun and moon play hide-and-seek!",
+        "speak": "Look at nature's wonder: Eclipse! Sun and moon play hide-and-seek! Have you ever seen Eclipse outside your window?",
         "fact": "Sun and moon play hide-and-seek!"
       },
       {
@@ -7247,7 +7247,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "zoom",
         "sfx": "sparkle",
-        "speak": "Meteor! Shooting star across night sky!",
+        "speak": "Look at nature's wonder: Meteor! Shooting star across night sky! How does Meteor make you feel?",
         "fact": "Shooting star across night sky!"
       },
       {
@@ -7257,7 +7257,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Waterfall! Water tumbling down tall rocks!",
+        "speak": "Look at nature's wonder: Waterfall! Water tumbling down tall rocks! Isn't Waterfall magical in nature?",
         "fact": "Water tumbling down tall rocks!"
       },
       {
@@ -7267,7 +7267,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "River! Flowing fresh water stream!",
+        "speak": "Look at nature's wonder: River! Flowing fresh water stream! Have you ever seen River outside your window?",
         "fact": "Flowing fresh water stream!"
       },
       {
@@ -7277,7 +7277,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2EC4B6",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Lake! Calm blue water surrounded by land!",
+        "speak": "Look at nature's wonder: Lake! Calm blue water surrounded by land! How does Lake make you feel?",
         "fact": "Calm blue water surrounded by land!"
       },
       {
@@ -7287,7 +7287,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "frog",
-        "speak": "Pond! Little home for frogs and lilies!",
+        "speak": "Look at nature's wonder: Pond! Little home for frogs and lilies! Isn't Pond magical in nature?",
         "fact": "Little home for frogs and lilies!"
       },
       {
@@ -7297,7 +7297,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Mountain! Tall rocky peak touching clouds!",
+        "speak": "Look at nature's wonder: Mountain! Tall rocky peak touching clouds! Have you ever seen Mountain outside your window?",
         "fact": "Tall rocky peak touching clouds!"
       },
       {
@@ -7307,7 +7307,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "bounce",
         "sfx": "wind",
-        "speak": "Hill! Green grassy little mountain!",
+        "speak": "Look at nature's wonder: Hill! Green grassy little mountain! How does Hill make you feel?",
         "fact": "Green grassy little mountain!"
       },
       {
@@ -7317,7 +7317,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#52B788",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Valley! Green land between two hills!",
+        "speak": "Look at nature's wonder: Valley! Green land between two hills! Isn't Valley magical in nature?",
         "fact": "Green land between two hills!"
       },
       {
@@ -7327,7 +7327,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "jump",
         "sfx": "thunder",
-        "speak": "Volcano! Fiery mountain with warm lava!",
+        "speak": "Look at nature's wonder: Volcano! Fiery mountain with warm lava! Have you ever seen Volcano outside your window?",
         "fact": "Fiery mountain with warm lava!"
       },
       {
@@ -7337,7 +7337,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "splash",
-        "speak": "Island! Sunny land surrounded by ocean!",
+        "speak": "Look at nature's wonder: Island! Sunny land surrounded by ocean! How does Island make you feel?",
         "fact": "Sunny land surrounded by ocean!"
       },
       {
@@ -7347,7 +7347,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Beach! Golden sand meets sea waves!",
+        "speak": "Look at nature's wonder: Beach! Golden sand meets sea waves! Isn't Beach magical in nature?",
         "fact": "Golden sand meets sea waves!"
       },
       {
@@ -7357,7 +7357,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F4A261",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Desert! Warm sunny sand dunes!",
+        "speak": "Look at nature's wonder: Desert! Warm sunny sand dunes! Have you ever seen Desert outside your window?",
         "fact": "Warm sunny sand dunes!"
       },
       {
@@ -7367,7 +7367,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#2D6A4F",
         "motion": "swing",
         "sfx": "chirp",
-        "speak": "Forest! Many tall trees and animals!",
+        "speak": "Look at nature's wonder: Forest! Many tall trees and animals! How does Forest make you feel?",
         "fact": "Many tall trees and animals!"
       },
       {
@@ -7377,7 +7377,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#38B000",
         "motion": "wiggle",
         "sfx": "roar",
-        "speak": "Jungle! Lush wild tropical woods!",
+        "speak": "Look at nature's wonder: Jungle! Lush wild tropical woods! Isn't Jungle magical in nature?",
         "fact": "Lush wild tropical woods!"
       },
       {
@@ -7387,7 +7387,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#80ED99",
         "motion": "swing",
         "sfx": "buzz",
-        "speak": "Meadow! Open green field with flowers!",
+        "speak": "Look at nature's wonder: Meadow! Open green field with flowers! Have you ever seen Meadow outside your window?",
         "fact": "Open green field with flowers!"
       },
       {
@@ -7397,7 +7397,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "float",
         "sfx": "wind",
-        "speak": "Glacier! Giant slow-moving river of ice!",
+        "speak": "Look at nature's wonder: Glacier! Giant slow-moving river of ice! How does Glacier make you feel?",
         "fact": "Giant slow-moving river of ice!"
       },
       {
@@ -7407,7 +7407,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "jump",
         "sfx": "splash",
-        "speak": "Geyser! Hot water spraying high up!",
+        "speak": "Look at nature's wonder: Geyser! Hot water spraying high up! Isn't Geyser magical in nature?",
         "fact": "Hot water spraying high up!"
       },
       {
@@ -7417,7 +7417,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Flood! Lots of overflowing rain water!",
+        "speak": "Look at nature's wonder: Flood! Lots of overflowing rain water! Have you ever seen Flood outside your window?",
         "fact": "Lots of overflowing rain water!"
       },
       {
@@ -7427,7 +7427,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Drought! Very dry sunny weather!",
+        "speak": "Look at nature's wonder: Drought! Very dry sunny weather! How does Drought make you feel?",
         "fact": "Very dry sunny weather!"
       },
       {
@@ -7437,7 +7437,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "chirp",
-        "speak": "Spring! Flowers bloom and birds sing!",
+        "speak": "Look at nature's wonder: Spring! Flowers bloom and birds sing! Isn't Spring magical in nature?",
         "fact": "Flowers bloom and birds sing!"
       },
       {
@@ -7447,7 +7447,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Summer! Sunny warm mango & ice cream time!",
+        "speak": "Look at nature's wonder: Summer! Sunny warm mango & ice cream time! Have you ever seen Summer outside your window?",
         "fact": "Sunny warm mango & ice cream time!"
       },
       {
@@ -7457,7 +7457,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "bounce",
         "sfx": "rain",
-        "speak": "Monsoon! Happy rainy paper-boat season!",
+        "speak": "Look at nature's wonder: Monsoon! Happy rainy paper-boat season! How does Monsoon make you feel?",
         "fact": "Happy rainy paper-boat season!"
       },
       {
@@ -7467,7 +7467,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Autumn! Golden leaves gently fall down!",
+        "speak": "Look at nature's wonder: Autumn! Golden leaves gently fall down! Isn't Autumn magical in nature?",
         "fact": "Golden leaves gently fall down!"
       },
       {
@@ -7477,7 +7477,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Winter! Cozy sweaters and hot soup time!",
+        "speak": "Look at nature's wonder: Winter! Cozy sweaters and hot soup time! Have you ever seen Winter outside your window?",
         "fact": "Cozy sweaters and hot soup time!"
       },
       {
@@ -7487,7 +7487,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "float",
         "sfx": "sparkle",
-        "speak": "Aurora! Dancing green lights in polar sky!",
+        "speak": "Look at nature's wonder: Aurora! Dancing green lights in polar sky! How does Aurora make you feel?",
         "fact": "Dancing green lights in polar sky!"
       }
     ],
@@ -7510,7 +7510,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "clock",
-        "speak": "Clock! Tick tock! Wakes us up on time!",
+        "speak": "Look around your home, this is a Clock! Tick tock! Wakes us up on time! Can you spot a Clock in your house right now?",
         "fact": "Tick tock! Wakes us up on time!"
       },
       {
@@ -7520,7 +7520,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "spin",
         "sfx": "wind",
-        "speak": "Fan! Whirrr! Keeps the room cool!",
+        "speak": "Look around your home, this is a Fan! Whirrr! Keeps the room cool! Do you know how we use a Fan?",
         "fact": "Whirrr! Keeps the room cool!"
       },
       {
@@ -7530,7 +7530,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "wiggle",
         "sfx": "bell",
-        "speak": "Telephone! Ring ring! Talk to Grandma!",
+        "speak": "Look around your home, this is a Telephone! Ring ring! Talk to Grandma! Can you show me where the Telephone is kept?",
         "fact": "Ring ring! Talk to Grandma!"
       },
       {
@@ -7540,7 +7540,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "doorbell",
-        "speak": "Doorbell! Ding dong! Someone is at the door!",
+        "speak": "Look around your home, this is a Doorbell! Ding dong! Someone is at the door! Can you spot a Doorbell in your house right now?",
         "fact": "Ding dong! Someone is at the door!"
       },
       {
@@ -7550,7 +7550,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Sofa! Soft cozy couch for the family!",
+        "speak": "Look around your home, this is a Sofa! Soft cozy couch for the family! Do you know how we use a Sofa?",
         "fact": "Soft cozy couch for the family!"
       },
       {
@@ -7560,7 +7560,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "float",
         "sfx": "pop",
-        "speak": "Bed! Warm comfy place to sleep!",
+        "speak": "Look around your home, this is a Bed! Warm comfy place to sleep! Can you show me where the Bed is kept?",
         "fact": "Warm comfy place to sleep!"
       },
       {
@@ -7570,7 +7570,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Pillow! Fluffy cloud for your head!",
+        "speak": "Look around your home, this is a Pillow! Fluffy cloud for your head! Can you spot a Pillow in your house right now?",
         "fact": "Fluffy cloud for your head!"
       },
       {
@@ -7580,7 +7580,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#EC4899",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Blanket! Keeps you warm at night!",
+        "speak": "Look around your home, this is a Blanket! Keeps you warm at night! Do you know how we use a Blanket?",
         "fact": "Keeps you warm at night!"
       },
       {
@@ -7590,7 +7590,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Table! Flat wooden top for meals!",
+        "speak": "Look around your home, this is a Table! Flat wooden top for meals! Can you show me where the Table is kept?",
         "fact": "Flat wooden top for meals!"
       },
       {
@@ -7600,7 +7600,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Lamp! Lights up your reading corner!",
+        "speak": "Look around your home, this is a Lamp! Lights up your reading corner! Can you spot a Lamp in your house right now?",
         "fact": "Lights up your reading corner!"
       },
       {
@@ -7610,7 +7610,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFEE32",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Bulb! Bright glowing electric bulb!",
+        "speak": "Look around your home, this is a Bulb! Bright glowing electric bulb! Do you know how we use a Bulb?",
         "fact": "Bright glowing electric bulb!"
       },
       {
@@ -7620,7 +7620,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#1E1B4B",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Television! Big screen for cartoons and learning!",
+        "speak": "Look around your home, this is a Television! Big screen for cartoons and learning! Can you show me where the Television is kept?",
         "fact": "Big screen for cartoons and learning!"
       },
       {
@@ -7630,7 +7630,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Remote! Click to change channels!",
+        "speak": "Look around your home, this is a Remote! Click to change channels! Can you spot a Remote in your house right now?",
         "fact": "Click to change channels!"
       },
       {
@@ -7640,7 +7640,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "wind",
-        "speak": "Refrigerator! Keeps milk, fruits, and ice cool!",
+        "speak": "Look around your home, this is a Refrigerator! Keeps milk, fruits, and ice cool! Do you know how we use a Refrigerator?",
         "fact": "Keeps milk, fruits, and ice cool!"
       },
       {
@@ -7650,7 +7650,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "spin",
         "sfx": "splash",
-        "speak": "Washing Machine! Swish swish! Washes dirty clothes!",
+        "speak": "Look around your home, this is a Washing Machine! Swish swish! Washes dirty clothes! Can you show me where the Washing Machine is kept?",
         "fact": "Swish swish! Washes dirty clothes!"
       },
       {
@@ -7660,7 +7660,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "bell",
-        "speak": "Microwave! Ding! Warms food quickly!",
+        "speak": "Look around your home, this is a Microwave! Ding! Warms food quickly! Can you spot a Microwave in your house right now?",
         "fact": "Ding! Warms food quickly!"
       },
       {
@@ -7670,7 +7670,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#DDA15E",
         "motion": "jump",
         "sfx": "boing",
-        "speak": "Toaster! Pop! Makes crispy golden toast!",
+        "speak": "Look around your home, this is a Toaster! Pop! Makes crispy golden toast! Do you know how we use a Toaster?",
         "fact": "Pop! Makes crispy golden toast!"
       },
       {
@@ -7680,7 +7680,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "wiggle",
         "sfx": "wind",
-        "speak": "Kettle! Whistles when water boils!",
+        "speak": "Look around your home, this is a Kettle! Whistles when water boils! Can you show me where the Kettle is kept?",
         "fact": "Whistles when water boils!"
       },
       {
@@ -7690,7 +7690,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "spin",
         "sfx": "wind",
-        "speak": "Mixer! Blends yummy fruit milkshakes!",
+        "speak": "Look around your home, this is a Mixer! Blends yummy fruit milkshakes! Can you spot a Mixer in your house right now?",
         "fact": "Blends yummy fruit milkshakes!"
       },
       {
@@ -7700,7 +7700,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4361EE",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Iron! Makes wrinkled clothes neat!",
+        "speak": "Look around your home, this is a Iron! Makes wrinkled clothes neat! Do you know how we use a Iron?",
         "fact": "Makes wrinkled clothes neat!"
       },
       {
@@ -7710,7 +7710,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "zoom",
         "sfx": "wind",
-        "speak": "Vacuum Cleaner! Whoosh! Picks up floor dust!",
+        "speak": "Look around your home, this is a Vacuum Cleaner! Whoosh! Picks up floor dust! Can you show me where the Vacuum Cleaner is kept?",
         "fact": "Whoosh! Picks up floor dust!"
       },
       {
@@ -7720,7 +7720,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Broom! Sweeps the floor spotless!",
+        "speak": "Look around your home, this is a Broom! Sweeps the floor spotless! Can you spot a Broom in your house right now?",
         "fact": "Sweeps the floor spotless!"
       },
       {
@@ -7730,7 +7730,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "swing",
         "sfx": "splash",
-        "speak": "Mop! Wipes floors shiny clean!",
+        "speak": "Look around your home, this is a Mop! Wipes floors shiny clean! Do you know how we use a Mop?",
         "fact": "Wipes floors shiny clean!"
       },
       {
@@ -7740,7 +7740,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#3A86FF",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Bucket! Holds water for bathing and cleaning!",
+        "speak": "Look around your home, this is a Bucket! Holds water for bathing and cleaning! Can you show me where the Bucket is kept?",
         "fact": "Holds water for bathing and cleaning!"
       },
       {
@@ -7750,7 +7750,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF9F1C",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Mug! Pour warm milk or cocoa!",
+        "speak": "Look around your home, this is a Mug! Pour warm milk or cocoa! Can you spot a Mug in your house right now?",
         "fact": "Pour warm milk or cocoa!"
       },
       {
@@ -7760,7 +7760,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Cup! Tea or juice cup with handle!",
+        "speak": "Look around your home, this is a Cup! Tea or juice cup with handle! Do you know how we use a Cup?",
         "fact": "Tea or juice cup with handle!"
       },
       {
@@ -7770,7 +7770,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "spin",
         "sfx": "pop",
-        "speak": "Plate! Serves hot yummy dinner!",
+        "speak": "Look around your home, this is a Plate! Serves hot yummy dinner! Can you show me where the Plate is kept?",
         "fact": "Serves hot yummy dinner!"
       },
       {
@@ -7780,7 +7780,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#94A3B8",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Spoon! Scoops soup and ice cream!",
+        "speak": "Look around your home, this is a Spoon! Scoops soup and ice cream! Can you spot a Spoon in your house right now?",
         "fact": "Scoops soup and ice cream!"
       },
       {
@@ -7790,7 +7790,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#64748B",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Fork! Picks up pasta and fruit pieces!",
+        "speak": "Look around your home, this is a Fork! Picks up pasta and fruit pieces! Do you know how we use a Fork?",
         "fact": "Picks up pasta and fruit pieces!"
       },
       {
@@ -7800,7 +7800,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#CBD5E1",
         "motion": "swing",
         "sfx": "pop",
-        "speak": "Knife! Grown-ups slice veggies carefully!",
+        "speak": "Look around your home, this is a Knife! Grown-ups slice veggies carefully! Can you show me where the Knife is kept?",
         "fact": "Grown-ups slice veggies carefully!"
       },
       {
@@ -7810,7 +7810,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Bowl! Holds cereal, soup, or dal!",
+        "speak": "Look around your home, this is a Bowl! Holds cereal, soup, or dal! Can you spot a Bowl in your house right now?",
         "fact": "Holds cereal, soup, or dal!"
       },
       {
@@ -7820,7 +7820,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#343A40",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Pan! Cooks tasty pancakes and eggs!",
+        "speak": "Look around your home, this is a Pan! Cooks tasty pancakes and eggs! Do you know how we use a Pan?",
         "fact": "Cooks tasty pancakes and eggs!"
       },
       {
@@ -7830,7 +7830,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#E63946",
         "motion": "bounce",
         "sfx": "splash",
-        "speak": "Pot! Simmers warm curry and rice!",
+        "speak": "Look around your home, this is a Pot! Simmers warm curry and rice! Can you show me where the Pot is kept?",
         "fact": "Simmers warm curry and rice!"
       },
       {
@@ -7840,7 +7840,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Curtain! Covers sunny windows neatly!",
+        "speak": "Look around your home, this is a Curtain! Covers sunny windows neatly! Can you spot a Curtain in your house right now?",
         "fact": "Covers sunny windows neatly!"
       },
       {
@@ -7850,7 +7850,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Carpet! Soft colorful floor rug!",
+        "speak": "Look around your home, this is a Carpet! Soft colorful floor rug! Do you know how we use a Carpet?",
         "fact": "Soft colorful floor rug!"
       },
       {
@@ -7860,7 +7860,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Mirror! Smile and see yourself inside!",
+        "speak": "Look around your home, this is a Mirror! Smile and see yourself inside! Can you show me where the Mirror is kept?",
         "fact": "Smile and see yourself inside!"
       },
       {
@@ -7870,7 +7870,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8D5524",
         "motion": "pulse",
         "sfx": "pop",
-        "speak": "Almirah! Cupboard for neat folded clothes!",
+        "speak": "Look around your home, this is a Almirah! Cupboard for neat folded clothes! Can you spot a Almirah in your house right now?",
         "fact": "Cupboard for neat folded clothes!"
       },
       {
@@ -7880,7 +7880,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#A98467",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Drawer! Slide open to keep small toys!",
+        "speak": "Look around your home, this is a Drawer! Slide open to keep small toys! Do you know how we use a Drawer?",
         "fact": "Slide open to keep small toys!"
       },
       {
@@ -7890,7 +7890,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFB703",
         "motion": "spin",
         "sfx": "bell",
-        "speak": "Key! Jingle! Unlocks doors safely!",
+        "speak": "Look around your home, this is a Key! Jingle! Unlocks doors safely! Can you show me where the Key is kept?",
         "fact": "Jingle! Unlocks doors safely!"
       },
       {
@@ -7900,7 +7900,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#F59E0B",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Lock! Clicks shut to keep home safe!",
+        "speak": "Look around your home, this is a Lock! Clicks shut to keep home safe! Can you spot a Lock in your house right now?",
         "fact": "Clicks shut to keep home safe!"
       },
       {
@@ -7910,7 +7910,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FFD166",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Candle! Warm glowing little flame!",
+        "speak": "Look around your home, this is a Candle! Warm glowing little flame! Do you know how we use a Candle?",
         "fact": "Warm glowing little flame!"
       },
       {
@@ -7920,7 +7920,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FB5607",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Torch! Shines bright beam in the dark!",
+        "speak": "Look around your home, this is a Torch! Shines bright beam in the dark! Can you show me where the Torch is kept?",
         "fact": "Shines bright beam in the dark!"
       },
       {
@@ -7930,7 +7930,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#06D6A0",
         "motion": "pulse",
         "sfx": "sparkle",
-        "speak": "Battery! Gives power to toys and remotes!",
+        "speak": "Look around your home, this is a Battery! Gives power to toys and remotes! Can you spot a Battery in your house right now?",
         "fact": "Gives power to toys and remotes!"
       },
       {
@@ -7940,7 +7940,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF3B5C",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Scissors! Cuts paper and ribbon!",
+        "speak": "Look around your home, this is a Scissors! Cuts paper and ribbon! Do you know how we use a Scissors?",
         "fact": "Cuts paper and ribbon!"
       },
       {
@@ -7950,7 +7950,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#8338EC",
         "motion": "bounce",
         "sfx": "rain",
-        "speak": "Umbrella! Keeps you dry in the rain!",
+        "speak": "Look around your home, this is a Umbrella! Keeps you dry in the rain! Can you show me where the Umbrella is kept?",
         "fact": "Keeps you dry in the rain!"
       },
       {
@@ -7960,7 +7960,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#00BBF9",
         "motion": "wiggle",
         "sfx": "sparkle",
-        "speak": "Toothbrush! Scrub scrub clean white teeth!",
+        "speak": "Look around your home, this is a Toothbrush! Scrub scrub clean white teeth! Can you spot a Toothbrush in your house right now?",
         "fact": "Scrub scrub clean white teeth!"
       },
       {
@@ -7970,7 +7970,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF85A1",
         "motion": "wiggle",
         "sfx": "splash",
-        "speak": "Soap! Bubbly clean hand wash!",
+        "speak": "Look around your home, this is a Soap! Bubbly clean hand wash! Do you know how we use a Soap?",
         "fact": "Bubbly clean hand wash!"
       },
       {
@@ -7980,7 +7980,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#4CC9F0",
         "motion": "swing",
         "sfx": "wind",
-        "speak": "Towel! Dries face and hands softly!",
+        "speak": "Look around your home, this is a Towel! Dries face and hands softly! Can you show me where the Towel is kept?",
         "fact": "Dries face and hands softly!"
       },
       {
@@ -7990,7 +7990,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#9B5DE5",
         "motion": "wiggle",
         "sfx": "pop",
-        "speak": "Comb! Keeps hair smooth and tidy!",
+        "speak": "Look around your home, this is a Comb! Keeps hair smooth and tidy! Can you spot a Comb in your house right now?",
         "fact": "Keeps hair smooth and tidy!"
       },
       {
@@ -8000,7 +8000,7 @@ export const FALLBACK_SUBJECTS: SubjectDetail[] = [
         "color": "#FF5E7E",
         "motion": "bounce",
         "sfx": "pop",
-        "speak": "Calendar! Shows today's day and month!",
+        "speak": "Look around your home, this is a Calendar! Shows today's day and month! Do you know how we use a Calendar?",
         "fact": "Shows today's day and month!"
       }
     ],

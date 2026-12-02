@@ -1,8 +1,11 @@
 import os
+import re
+from collections import OrderedDict
 from contextlib import asynccontextmanager
 
+import edge_tts
 import httpx
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.curriculum import DAYS_OF_WEEK, SUBJECTS
@@ -280,3 +283,54 @@ async def buddy_chat(payload: BuddyChatRequest) -> BuddyChatResponse:
         f"Let's smile big and earn more shiny stars together! 🌟😊"
     )
     return BuddyChatResponse(reply=fallback, source="built-in-buddy", model=model)
+
+
+_TTS_CACHE: OrderedDict[str, bytes] = OrderedDict()
+_TTS_CACHE_MAX = 256
+_DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+
+_INDIAN_VOICES = {
+    ("en", "female"): "en-IN-NeerjaExpressiveNeural",
+    ("en", "male"): "en-IN-PrabhatNeural",
+    ("hi", "female"): "hi-IN-SwaraNeural",
+    ("hi", "male"): "hi-IN-MadhurNeural",
+}
+
+
+@app.get("/api/tts")
+async def indian_tts(
+    text: str = Query(..., min_length=1, max_length=420),
+    gender: str = Query(default="female", pattern="^(female|male)$"),
+    lang: str = Query(default="en", pattern="^(en|hi)$"),
+) -> Response:
+    clean = " ".join(text.strip().split())
+    if not clean:
+        raise HTTPException(status_code=400, detail="Text is required")
+
+    resolved_lang = "hi" if (lang == "hi" or _DEVANAGARI_RE.search(clean)) else "en"
+    voice = _INDIAN_VOICES[(resolved_lang, gender)]
+    cache_key = f"{voice}::{clean}"
+
+    cached = _TTS_CACHE.get(cache_key)
+    if cached:
+        _TTS_CACHE.move_to_end(cache_key)
+        return Response(content=cached, media_type="audio/mpeg")
+
+    try:
+        comm = edge_tts.Communicate(clean, voice, rate="-4%")
+        audio_parts = [chunk["data"] async for chunk in comm.stream() if chunk["type"] == "audio"]
+        audio_bytes = b"".join(audio_parts)
+        if not audio_bytes:
+            raise HTTPException(status_code=502, detail="Empty TTS audio")
+        _TTS_CACHE[cache_key] = audio_bytes
+        if len(_TTS_CACHE) > _TTS_CACHE_MAX:
+            _TTS_CACHE.popitem(last=False)
+        return Response(
+            content=audio_bytes,
+            media_type="audio/mpeg",
+            headers={"Cache-Control": "public, max-age=86400"},
+        )
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise HTTPException(status_code=502, detail=f"TTS unavailable: {exc}") from exc

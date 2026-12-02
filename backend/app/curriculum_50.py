@@ -12,10 +12,137 @@ def _slug(text: str) -> str:
     return "".join(ch.lower() if ch.isalnum() else "-" for ch in text).strip("-")
 
 
+_CONVERSATION_FRAMES: dict[str, tuple[str, list[str]]] = {
+    "school": (
+        "Look! This is {label}. {fact}",
+        [
+            "Do you use {label} in your school?",
+            "Can you find a {label} in your bag or room?",
+            "Would you like to draw a {label} today?",
+        ],
+    ),
+    "family": (
+        "Say hello to {label}! {fact}",
+        [
+            "Can you give your {label} a big happy smile?",
+            "How do you greet {label} with namaste?",
+            "Do you love spending time with {label}?",
+        ],
+    ),
+    "body": (
+        "Touch gently near your {label}! {fact}",
+        [
+            "Can you point to your {label} right now?",
+            "Can you wiggle or move your {label} with me?",
+            "Do you know how helpful your {label} is?",
+        ],
+    ),
+    "fruits": (
+        "Yum! Look at this fresh fruit, {label}! {fact}",
+        [
+            "Have you tasted sweet {label} before?",
+            "Do you like eating juicy {label}?",
+            "What colour is this {label}, can you tell me?",
+        ],
+    ),
+    "vegetables": (
+        "Look! That is a healthy vegetable, {label}! {fact}",
+        [
+            "Have you seen {label} in the kitchen?",
+            "Do you eat {label} to grow strong?",
+            "Can you tell me what colour {label} is?",
+        ],
+    ),
+    "animals": (
+        "Meet the {label}! {fact}",
+        [
+            "Can you copy the sound of a {label}?",
+            "Have you ever seen a {label} in a zoo or story?",
+            "Do you think the {label} looks friendly?",
+        ],
+    ),
+    "colors": (
+        "Look at this lovely {label} colour! {fact}",
+        [
+            "Can you spot something {label} around you right now?",
+            "Would you like to paint with {label}?",
+            "Isn't {label} such a pretty shade?",
+        ],
+    ),
+    "places": (
+        "Look how grand! This famous place is {label}! {fact}",
+        [
+            "Would you love to visit {label} with your family?",
+            "Have you seen pictures of {label} before?",
+            "Doesn't {label} look amazing?",
+        ],
+    ),
+    "birds": (
+        "Look up! That is a {label}! {fact}",
+        [
+            "Can you flap or buzz gently like a {label}?",
+            "Have you seen a {label} in your garden or park?",
+            "Can you hear the sweet sound of a {label}?",
+        ],
+    ),
+    "vehicles": (
+        "Look! Here comes a {label}! {fact}",
+        [
+            "Have you ever ridden in a {label}?",
+            "Can you make the sound of a {label}?",
+            "Where would you travel in this {label}?",
+        ],
+    ),
+    "actions": (
+        "Let's learn the action: {label}! {fact}",
+        [
+            "Can you try {label} with me right now?",
+            "Do you enjoy {label} when you play?",
+            "Show me your happiest {label} move!",
+        ],
+    ),
+    "music": (
+        "Listen to the {label}! {fact}",
+        [
+            "Do you like the musical sound of the {label}?",
+            "Can you pretend to play the {label} with your hands?",
+            "Should we dance to the {label}?",
+        ],
+    ),
+    "weather": (
+        "Look at nature's wonder: {label}! {fact}",
+        [
+            "Have you ever seen {label} outside your window?",
+            "How does {label} make you feel?",
+            "Isn't {label} magical in nature?",
+        ],
+    ),
+    "household": (
+        "Look around your home, this is a {label}! {fact}",
+        [
+            "Can you spot a {label} in your house right now?",
+            "Do you know how we use a {label}?",
+            "Can you show me where the {label} is kept?",
+        ],
+    ),
+}
+
+
+def _human_speak(label: str, fact: str, category: str, idx: int) -> str:
+    clean_fact = fact.strip()
+    if category in _CONVERSATION_FRAMES:
+        intro_tpl, q_list = _CONVERSATION_FRAMES[category]
+        intro = intro_tpl.format(label=label, fact=clean_fact).strip()
+        question = q_list[idx % len(q_list)].format(label=label)
+        return f"{intro} {question}".strip()
+    return f"Look! This is {label}! {clean_fact}".strip()
+
+
 def _build_items(
     rows: list[tuple[str, str, str, str, str] | tuple[str, str, str, str, str, str]],
     default_motion: str = "bounce",
     default_sfx: str = "pop",
+    category: str = "general",
 ) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     for idx, row in enumerate(rows):
@@ -25,7 +152,7 @@ def _build_items(
         motion = row[3] or default_motion
         sfx = row[4] or default_sfx
         fact = row[5] if len(row) > 5 else ""
-        speak = f"{label}! {fact}".strip() if fact else f"{label}!"
+        speak = _human_speak(label, fact, category, idx)
         item: dict[str, Any] = {
             "id": _slug(label),
             "label": label,
@@ -92,7 +219,7 @@ SCHOOL_ITEMS = _build_items([
     ("Medal", "🥇", "#F59E0B", "swing", "sparkle", "Gold medal for great effort!"),
     ("Dustbin", "🗑️", "#2EC4B6", "wiggle", "pop", "Keeps our classroom clean!"),
     ("Clock", "🕒", "#FF5E7E", "spin", "clock", "Tick tock! Tells the time!"),
-])
+], category="school")
 
 FAMILY_ITEMS = _build_items([
     ("Mother", "👩", "#FF5E7E", "bounce", "sparkle", "Loving mom who cares for us!"),
@@ -145,7 +272,7 @@ FAMILY_ITEMS = _build_items([
     ("Carpenter", "🪚", "#A98467", "wiggle", "drum", "Makes wooden tables and chairs!"),
     ("Plumber", "🔧", "#00BBF9", "spin", "splash", "Fixes water taps and pipes!"),
     ("Electrician", "💡", "#FFD166", "pulse", "sparkle", "Fixes lights and switches!"),
-])
+], category="family")
 
 BODY_ITEMS = _build_items([
     ("Head", "🧒", "#4EA8DE", "bounce", "pop", "Nod your head yes yes!"),
@@ -198,7 +325,7 @@ BODY_ITEMS = _build_items([
     ("Brain", "🧠", "#EC4899", "pulse", "sparkle", "Helps you think, learn, and dream!"),
     ("Heart", "❤️", "#FF006E", "pulse", "drum", "Lub dub! Pumps love and blood!"),
     ("Lungs", "🫁", "#00BBF9", "pulse", "wind", "Breathe deep fresh air!"),
-])
+], category="body")
 
 FRUIT_ITEMS = _build_items([
     ("Apple", "🍎", "#E63946", "bounce", "sparkle", "Crunchy and sweet! (सेब)"),
@@ -251,7 +378,7 @@ FRUIT_ITEMS = _build_items([
     ("Nectarine", "🍑", "#FF5E7E", "bounce", "pop", "Smooth-skinned sweet peach!"),
     ("Cantaloupe", "🍈", "#FF9F1C", "spin", "pop", "Sweet orange melon!"),
     ("Olive", "🫒", "#38B000", "wiggle", "pop", "Little green or black olive!"),
-])
+], category="fruits")
 
 VEGETABLE_ITEMS = _build_items([
     ("Potato", "🥔", "#DDA15E", "bounce", "pop", "Everyone's favorite aloo!"),
@@ -304,7 +431,7 @@ VEGETABLE_ITEMS = _build_items([
     ("Cluster Beans (Gavar)", "🫛", "#38B000", "wiggle", "pop", "Tiny green gavar phali!"),
     ("Broad Beans", "🫛", "#2A9D8F", "bounce", "pop", "Flat green sem beans!"),
     ("Curry Leaves", "🌿", "#06D6A0", "swing", "wind", "Fragrant kadi patta leaves!"),
-])
+], category="vegetables")
 
 ANIMAL_ITEMS = _build_items([
     ("Dog", "🐶", "#DDA15E", "jump", "bark", "Woof woof! Friendly puppy!"),
@@ -357,7 +484,7 @@ ANIMAL_ITEMS = _build_items([
     ("Crab", "🦀", "#FF3B5C", "wiggle", "pop", "Walks sideways with pinchers!"),
     ("Seal", "🦭", "#4CC9F0", "bounce", "bark", "Claps flippers on the beach!"),
     ("Penguin", "🐧", "#1E1B4B", "wiggle", "chirp", "Waddles in icy snow!"),
-])
+], category="animals")
 
 COLOR_ITEMS = _build_items([
     ("Red", "🍓", "#FF3B5C", "pulse", "sparkle", "Bright red like an apple!"),
@@ -410,7 +537,7 @@ COLOR_ITEMS = _build_items([
     ("Chocolate", "🍫", "#6F4E37", "wiggle", "sparkle", "Rich sweet cocoa brown!"),
     ("Charcoal", "🪨", "#343A40", "pulse", "pop", "Dark smoky stone grey!"),
     ("Bronze", "🥉", "#CD7F32", "swing", "sparkle", "Shiny warm medal brown!"),
-])
+], category="colors")
 
 PLACES_ITEMS = _build_items([
     ("Taj Mahal", "🕌", "#FF5E7E", "pulse", "sparkle", "White marble wonder in Agra, India!"),
@@ -463,7 +590,7 @@ PLACES_ITEMS = _build_items([
     ("Angkor Wat", "🛕", "#A98467", "pulse", "bell", "Giant ancient temple complex!"),
     ("Kremlin", "🏰", "#FF3B5C", "pulse", "bell", "Colorful domes in Moscow!"),
     ("Sagrada Familia", "⛪", "#9B5DE5", "pulse", "bell", "Artistic soaring towers in Barcelona!"),
-])
+], category="places")
 
 BIRDS_INSECTS_ITEMS = _build_items([
     ("Peacock", "🦚", "#00BBF9", "swing", "chirp", "Dances in the rain! (मोर)"),
@@ -516,7 +643,7 @@ BIRDS_INSECTS_ITEMS = _build_items([
     ("Praying Mantis", "🦗", "#06D6A0", "swing", "pop", "Green camouflaged leaf hunter!"),
     ("Cockroach", "🪳", "#6F4E37", "zoom", "pop", "Quick night kitchen crawler!"),
     ("Silkworm", "🐛", "#FFFFFF", "wiggle", "sparkle", "Spins soft shiny silk threads!"),
-])
+], category="birds")
 
 VEHICLES_ITEMS = _build_items([
     ("Train", "🚂", "#E63946", "zoom", "train", "Choo choo! Rides on iron tracks!"),
@@ -569,7 +696,7 @@ VEHICLES_ITEMS = _build_items([
     ("Sled", "🛷", "#E63946", "zoom", "wind", "Slides down white snow slopes!"),
     ("Rickshaw", "🛺", "#06D6A0", "bounce", "bell", "Pedal cycle rickshaw ride!"),
     ("Tonga", "🐎", "#A98467", "bounce", "neigh", "Traditional horse-pulled cart!"),
-])
+], category="vehicles")
 
 ACTION_ITEMS = _build_items([
     ("Jumping", "🦘", "#FF5E7E", "jump", "boing", "Jump up high to the sky!"),
@@ -622,7 +749,7 @@ ACTION_ITEMS = _build_items([
     ("Hopping", "🐸", "#06D6A0", "jump", "frog", "Hop on one foot like a frog!"),
     ("Skipping", "🪢", "#FF5E7E", "jump", "boing", "Jump over the spinning rope!"),
     ("Cheering", "🎉", "#FFB703", "jump", "sparkle", "Hooray! Shout and celebrate!"),
-])
+], category="actions")
 
 MUSIC_ITEMS = _build_items([
     ("Tabla", "🥁", "#FB5607", "bounce", "tabla", "Dha dhin dhin dha! Classical Indian drums!"),
@@ -675,7 +802,7 @@ MUSIC_ITEMS = _build_items([
     ("Metronome", "⏱️", "#6F4E37", "swing", "clock", "Tick tock! Keeps steady tempo!"),
     ("Microphone", "🎤", "#EC4899", "pulse", "sparkle", "Amplifies your singing voice!"),
     ("Gramophone", "📻", "#A98467", "spin", "piano", "Classic spinning music horn!"),
-])
+], category="music")
 
 WEATHER_ITEMS = _build_items([
     ("Rain", "🌧️", "#00BBF9", "bounce", "rain", "Pitter patter rain drops!"),
@@ -728,7 +855,7 @@ WEATHER_ITEMS = _build_items([
     ("Autumn", "🍂", "#FB5607", "swing", "wind", "Golden leaves gently fall down!"),
     ("Winter", "🧣", "#4CC9F0", "wiggle", "wind", "Cozy sweaters and hot soup time!"),
     ("Aurora", "🌌", "#06D6A0", "float", "sparkle", "Dancing green lights in polar sky!"),
-])
+], category="weather")
 
 HOUSEHOLD_ITEMS = _build_items([
     ("Clock", "⏰", "#FF5E7E", "wiggle", "clock", "Tick tock! Wakes us up on time!"),
@@ -781,4 +908,4 @@ HOUSEHOLD_ITEMS = _build_items([
     ("Towel", "🧻", "#4CC9F0", "swing", "wind", "Dries face and hands softly!"),
     ("Comb", "🪮", "#9B5DE5", "wiggle", "pop", "Keeps hair smooth and tidy!"),
     ("Calendar", "📅", "#FF5E7E", "bounce", "pop", "Shows today's day and month!"),
-])
+], category="household")

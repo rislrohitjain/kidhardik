@@ -3,10 +3,9 @@ import { Injectable, signal } from '@angular/core';
 export type VoiceGenderMode = 'female' | 'male' | 'both';
 
 const FEMALE_HINTS = [
-  'female',
   'neerja',
-  'heera',
   'swara',
+  'heera',
   'kalpana',
   'lekha',
   'veena',
@@ -15,27 +14,21 @@ const FEMALE_HINTS = [
   'ananya',
   'priya',
   'shruti',
-  'aarti',
-  'divya',
-  'tara',
+  'female',
   'woman',
-  'girl',
 ];
 
 const MALE_HINTS = [
-  'male',
   'prabhat',
-  'ravi',
   'madhur',
+  'ravi',
   'hemant',
   'rishi',
   'arjun',
   'kabir',
   'vikram',
-  'neel',
-  'rohan',
+  'male',
   'man',
-  'boy',
 ];
 
 @Injectable({ providedIn: 'root' })
@@ -46,6 +39,10 @@ export class SpeechService {
   private audioCtx: AudioContext | null = null;
   private voices: SpeechSynthesisVoice[] = [];
   private alternateToggle = false;
+  private activeAudio: HTMLAudioElement | null = null;
+  private activeAbort: AbortController | null = null;
+  private ttsBlobCache = new Map<string, string>();
+  private speakSeq = 0;
 
   constructor() {
     this.loadVoices();
@@ -81,11 +78,23 @@ export class SpeechService {
     }
     if (preview) {
       if (mode === 'female') {
-        this.speakWithGender('Namaste! Indian female voice is ready for learning!', 'en', 'female');
+        this.speakWithGender(
+          'Namaste! I am your Indian teacher Didi. Shall we play and learn together?',
+          'en',
+          'female',
+        );
       } else if (mode === 'male') {
-        this.speakWithGender('Namaste! Indian male voice is ready for learning!', 'en', 'male');
+        this.speakWithGender(
+          'Namaste! I am your Indian friend Bhaiya. Ready to explore and have fun?',
+          'en',
+          'male',
+        );
       } else {
-        this.speakWithGender('Namaste! Both Indian female and male voices are ready!', 'en', 'female');
+        this.speakWithGender(
+          'Namaste! Both Indian female and male human voices are ready for you!',
+          'en',
+          'female',
+        );
       }
     }
   }
@@ -110,7 +119,21 @@ export class SpeechService {
 
   toggleMute(): void {
     this.muted.update((m) => !m);
-    if (this.muted() && typeof window !== 'undefined' && 'speechSynthesis' in window) {
+    if (this.muted()) {
+      this.stopAllVoice();
+    }
+  }
+
+  stopAllVoice(): void {
+    this.speakSeq++;
+    this.activeAbort?.abort();
+    this.activeAbort = null;
+    if (this.activeAudio) {
+      this.activeAudio.pause();
+      this.activeAudio.currentTime = 0;
+      this.activeAudio = null;
+    }
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       window.speechSynthesis.cancel();
     }
   }
@@ -127,11 +150,14 @@ export class SpeechService {
     this.speakWithGender(text, langHint, gender);
   }
 
-  private speakWithGender(text: string, langHint: 'en' | 'hi', gender: 'female' | 'male'): void {
-    if (this.muted() || typeof window === 'undefined' || !('speechSynthesis' in window)) {
+  private async speakWithGender(
+    text: string,
+    langHint: 'en' | 'hi',
+    gender: 'female' | 'male',
+  ): Promise<void> {
+    if (this.muted() || typeof window === 'undefined') {
       return;
     }
-    this.loadVoices();
 
     const cleanText = text
       .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, ' ')
@@ -139,11 +165,73 @@ export class SpeechService {
       .trim();
     if (!cleanText) return;
 
+    this.stopAllVoice();
+    const mySeq = ++this.speakSeq;
+
+    const containsHindi = /[\u0900-\u097F]/.test(cleanText);
+    const resolvedLang: 'en' | 'hi' = langHint === 'hi' || containsHindi ? 'hi' : 'en';
+
+    // 1. Try authentic human Indian Neural voice via /api/tts (edge-tts)
+    const cacheKey = `${resolvedLang}::${gender}::${cleanText}`;
+    const cachedUrl = this.ttsBlobCache.get(cacheKey);
+    if (cachedUrl) {
+      await this.playAudioUrl(cachedUrl, mySeq);
+      return;
+    }
+
+    try {
+      const controller = new AbortController();
+      this.activeAbort = controller;
+      const timer = setTimeout(() => controller.abort(), 3500);
+      const url = `/api/tts?text=${encodeURIComponent(cleanText.slice(0, 400))}&gender=${gender}&lang=${resolvedLang}`;
+      const resp = await fetch(url, { signal: controller.signal });
+      clearTimeout(timer);
+
+      if (mySeq !== this.speakSeq || this.muted()) return;
+
+      if (resp.ok && (resp.headers.get('content-type') || '').includes('audio')) {
+        const blob = await resp.blob();
+        if (blob.size > 200 && mySeq === this.speakSeq && !this.muted()) {
+          const objUrl = URL.createObjectURL(blob);
+          this.ttsBlobCache.set(cacheKey, objUrl);
+          if (this.ttsBlobCache.size > 80) {
+            const oldest = this.ttsBlobCache.keys().next().value;
+            if (oldest) {
+              const oldUrl = this.ttsBlobCache.get(oldest);
+              if (oldUrl) URL.revokeObjectURL(oldUrl);
+              this.ttsBlobCache.delete(oldest);
+            }
+          }
+          await this.playAudioUrl(objUrl, mySeq);
+          return;
+        }
+      }
+    } catch {
+      // Fallback cleanly to natural browser Indian voice
+    }
+
+    if (mySeq !== this.speakSeq || this.muted()) return;
+    this.speakBrowserFallback(cleanText, resolvedLang, gender);
+  }
+
+  private async playAudioUrl(url: string, seq: number): Promise<void> {
+    if (seq !== this.speakSeq || this.muted()) return;
+    const audio = new Audio(url);
+    this.activeAudio = audio;
+    try {
+      await audio.play();
+    } catch {
+      this.activeAudio = null;
+    }
+  }
+
+  private speakBrowserFallback(cleanText: string, resolvedLang: 'en' | 'hi', gender: 'female' | 'male'): void {
+    if (!('speechSynthesis' in window)) return;
+    this.loadVoices();
     try {
       window.speechSynthesis.cancel();
       const utter = new SpeechSynthesisUtterance(cleanText);
-      const containsHindi = /[\u0900-\u097F]/.test(cleanText);
-      const targetLang = langHint === 'hi' || containsHindi ? 'hi-IN' : 'en-IN';
+      const targetLang = resolvedLang === 'hi' ? 'hi-IN' : 'en-IN';
       utter.lang = targetLang;
 
       const picked = this.pickIndianVoice(targetLang, gender);
@@ -153,11 +241,11 @@ export class SpeechService {
       }
 
       if (gender === 'male') {
-        utter.pitch = picked.matchedGender ? 0.94 : 0.76;
+        utter.pitch = picked.matchedGender ? 0.96 : 0.84;
       } else {
-        utter.pitch = picked.matchedGender ? 1.12 : 1.18;
+        utter.pitch = picked.matchedGender ? 1.04 : 1.1;
       }
-      utter.rate = 0.92;
+      utter.rate = 0.94;
       window.speechSynthesis.speak(utter);
     } catch {
       // Ignore speech errors on restricted browsers
@@ -198,10 +286,11 @@ export class SpeechService {
       const name = (v.name || '').toLowerCase();
       let score = 0;
 
-      if (lang === targetLang.toLowerCase()) score += 40;
-      else if (lang === 'en-in' || lang === 'hi-in') score += 25;
-      else if (lang.endsWith('-in')) score += 18;
+      if (lang === targetLang.toLowerCase()) score += 45;
+      else if (lang === 'en-in' || lang === 'hi-in') score += 28;
+      else if (lang.endsWith('-in')) score += 20;
 
+      if (name.includes('natural') || name.includes('online') || name.includes('google')) score += 22;
       if (name.includes('india') || name.includes('hindi')) score += 10;
 
       const matchesTargetGender = hints.some((h) => name.includes(h));

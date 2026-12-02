@@ -549,9 +549,7 @@ export class PoemsStudioComponent implements OnChanges, OnDestroy {
     this.clearTimer();
     this.playing.set(false);
     this.activeLine.set(-1);
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-    }
+    this.speech.stopAllVoice();
   }
 
   rewardPoem(): void {
