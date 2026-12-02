@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges, inject, signal } from '@angular/core';
+import { Component, EventEmitter, Input, OnChanges, OnDestroy, Output, SimpleChanges, computed, inject, signal } from '@angular/core';
 import { DayItem, LearningItem, SubjectDetail } from '../models/learning.models';
 import { ApiService } from '../services/api.service';
 import { CelebrationService } from '../services/celebration.service';
@@ -123,8 +123,62 @@ import { PoemsStudioComponent } from './poems-studio.component';
           </div>
         }
 
+        @if (spotlightItem(); as active) {
+          <section class="spotlight-stage animate-pop" [style.--sp-color]="active.color">
+            <div class="spotlight-visual-box">
+              <div class="spotlight-ring" [class]="'motion-' + (active.motion || 'bounce')">
+                <span class="spotlight-emoji">{{ active.emoji }}</span>
+              </div>
+              @if (active.sfx) {
+                <span class="sfx-chip">🔊 {{ active.sfx }}</span>
+              }
+            </div>
+
+            <div class="spotlight-info">
+              <span class="sp-counter">{{ spotlightIndex() + 1 }} / {{ subject.items.length }}</span>
+              <h2 class="sp-title">{{ active.label }}</h2>
+              @if (active.word || active.hindi) {
+                <p class="sp-sub">
+                  {{ active.word || '' }}
+                  @if (active.word && active.hindi) { &bull; }
+                  {{ active.hindi || '' }}
+                </p>
+              }
+              @if (active.fact || active.phonics || active.action || active.season || active.sound || active.english) {
+                <p class="sp-fact">
+                  {{ active.fact || active.phonics || active.action || active.season || active.sound || active.english }}
+                </p>
+              }
+
+              <div class="sp-controls">
+                <button type="button" class="toy-btn blue" (click)="stepSpotlight(-1)">⬅️ Prev</button>
+                <button type="button" class="toy-btn" (click)="selectItem(active)">🔊 Play Sound &amp; Voice</button>
+                <button type="button" class="toy-btn blue" (click)="stepSpotlight(1)">➡️ Next</button>
+                <button type="button" class="toy-btn purple" (click)="toggleAutoPlay()">
+                  {{ autoPlaying() ? '⏸️ Pause' : '▶️ Auto-Play' }}
+                </button>
+                <button type="button" class="toy-btn gold" (click)="rewardItem(active)">⭐ +2 Stars</button>
+              </div>
+            </div>
+          </section>
+        }
+
+        @if (subject.items.length > 15) {
+          <div class="search-strip">
+            <input
+              type="search"
+              class="search-input"
+              [value]="searchText()"
+              (input)="onSearch($event)"
+              [placeholder]="'🔍 Search ' + subject.items.length + ' items in ' + subject.title + '...'"
+              aria-label="Search items"
+            />
+            <span class="count-pill">{{ filteredItems().length }} / {{ subject.items.length }}</span>
+          </div>
+        }
+
         <div class="items-grid">
-          @for (item of subject.items; track item.id) {
+          @for (item of filteredItems(); track item.id) {
             <div
               class="item-card"
               [class.active]="selectedItem()?.id === item.id"
@@ -134,7 +188,9 @@ import { PoemsStudioComponent } from './poems-studio.component';
               (keydown.enter)="selectItem(item)"
             >
               <div class="item-top">
-                <span class="item-emoji">{{ item.emoji }}</span>
+                <span class="item-emoji" [class]="selectedItem()?.id === item.id ? 'motion-' + (item.motion || 'bounce') : ''">
+                  {{ item.emoji }}
+                </span>
                 <span class="color-tag" [style.background]="item.color"></span>
               </div>
               <div class="item-label">{{ item.label }}</div>
@@ -419,9 +475,140 @@ import { PoemsStudioComponent } from './poems-studio.component';
       font-weight: 700;
       color: #1e1b4b;
     }
+
+    /* Single-item Animated Motion Spotlight Stage */
+    .spotlight-stage {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      background: rgba(255, 255, 255, 0.96);
+      border-radius: 34px;
+      padding: clamp(18px, 3vw, 30px);
+      border: 4px solid var(--sp-color, #4361ee);
+      box-shadow: 0 14px 0 color-mix(in srgb, var(--sp-color, #4361ee) 25%, transparent), 0 22px 44px rgba(30, 27, 75, 0.14);
+    }
+    .spotlight-visual-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin: 0 auto;
+    }
+    .spotlight-ring {
+      width: clamp(140px, 22vw, 200px);
+      height: clamp(140px, 22vw, 200px);
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #ffffff 0%, color-mix(in srgb, var(--sp-color, #4361ee) 22%, #fff) 100%);
+      border: 5px solid var(--sp-color, #4361ee);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 12px 28px color-mix(in srgb, var(--sp-color, #4361ee) 32%, transparent);
+    }
+    .spotlight-emoji {
+      font-size: clamp(4.6rem, 9vw, 6.8rem);
+      line-height: 1;
+    }
+    .sfx-chip {
+      background: #1e1b4b;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .spotlight-info {
+      flex: 1;
+      min-width: 240px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sp-counter {
+      align-self: flex-start;
+      background: #ede9fe;
+      color: #5b21b6;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .sp-title {
+      margin: 0;
+      font-size: clamp(1.9rem, 4vw, 3.2rem);
+      color: #1e1b4b;
+      line-height: 1.1;
+    }
+    .sp-sub {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #be185d;
+    }
+    .sp-fact {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #475569;
+    }
+    .sp-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .search-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 10px 14px;
+      border-radius: 22px;
+      border: 3px solid #fff;
+    }
+    .search-input {
+      flex: 1;
+      border: 2px solid #e0e7ff;
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #1e1b4b;
+    }
+    .count-pill {
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Live Motion Keyframes */
+    .motion-bounce { animation: mBounce 1.1s ease-in-out infinite; }
+    .motion-jump { animation: mJump 0.95s ease-in-out infinite; }
+    .motion-wiggle { animation: mWiggle 0.9s ease-in-out infinite; }
+    .motion-flap { animation: mFlap 0.75s ease-in-out infinite; }
+    .motion-zoom { animation: mZoom 1.2s ease-in-out infinite; }
+    .motion-spin { animation: mSpin 4s linear infinite; }
+    .motion-pulse { animation: mPulse 1.3s ease-in-out infinite; }
+    .motion-swing { animation: mSwing 1.6s ease-in-out infinite; }
+    .motion-float { animation: mFloat 2.2s ease-in-out infinite; }
+    .motion-buzz { animation: mBuzz 0.3s linear infinite; }
+
+    @keyframes mBounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes mJump { 0%, 100% { transform: translateY(0) scale(1); } 45% { transform: translateY(-18px) scale(1.08); } }
+    @keyframes mWiggle { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-10deg); } 75% { transform: rotate(10deg); } }
+    @keyframes mFlap { 0%, 100% { transform: scaleX(1) translateY(0); } 50% { transform: scaleX(1.16) scaleY(0.86) translateY(-10px); } }
+    @keyframes mZoom { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(14px) scale(1.06); } }
+    @keyframes mSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes mPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+    @keyframes mSwing { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+    @keyframes mFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+    @keyframes mBuzz { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(3px, -3px); } 75% { transform: translate(-3px, 3px); } }
   `],
 })
-export class SubjectPlaygroundComponent implements OnChanges {
+export class SubjectPlaygroundComponent implements OnChanges, OnDestroy {
   @Input({ required: true }) subject!: SubjectDetail;
   @Input() days: DayItem[] = [];
   @Input() presetGuide: string | null = null;
@@ -441,27 +628,94 @@ export class SubjectPlaygroundComponent implements OnChanges {
   readonly activeBodyAction = signal('Tap any body part to wiggle and learn!');
   readonly quizTarget = signal<LearningItem | null>(null);
   readonly quizOptions = signal<LearningItem[]>([]);
+  readonly searchText = signal('');
+  readonly autoPlaying = signal(false);
+
+  private autoTimer: ReturnType<typeof setInterval> | null = null;
+
+  readonly spotlightItem = computed(() => this.selectedItem() || this.subject?.items?.[0] || null);
+
+  readonly spotlightIndex = computed(() => {
+    const active = this.spotlightItem();
+    if (!active) return 0;
+    const idx = this.subject.items.findIndex((i) => i.id === active.id);
+    return idx >= 0 ? idx : 0;
+  });
+
+  readonly filteredItems = computed(() => {
+    const q = this.searchText().trim().toLowerCase();
+    if (!q) return this.subject.items;
+    return this.subject.items.filter(
+      (i) =>
+        i.label.toLowerCase().includes(q) ||
+        (i.hindi && i.hindi.toLowerCase().includes(q)) ||
+        (i.word && i.word.toLowerCase().includes(q)) ||
+        (i.fact && i.fact.toLowerCase().includes(q)),
+    );
+  });
 
   ngOnChanges(changes: SimpleChanges): void {
     if (changes['subject']) {
+      this.stopAutoPlay();
       this.mode.set('learn');
-      this.selectedItem.set(null);
+      this.searchText.set('');
+      this.selectedItem.set(this.subject?.items?.[0] || null);
       this.quizTarget.set(null);
       this.speech.speak(`Let's explore ${this.subject.title}!`);
     }
   }
 
+  ngOnDestroy(): void {
+    this.stopAutoPlay();
+  }
+
+  onSearch(e: Event): void {
+    this.searchText.set((e.target as HTMLInputElement).value || '');
+  }
+
   setMode(m: 'learn' | 'quiz'): void {
+    this.stopAutoPlay();
     this.mode.set(m);
     this.speech.playPop();
   }
 
   selectItem(item: LearningItem): void {
     this.selectedItem.set(item);
-    this.speech.playPop();
+    if (item.sfx) {
+      this.speech.playItemSfx(item.sfx);
+    } else {
+      this.speech.playPop();
+    }
     const isHindi = this.subject.id === 'hindi';
     this.speech.speak(item.speak, isHindi ? 'hi' : 'en');
     this.celebration.say(`${item.emoji} ${item.label}${item.word ? ' - ' + item.word : ''}!`, 'happy');
+  }
+
+  stepSpotlight(delta: number): void {
+    const items = this.subject.items;
+    if (!items.length) return;
+    const nextIdx = (this.spotlightIndex() + delta + items.length) % items.length;
+    this.selectItem(items[nextIdx]);
+  }
+
+  toggleAutoPlay(): void {
+    if (this.autoPlaying()) {
+      this.stopAutoPlay();
+      return;
+    }
+    this.autoPlaying.set(true);
+    this.stepSpotlight(1);
+    this.autoTimer = setInterval(() => {
+      this.stepSpotlight(1);
+    }, 3400);
+  }
+
+  private stopAutoPlay(): void {
+    this.autoPlaying.set(false);
+    if (this.autoTimer) {
+      clearInterval(this.autoTimer);
+      this.autoTimer = null;
+    }
   }
 
   rewardItem(item: LearningItem): void {
@@ -475,9 +729,17 @@ export class SubjectPlaygroundComponent implements OnChanges {
   }
 
   tapBodyById(id: string): void {
-    const found = this.subject.items.find((i) => i.id === id);
+    const alias: Record<string, string> = {
+      eyes: 'eye',
+      ears: 'ear',
+      hands: 'hand',
+      legs: 'leg',
+      feet: 'foot',
+    };
+    const lookup = alias[id] || id;
+    const found = this.subject.items.find((i) => i.id === id || i.id === lookup);
     if (!found) return;
-    this.activeBodyAction.set(`${found.emoji} ${found.label} (${found.hindi}) — ${found.action}`);
+    this.activeBodyAction.set(`${found.emoji} ${found.label} — ${found.fact || found.action || ''}`);
     this.selectItem(found);
     this.rewardItem(found);
   }

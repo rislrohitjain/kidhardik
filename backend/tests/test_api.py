@@ -27,9 +27,21 @@ def test_health_config_and_subjects(client: TestClient):
 
     subj = client.get("/api/subjects")
     assert subj.status_code == 200
-    ids = {s["id"] for s in subj.json()}
-    for required in {"english", "hindi", "maths", "drawing", "fruits", "vegetables", "body", "months"}:
-        assert required in ids
+    by_id = {s["id"]: s for s in subj.json()}
+    for required in {
+        "english", "hindi", "maths", "drawing", "months", "poems",
+        "school", "family", "body", "fruits", "vegetables",
+        "animals", "colors", "places", "birds", "vehicles",
+        "actions", "music", "weather", "household",
+    }:
+        assert required in by_id
+
+    for fifty_cat in {
+        "school", "family", "body", "fruits", "vegetables",
+        "animals", "colors", "places", "birds", "vehicles",
+        "actions", "music", "weather", "household",
+    }:
+        assert by_id[fifty_cat]["item_count"] == 50
 
 
 def test_profile_progress_artworks_and_buddy(client: TestClient):

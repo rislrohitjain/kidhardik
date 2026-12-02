@@ -35,6 +35,8 @@ export interface LearningItem {
   sound?: string;
   count?: number;
   color: string;
+  motion?: string;
+  sfx?: string;
   speak: string;
 }
 
