@@ -293,20 +293,23 @@ import { PoemsStudioComponent } from './poems-studio.component';
       gap: 16px;
     }
     .item-card {
-      background: rgba(255, 255, 255, 0.95);
-      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 30px;
       padding: 16px;
-      border: 4px solid #fff;
-      box-shadow: 0 8px 0 color-mix(in srgb, var(--item-color, #4361ee) 32%, transparent), 0 14px 28px rgba(30, 27, 75, 0.1);
+      border: 2.5px solid rgba(255, 255, 255, 0.96);
+      box-shadow: 0 7px 0 color-mix(in srgb, var(--item-color, #4361ee) 26%, transparent), 0 14px 28px rgba(30, 27, 75, 0.09), inset 0 2px 0 rgba(255, 255, 255, 0.9);
       display: flex;
       flex-direction: column;
       gap: 6px;
       cursor: pointer;
-      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease, border-color 0.2s ease;
     }
     .item-card:hover, .item-card.active {
       transform: translateY(-6px) scale(1.02);
       border-color: var(--item-color, #4361ee);
+      box-shadow: 0 10px 0 color-mix(in srgb, var(--item-color, #4361ee) 36%, transparent), 0 18px 32px rgba(30, 27, 75, 0.13);
     }
     .item-top {
       display: flex;

@@ -456,36 +456,48 @@ const TEMPLATES: ColoringTemplate[] = [
       gap: 16px;
     }
     .studio-tabs {
-      display: flex;
+      display: inline-flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
       justify-content: center;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.66);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 2px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 10px 24px rgba(30, 27, 75, 0.08);
     }
     .tab-pill {
-      padding: 12px 22px;
+      padding: 11px 20px;
       border-radius: 999px;
-      border: 3px solid #fff;
-      background: rgba(255, 255, 255, 0.85);
-      font-weight: 700;
-      font-size: 1.05rem;
-      color: #1e1b4b;
-      box-shadow: 0 6px 14px rgba(30, 27, 75, 0.1);
+      border: 2px solid transparent;
+      background: rgba(255, 255, 255, 0.78);
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: #1a163b;
+      box-shadow: 0 4px 10px rgba(30, 27, 75, 0.06);
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease, background 0.18s ease;
     }
     .tab-pill.active {
       background: linear-gradient(135deg, #ff5e7e, #ff9966);
       color: #fff;
+      border-color: rgba(255, 255, 255, 0.95);
       transform: translateY(-2px);
+      box-shadow: 0 6px 0 rgba(217, 70, 108, 0.25), 0 10px 20px rgba(255, 94, 126, 0.28);
     }
     .share-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 3px solid #fff;
-      border-radius: 22px;
-      padding: 8px 14px;
-      box-shadow: 0 8px 20px rgba(49, 46, 129, 0.08);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      border-radius: 26px;
+      padding: 10px 16px;
+      box-shadow: 0 12px 26px rgba(49, 46, 129, 0.08), inset 0 2px 0 rgba(255, 255, 255, 0.9);
     }
     .share-label {
       font-weight: 700;

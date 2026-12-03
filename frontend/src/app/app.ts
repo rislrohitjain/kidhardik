@@ -1,4 +1,4 @@
-import { Component, HostListener, OnInit, inject, signal } from '@angular/core';
+import { Component, HostListener, OnInit, computed, inject, signal } from '@angular/core';
 import { Router, RouterOutlet } from '@angular/router';
 import { AVATAR_OPTIONS, KidProfile, SubjectDetail, SubjectSummary } from './models/learning.models';
 import { ApiService } from './services/api.service';
@@ -38,11 +38,26 @@ export class App implements OnInit {
   readonly show3DShowcase = signal(false);
   readonly showParentFooter = signal(false);
   readonly tvMode = signal(false);
+  readonly categoryGroup = signal<'all' | 'creative' | 'study' | 'nature' | 'daily'>('all');
   readonly presetGuide = signal<string | null>(null);
   readonly presetTab = signal<'fill' | 'draw' | '3d' | null>(null);
   readonly presetTpl = signal<string | null>(null);
   readonly presetPoemLang = signal<'all' | 'en' | 'hi' | null>(null);
   readonly presetPoemId = signal<string | null>(null);
+
+  readonly filteredSubjects = computed(() => {
+    const all = this.api.subjects();
+    const g = this.categoryGroup();
+    if (g === 'all') return all;
+    const groups: Record<string, Set<string>> = {
+      creative: new Set(['drawing', 'poems', 'colors', 'music']),
+      study: new Set(['english', 'hindi', 'maths', 'school', 'months']),
+      nature: new Set(['animals', 'birds', 'fruits', 'vegetables', 'weather', 'places']),
+      daily: new Set(['family', 'body', 'vehicles', 'actions', 'household']),
+    };
+    const set = groups[g];
+    return set ? all.filter((s) => set.has(s.id)) : all;
+  });
 
   async ngOnInit(): Promise<void> {
     await this.api.loadInitialData();

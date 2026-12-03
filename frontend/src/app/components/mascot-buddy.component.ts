@@ -79,12 +79,26 @@ import { SpeechService } from '../services/speech.service';
       display: flex;
       align-items: center;
       gap: 14px;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
       border-radius: 28px;
       padding: 10px 16px;
-      border: 3px solid #fff;
-      box-shadow: 0 12px 26px rgba(49, 46, 129, 0.12);
+      border: 2px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 16px 34px -10px rgba(46, 36, 108, 0.14), inset 0 2px 0 rgba(255, 255, 255, 0.95);
+    }
+    @media (max-width: 640px) {
+      .buddy-bar {
+        padding: 8px 12px;
+        gap: 10px;
+      }
+      .buddy-face {
+        width: 56px;
+        height: 56px;
+      }
+      .ai-note {
+        display: none;
+      }
     }
     .buddy-face {
       flex-shrink: 0;

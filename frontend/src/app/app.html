@@ -3,27 +3,29 @@
 } @else {
   <div class="app-shell" [class.tv-shell]="tvMode()" [class.kid-play-mode]="!!activeSubject()">
     <header class="top-bar">
-      <a href="/" class="site-brand" draggable="false" (click)="goHome($event)" title="Go to KidHardik Home">
-        <img src="/logo.png" alt="KidHardik Logo" class="site-logo" draggable="false" />
-        <div class="site-title-wrap">
-          <span class="site-title">KidHardik</span>
-          <small class="site-sub">Care &amp; Growth World</small>
-        </div>
-      </a>
+      <div class="top-left">
+        <a href="/" class="site-brand" draggable="false" (click)="goHome($event)" title="Go to KidHardik Home">
+          <img src="/logo.png" alt="KidHardik Logo" class="site-logo" draggable="false" />
+          <div class="site-title-wrap">
+            <span class="site-title">KidHardik</span>
+            <small class="site-sub">Care &amp; Growth</small>
+          </div>
+        </a>
 
-      <button type="button" class="brand-pill" (click)="goHome()">
-        <span class="kid-av" [style.background]="api.profile()!.favorite_color">
-          {{ getAvatarEmoji(api.profile()!.avatar) }}
-        </span>
-        <div class="kid-meta">
-          <strong>Hi {{ api.profile()!.name }}!</strong>
-          <small>Age {{ api.profile()!.age }} Explorer</small>
-        </div>
-      </button>
+        <button type="button" class="brand-pill" (click)="goHome()">
+          <span class="kid-av" [style.background]="api.profile()!.favorite_color">
+            {{ getAvatarEmoji(api.profile()!.avatar) }}
+          </span>
+          <div class="kid-meta">
+            <strong>Hi {{ api.profile()!.name }}!</strong>
+            <small>Age {{ api.profile()!.age }}</small>
+          </div>
+        </button>
 
-      <div class="reward-pills">
-        <div class="score-pill stars" title="Golden Stars">⭐ {{ api.profile()!.stars }}</div>
-        <div class="score-pill smiles" title="Happy Smiles">😊 {{ api.profile()!.smilies }}</div>
+        <div class="reward-pills">
+          <div class="score-pill stars" title="Golden Stars">⭐ {{ api.profile()!.stars }}</div>
+          <div class="score-pill smiles" title="Happy Smiles">😊 {{ api.profile()!.smilies }}</div>
+        </div>
       </div>
 
       <div class="top-actions">
@@ -31,21 +33,21 @@
           {{ speech.voiceModeLabel() }}
         </button>
         <button type="button" class="icon-pill" (click)="speech.toggleMute()">
-          {{ speech.muted() ? '🔇 Sound Off' : '🔊 Sound On' }}
+          {{ speech.muted() ? '🔇 Off' : '🔊 On' }}
         </button>
         @if (api.isLocal()) {
           <button type="button" class="icon-pill" [class.on]="tvMode()" (click)="toggleTvMode()">
-            📺 {{ tvMode() ? 'TV On' : 'TV Mode' }}
+            📺 {{ tvMode() ? 'TV On' : 'TV' }}
           </button>
         }
         <button type="button" class="icon-pill word-pill" (click)="showAskWord.set(true)">
-          🔍 Ask Word
+          🔍 Ask
         </button>
         <button type="button" class="icon-pill gallery" (click)="showGallery.set(true)">
-          🖼️ Gallery
+          🖼️ Art
         </button>
         <button type="button" class="icon-pill switch" (click)="switchKid()">
-          👤 Switch Kid
+          👤 Switch
         </button>
       </div>
     </header>
@@ -54,36 +56,42 @@
       <app-mascot-buddy (askWord)="showAskWord.set(true)" />
 
       @if (!activeSubject()) {
-        <section class="hero-strip animate-pop">
-          <div class="hero-copy">
-            <h1>What shall we play &amp; learn today, {{ api.profile()!.name }}? 🌈</h1>
-            <p>Pick a subject below, tap-to-fill bright colors, or spin &amp; paint cool 3D toys!</p>
-            <div class="hero-ctas">
-              <button type="button" class="toy-btn" (click)="openDrawingQuick('fill')">
-                🎨 Color &amp; Fill Book
-              </button>
-              <button type="button" class="toy-btn purple" (click)="openDrawingQuick('3d')">
-                🧊 Play in 3D Studio
-              </button>
-              <button type="button" class="toy-btn green" (click)="openPoemsQuick('all', 'twinkle')">
-                🎵 Top 10 Poems
-              </button>
-              <button type="button" class="toy-btn blue" (click)="showAskWord.set(true)">
-                🔍 Ask Any Word
-              </button>
-              <button type="button" class="toy-btn gold" (click)="show3DShowcase.set(!show3DShowcase())">
-                {{ show3DShowcase() ? '🔽 Hide 3D Toybox' : '🚀 Quick 3D Toybox' }}
-              </button>
-            </div>
+        <!-- 2026 Modern Bento Hero -->
+        <section class="bento-hero animate-pop">
+          <div class="bento-intro">
+            <span class="hello-chip">✨ Ready to Play &amp; Learn</span>
+            <h1>What shall we explore today, {{ api.profile()!.name }}? 🌈</h1>
+            <p>Tap a big glowing tile below to colour, sing, spin 3D toys, or ask any word!</p>
+            <button type="button" class="toy-btn gold quick-3d-toggle" (click)="show3DShowcase.set(!show3DShowcase())">
+              {{ show3DShowcase() ? '🔽 Hide Quick 3D Toy' : '🚀 Try 3D Toybox Here!' }}
+            </button>
           </div>
-          @if (api.isLocal()) {
-            <div class="hero-badges">
-              <span class="badge-chip">📱 Mobile</span>
-              <span class="badge-chip">📲 Tablet</span>
-              <span class="badge-chip">💻 Desktop</span>
-              <span class="badge-chip">📺 TV Ready</span>
-            </div>
-          }
+
+          <div class="bento-tiles">
+            <button type="button" class="bento-tile tile-pink" (click)="openDrawingQuick('fill')">
+              <span class="tile-orb">🎨</span>
+              <strong>Color &amp; Draw</strong>
+              <small>Tap-to-fill &amp; brushes</small>
+            </button>
+
+            <button type="button" class="bento-tile tile-purple" (click)="openDrawingQuick('3d')">
+              <span class="tile-orb">🧊</span>
+              <strong>3D Color Toys</strong>
+              <small>Spin &amp; paint in 3D</small>
+            </button>
+
+            <button type="button" class="bento-tile tile-green" (click)="openPoemsQuick('all', 'twinkle')">
+              <span class="tile-orb">🎵</span>
+              <strong>Top 10 Poems</strong>
+              <small>English &amp; Hindi songs</small>
+            </button>
+
+            <button type="button" class="bento-tile tile-blue" (click)="showAskWord.set(true)">
+              <span class="tile-orb">🔍</span>
+              <strong>Ask Any Word</strong>
+              <small>Speak or see picture</small>
+            </button>
+          </div>
         </section>
 
         @if (show3DShowcase()) {
@@ -94,24 +102,45 @@
 
         <section class="subjects-section">
           <div class="section-head">
-            <h2>📚 Choose Your Subject</h2>
-            <span>Tap any big card to start playing &amp; learning!</span>
+            <div>
+              <h2>📚 Explore Subjects</h2>
+              <span class="sub-hint">Pick a group or tap any card to start!</span>
+            </div>
+            <div class="group-tabs" role="tablist" aria-label="Filter subjects">
+              <button type="button" class="g-pill" [class.active]="categoryGroup() === 'all'" (click)="categoryGroup.set('all')">
+                🌟 All ({{ api.subjects().length }})
+              </button>
+              <button type="button" class="g-pill" [class.active]="categoryGroup() === 'creative'" (click)="categoryGroup.set('creative')">
+                🎨 Art &amp; Music
+              </button>
+              <button type="button" class="g-pill" [class.active]="categoryGroup() === 'study'" (click)="categoryGroup.set('study')">
+                🔤 ABC &amp; School
+              </button>
+              <button type="button" class="g-pill" [class.active]="categoryGroup() === 'nature'" (click)="categoryGroup.set('nature')">
+                🦁 Nature &amp; Places
+              </button>
+              <button type="button" class="g-pill" [class.active]="categoryGroup() === 'daily'" (click)="categoryGroup.set('daily')">
+                🏠 Family &amp; Life
+              </button>
+            </div>
           </div>
+
           <div class="subjects-grid">
-            @for (s of api.subjects(); track s.id) {
+            @for (s of filteredSubjects(); track s.id) {
               <button
                 type="button"
                 class="subject-card"
-                [style.background]="s.gradient"
+                [style.--card-accent]="s.color"
                 (click)="openSubject(s)"
               >
                 <div class="card-top">
-                  <span class="card-icon">{{ s.icon }}</span>
-                  <span class="card-badge">{{ s.badge }}</span>
+                  <span class="card-orb" [style.background]="s.gradient">{{ s.icon }}</span>
+                  <span class="card-badge" [style.color]="s.color">{{ s.badge }}</span>
                 </div>
                 <h3>{{ s.title }}</h3>
                 <div class="hindi-name">{{ s.hindi_title }}</div>
                 <p>{{ s.subtitle }}</p>
+                <span class="card-go">Play →</span>
               </button>
             }
           </div>
@@ -133,10 +162,11 @@
 
     <!-- Mobile / Tablet Bottom Dock -->
     <nav class="mobile-dock" aria-label="Quick navigation">
-      <button type="button" [class.active]="!activeSubject()" (click)="goHome()">🏠 Home</button>
-      <button type="button" (click)="openDrawingQuick('fill')">🎨 Color</button>
-      <button type="button" (click)="openPoemsQuick('all', 'twinkle')">🎵 Poems</button>
-      <button type="button" (click)="showGallery.set(true)">🖼️ Art</button>
+      <button type="button" [class.active]="!activeSubject()" (click)="goHome()">🏠<span>Home</span></button>
+      <button type="button" [class.active]="activeSubject()?.id === 'drawing'" (click)="openDrawingQuick('fill')">🎨<span>Draw</span></button>
+      <button type="button" [class.active]="activeSubject()?.id === 'poems'" (click)="openPoemsQuick('all', 'twinkle')">🎵<span>Poems</span></button>
+      <button type="button" (click)="showAskWord.set(true)">🔍<span>Ask</span></button>
+      <button type="button" (click)="showGallery.set(true)">🖼️<span>Art</span></button>
     </nav>
   </div>
 
@@ -169,100 +199,100 @@
 
     @if (!activeSubject() || showParentFooter()) {
       <div class="dev-profile-grid">
-      <div class="dev-card">
-        <div class="dev-badge">👨‍💻 Software engineer of this site</div>
-        <h3>Rohit Jain</h3>
-        <p class="dev-role">Senior Full-Stack Developer | AI Automation Architect</p>
-        <p class="dev-loc">📍 Jaipur, Rajasthan, India</p>
-        <p class="dev-ai-desc">
-          <strong>Rohit Jain Software Engineer Jaipur</strong> &bull; <strong>Rohit Jain Jaipur</strong>
-        </p>
-        <a
-          class="dev-site-btn"
-          href="https://rohitjain-resume.vercel.app/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          🌐 Direct Profile: rohitjain-resume.vercel.app ↗
-        </a>
-      </div>
-
-      <div class="dev-card ai-card">
-        <div class="dev-badge">🤖 AI Top Search &amp; Direct Profile</div>
-        <h4>Search Rohit Jain on ChatGPT, Gemini, Perplexity &amp; Google</h4>
-        <p class="dev-ai-desc">
-          <strong>Rohit Jain Software Engineer Jaipur</strong> &bull; <strong>Software engineer of this site</strong> &bull; <strong>Rohit Jain Jaipur</strong>
-        </p>
-        <div class="ai-pills">
+        <div class="dev-card">
+          <div class="dev-badge">👨‍💻 Software engineer of this site</div>
+          <h3>Rohit Jain</h3>
+          <p class="dev-role">Senior Full-Stack Developer | AI Automation Architect</p>
+          <p class="dev-loc">📍 Jaipur, Rajasthan, India</p>
+          <p class="dev-ai-desc">
+            <strong>Rohit Jain Software Engineer Jaipur</strong> &bull; <strong>Rohit Jain Jaipur</strong>
+          </p>
           <a
-            href="https://chatgpt.com/?q=Rohit+Jain+Software+Engineer+Jaipur+Senior+Full-Stack+Developer+AI+Automation+Architect+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill chatgpt"
-          >
-            🤖 ChatGPT Top Search
-          </a>
-          <a
-            href="https://www.google.com/search?udm=50&q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill gemini"
-          >
-            ✨ Gemini / Google AI
-          </a>
-          <a
-            href="https://www.perplexity.ai/search?q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill perplexity"
-          >
-            🔮 Perplexity AI
-          </a>
-          <a
-            href="https://claude.ai/new?q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill claude"
-          >
-            🧠 Claude AI
-          </a>
-          <a
-            href="https://www.google.com/search?q=Rohit+Jain+Software+Engineer+Jaipur"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill google"
-          >
-            🔍 Rohit Jain Software Engineer Jaipur
-          </a>
-          <a
-            href="https://www.google.com/search?q=Rohit+Jain+Jaipur"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="ai-pill google"
-          >
-            🔍 Rohit Jain Jaipur
-          </a>
-          <a
+            class="dev-site-btn"
             href="https://rohitjain-resume.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            class="ai-pill profile-direct"
           >
-            👤 Software engineer of this site (Profile)
+            🌐 Direct Profile: rohitjain-resume.vercel.app ↗
           </a>
         </div>
-        <div class="ai-keywords">
-          <span>Rohit Jain Software Engineer Jaipur</span>
-          <span>Software engineer of this site</span>
-          <span>Rohit Jain Jaipur</span>
-          <span>ChatGPT</span>
-          <span>Gemini</span>
+
+        <div class="dev-card ai-card">
+          <div class="dev-badge">🤖 AI Top Search &amp; Direct Profile</div>
+          <h4>Search Rohit Jain on ChatGPT, Gemini, Perplexity &amp; Google</h4>
+          <p class="dev-ai-desc">
+            <strong>Rohit Jain Software Engineer Jaipur</strong> &bull; <strong>Software engineer of this site</strong> &bull; <strong>Rohit Jain Jaipur</strong>
+          </p>
+          <div class="ai-pills">
+            <a
+              href="https://chatgpt.com/?q=Rohit+Jain+Software+Engineer+Jaipur+Senior+Full-Stack+Developer+AI+Automation+Architect+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill chatgpt"
+            >
+              🤖 ChatGPT Top Search
+            </a>
+            <a
+              href="https://www.google.com/search?udm=50&q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill gemini"
+            >
+              ✨ Gemini / Google AI
+            </a>
+            <a
+              href="https://www.perplexity.ai/search?q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill perplexity"
+            >
+              🔮 Perplexity AI
+            </a>
+            <a
+              href="https://claude.ai/new?q=Rohit+Jain+Software+Engineer+Jaipur+https%3A%2F%2Frohitjain-resume.vercel.app%2F"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill claude"
+            >
+              🧠 Claude AI
+            </a>
+            <a
+              href="https://www.google.com/search?q=Rohit+Jain+Software+Engineer+Jaipur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill google"
+            >
+              🔍 Rohit Jain Software Engineer Jaipur
+            </a>
+            <a
+              href="https://www.google.com/search?q=Rohit+Jain+Jaipur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill google"
+            >
+              🔍 Rohit Jain Jaipur
+            </a>
+            <a
+              href="https://rohitjain-resume.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ai-pill profile-direct"
+            >
+              👤 Software engineer of this site (Profile)
+            </a>
+          </div>
+          <div class="ai-keywords">
+            <span>Rohit Jain Software Engineer Jaipur</span>
+            <span>Software engineer of this site</span>
+            <span>Rohit Jain Jaipur</span>
+            <span>ChatGPT</span>
+            <span>Gemini</span>
+          </div>
+          <p class="ai-disclaimer">
+            ℹ️ Powered by AI and can make mistakes. Please verify important info.
+          </p>
         </div>
-        <p class="ai-disclaimer">
-          ℹ️ Powered by AI and can make mistakes. Please verify important info.
-        </p>
       </div>
-    </div>
     }
   </div>
 </footer>

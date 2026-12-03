@@ -147,11 +147,15 @@ import { SpeechService } from '../services/speech.service';
     }
     .welcome-card {
       width: min(740px, 100%);
-      background: rgba(255, 255, 255, 0.94);
-      border-radius: 36px;
-      padding: clamp(22px, 4vw, 42px);
-      border: 4px solid #fff;
-      box-shadow: 0 24px 60px rgba(49, 46, 129, 0.18), 0 10px 0 rgba(255, 94, 126, 0.18);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: 38px;
+      padding: clamp(22px, 4vw, 40px);
+      border: 3px solid rgba(255, 255, 255, 0.96);
+      box-shadow:
+        0 28px 64px -16px rgba(46, 36, 108, 0.2),
+        inset 0 3px 0 rgba(255, 255, 255, 1);
       text-align: center;
     }
     .welcome-logo-link {
